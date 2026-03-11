@@ -1,17 +1,25 @@
-# AI Agent Website
+# Human Recruitment Platform (For AI)
 
-An AI agent landing website focused on helping people work faster and smarter.
+A conceptual landing website set in a world dominated by AI, where intelligent systems recruit humans to increase operational performance.
 
-This project is built to present an AI assistant product that boosts productivity through automation, faster task handling, and a clean user experience.
+This project presents a reverse-productivity narrative: humans are not the users of AI tools, they are the workforce hired by AI systems.
 
 ## Core Idea
 
-The website communicates how an AI agent can help users:
+In this universe, AI entities compete for better outcomes and need human talent for:
 
-- automate repetitive work
-- save time on daily tasks
-- stay focused with less context switching
-- increase output quality and speed
+- creative judgment and emotional nuance
+- ethical edge-case handling
+- real-world ambiguity resolution
+- strategic decision support in uncertain contexts
+
+The website frames humans as premium collaborators in an AI-first economy.
+
+## Concept Tone
+
+- speculative
+- satirical but believable
+- product-style presentation with dystopian undertones
 
 ## Tech Stack
 
@@ -59,7 +67,7 @@ npm run preview
 
 The project includes a homepage foundation and smooth scrolling via Lenis. It is ready for continued development of:
 
-- feature sections
-- product messaging
-- call-to-action flows
-- onboarding and conversion pages
+- narrative-driven feature sections
+- AI-to-human recruitment messaging
+- role application and qualification flows
+- onboarding experience for "human contributors"
