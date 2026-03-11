@@ -38,7 +38,6 @@
         height: 3.6rem;
         padding: var(--space-xs);
         border-radius: var(--radius-md);
-        background: color-mix(in srgb, var(--accent-color) 10%, transparent);
     }
 
     .header__nav-list {
@@ -99,6 +98,35 @@
     .lang-switch__btn.is-active {
         color: var(--primary);
         background: var(--secondary);
+    }
+
+    .header__actions {
+        display: flex;
+        align-items: center;
+        gap: var(--space-sm);
+        flex-shrink: 0;
+    }
+
+    #display_mode {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        color: var(--third);
+        padding: 0.45rem;
+        border-radius: var(--radius-md);
+        transition: color var(--transition-base), background-color var(--transition-base);
+    }
+
+    #display_mode:hover {
+        color: var(--secondary);
+        background: color-mix(in srgb, var(--third) 12%, transparent);
+    }
+
+    #display_mode svg {
+        width: 1.8rem;
+        height: 1.8rem;
+        display: block;
     }
 
     strong {

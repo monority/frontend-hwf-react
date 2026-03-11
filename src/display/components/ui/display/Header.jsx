@@ -1,6 +1,7 @@
 import React from 'react'
 import { useTranslation } from 'react-i18next'
 import LanguageSwitcher from '../LanguageSwitcher'
+import DisplayMode from '../DisplayMode'
 
 const Header = () => {
 	const { t } = useTranslation();
@@ -72,7 +73,10 @@ const Header = () => {
 						</li>
 					</ul>
 				</nav>
-				<LanguageSwitcher className="site-header__switch" />
+				<div className="header__actions">
+					<DisplayMode />
+					<LanguageSwitcher />
+				</div>
 			</div>
 		</header>
 	)
