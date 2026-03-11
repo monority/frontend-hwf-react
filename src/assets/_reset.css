@@ -109,14 +109,17 @@
     [data-theme='light'] {
         --primary: #ffffff;
         --secondary: #000000;
+        --third: grey;
         --accent-color: #0070f3;
         --scrollbar-thumb: rgba(0, 0, 0, 0.2);
         --scrollbar-track: rgba(0, 0, 0, 0.1);
     }
 
     [data-theme='dark'] {
-        --primary: #1a1a1a;
+        --primary: #111111;
         --secondary: #ffffff;
+        --third: rgb(204, 204, 204);
+
         --accent-color: #0070f3;
         --scrollbar-thumb: rgba(255, 255, 255, 0.2);
         --scrollbar-track: rgba(255, 255, 255, 0.1);

@@ -1,0 +1,31 @@
+#header-container {
+    .site-header__nav-list {
+        gap: var(--space-md);
+    }
+
+    .element,
+    .site-header__nav-list,
+    #nav-container {
+        display: flex;
+        align-items: center;
+    }
+
+    #nav-container {
+        justify-content: space-between;
+    }
+
+    .site-header__nav-item {
+        color: var(--third);
+        cursor: pointer;
+    }
+
+    strong {
+        color: var(--third);
+    }
+
+    .element__site-title {
+        font-size: var(--font-size-lg);
+        font-weight: 600;
+
+    }
+}

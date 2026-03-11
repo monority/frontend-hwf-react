@@ -6,16 +6,16 @@ const Header = () => {
 	const { t } = useTranslation();
 
 	return (
-		<header id="header" className="site-header">
+		<header id="header-container">
 			<div className="container site-header__container">
 				<div className="site-header__branding">
 				</div>
-				<nav id="site-navigation" className="site-header__nav" role="navigation">
-					<ul className="site-header__nav-list">
+				<nav id="nav-container" role="navigation">
+					<div className="element">
 						<svg
 							viewBox="0 0 512 512"
 							xmlns="http://www.w3.org/2000/svg"
-							width="6rem"
+							width="5rem"
 						>
 							<path
 								d="M130 304c-34 0-62-27-62-60 0-31 24-56 54-60 10-52 55-90 109-90 46 0 87 27 105 69 8-3 17-5 26-5 45 0 82 35 82 78s-37 78-82 78H130z"
@@ -56,6 +56,10 @@ const Header = () => {
 							<circle cx="256" cy="412" r="12" fill="currentColor" />
 							<circle cx="322" cy="394" r="12" fill="currentColor" />
 						</svg>
+						<p className='element__site-title'>Human<strong>Work</strong>Force</p>
+					</div>
+					<ul className="site-header__nav-list">
+
 
 						<li className="site-header__nav-item">
 							<p>{t('header.features')}</p>

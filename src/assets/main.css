@@ -1,1 +1,8 @@
 @import "./_reset.css";
+@import "./components/_header.css";
+
+main,
+header {
+    max-width: 85vw;
+    margin: 0 auto;
+}
