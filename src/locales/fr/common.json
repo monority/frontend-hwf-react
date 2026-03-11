@@ -19,5 +19,11 @@
             "Tableaux de bord productivite en direct pour chaque flux IA-humain"
         ],
         "languageSwitchLabel": "Changer de langue"
+    },
+    "header": {
+        "home": "Accueil",
+        "features": "Fonctionnalites",
+        "pricing": "Tarification",
+        "contact": "Contact"
     }
 }

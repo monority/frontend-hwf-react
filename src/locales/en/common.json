@@ -19,5 +19,11 @@
             "Live productivity dashboards for every AI-human execution lane"
         ],
         "languageSwitchLabel": "Language switch"
+    },
+    "header": {
+        "home": "Home",
+        "features": "Features",
+        "pricing": "Pricing",
+        "contact": "Contact"
     }
 }
