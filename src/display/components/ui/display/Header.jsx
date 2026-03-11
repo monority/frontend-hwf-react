@@ -7,8 +7,8 @@ const Header = () => {
 
 	return (
 		<header id="header-container">
-			<div className="container site-header__container">
-				<div className="site-header__branding">
+			<div className="container header__container">
+				<div className="header__branding">
 				</div>
 				<nav id="nav-container" role="navigation">
 					<div className="element">
@@ -56,18 +56,18 @@ const Header = () => {
 							<circle cx="256" cy="412" r="12" fill="currentColor" />
 							<circle cx="322" cy="394" r="12" fill="currentColor" />
 						</svg>
-						<p className='element__site-title'>Human<strong>Work</strong>Force</p>
+						<p className='element__title'>Human<strong>Work</strong>Force</p>
 					</div>
-					<ul className="site-header__nav-list">
+					<ul className="header__nav-list">
 
 
-						<li className="site-header__nav-item">
+						<li className="header__nav-item">
 							<p>{t('header.features')}</p>
 						</li>
-						<li className="site-header__nav-item">
+						<li className="header__nav-item">
 							<p>{t('header.pricing')}</p>
 						</li>
-						<li className="site-header__nav-item">
+						<li className="header__nav-item">
 							<p>{t('header.contact')}</p>
 						</li>
 					</ul>

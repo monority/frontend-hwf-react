@@ -2,7 +2,7 @@
 @import "./components/_header.css";
 
 main,
-header {
+.header__container {
     max-width: 85vw;
     margin: 0 auto;
 }
