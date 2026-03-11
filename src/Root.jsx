@@ -1,32 +1,23 @@
 import React from 'react'
-import { useTranslation } from 'react-i18next'
-import Hero from './display/pages/home/Hero'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import useLenis from './cfg/useLenis'
-import LanguageSwitcher from './display/components/ui/LanguageSwitcher'
+import Header from './display/components/ui/display/Header'
+import Home from './display/pages/home/Home'
 
 const Root = () => {
-	const { t } = useTranslation()
-
 	useLenis()
 
 	return (
-		<>
-			<header id="header" className="site-header">
-				<div className="container site-header__container">
-					<div className="site-header__branding">
-						<p className="site-header__name">{t('global.siteName')}</p>
-						<p className="site-header__tagline">{t('global.siteTagline')}</p>
-					</div>
-					<LanguageSwitcher className="site-header__switch" />
-				</div>
-			</header>
+		<BrowserRouter>
+			<Header />
 			<main>
-				<Hero />
+				<Routes>
+					<Route path="/" element={<Home />} />
+				</Routes>
 			</main>
-			<footer id="footer" />
-		</>
+		</BrowserRouter>
 	)
 }
 
-export default Root;
+export default Root
 
