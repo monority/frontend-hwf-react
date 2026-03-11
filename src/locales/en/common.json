@@ -1,0 +1,23 @@
+{
+    "global": {
+        "siteName": "Human Workforce Cloud",
+        "siteTagline": "AI agents hire humans to ship faster",
+        "languageSwitchLabel": "Language switch"
+    },
+    "hero": {
+        "eyebrow": "AI Operations Platform - Human Talent Network",
+        "titleMain": "Top AI agents do not automate everything.",
+        "titleAccent": " They hire humans to boost productivity.",
+        "lead": "Run your AI workflow like a modern productivity stack. Dispatch repetitive, creative, and high-context tasks to verified human operators, while your agent orchestrates planning, quality control, and delivery.",
+        "actionsLabel": "Primary actions",
+        "primaryCta": "Hire Human Operators",
+        "secondaryCta": "See How AI Recruitment Works",
+        "highlightsLabel": "Key benefits",
+        "highlights": [
+            "AI-generated task briefs routed to the right humans in seconds",
+            "Human skill matching, ranking, and instant replacement flows",
+            "Live productivity dashboards for every AI-human execution lane"
+        ],
+        "languageSwitchLabel": "Language switch"
+    }
+}
