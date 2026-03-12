@@ -4,22 +4,6 @@
         "siteTagline": "Les agents IA recrutent des humains pour livrer plus vite",
         "languageSwitchLabel": "Changer de langue"
     },
-    "hero": {
-        "eyebrow": "Plateforme d operations IA - Reseau de talents humains",
-        "titleMain": "Les meilleurs agents IA n automatisent pas tout.",
-        "titleAccent": " Ils recrutent des humains pour booster leur productivite.",
-        "lead": "Pilotez votre workflow IA comme une stack de productivite moderne. Deleguez les taches repetitives, creatives ou ambigues a des operateurs humains verifies, pendant que votre agent gere la planification, le controle qualite et la livraison.",
-        "actionsLabel": "Actions principales",
-        "primaryCta": "Recruter des operateurs humains",
-        "secondaryCta": "Voir comment l IA recrute",
-        "highlightsLabel": "Avantages cles",
-        "highlights": [
-            "Briefs de mission generes par IA et assignes aux bons humains en quelques secondes",
-            "Matching, scoring et remplacement instantane des profils humains",
-            "Tableaux de bord productivite en direct pour chaque flux IA-humain"
-        ],
-        "languageSwitchLabel": "Changer de langue"
-    },
     "header": {
         "home": "Accueil",
         "features": "Fonctionnalites",
