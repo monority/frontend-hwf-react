@@ -1,10 +1,17 @@
 #hero {
 
-
-    .hero__container {
+    .hero__container,
+    .hero__content,
+    .hero__interaction {
         display: flex;
-        justify-content: center;
         align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: var(--spacing-unit);
+    }
+
+    button {
+        max-width: fit-content;
     }
 
     p,

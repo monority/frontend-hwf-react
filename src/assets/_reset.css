@@ -4,7 +4,7 @@
     * {
         box-sizing: border-box;
         scroll-behavior: smooth;
-        scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+        scrollbar-color: color-mix(in oklch, var(--highlight) 22%, var(--secondary)) color-mix(in oklch, var(--secondary) 65%, var(--primary));
         scrollbar-width: thin;
     }
 
@@ -14,7 +14,7 @@
 
     body {
         background-color: var(--primary);
-        color: var(--secondary);
+        color: var(--highlight);
         margin: 0;
         padding: 0;
         font-family: var(--font-default);
@@ -62,20 +62,10 @@
 @layer tokens {
     :root {
         /* Spacing tokens */
-        --space-xxs: 0.35rem;
-        --space-xs: 0.5rem;
-        --space-sm: 0.75rem;
-        --space-md: 1rem;
-        --space-mdl: 1.25rem;
-        --space-lg: 1.5rem;
-        --space-xl: 2rem;
-        --space-xxl: 2.5rem;
+        --space-unit: 0.25rem;
 
         /* Border radius tokens */
-        --radius-sm: 0.35rem;
-        --radius-md: 0.5rem;
-        --radius-lg: 0.75rem;
-        --radius-full: 9999px;
+        --radius-unit: 0.25rem;
 
         /* Font tokens */
         --font-default: 'Inter', sans-serif;
@@ -96,33 +86,77 @@
         --opacity-loading: 0.7;
 
         /* Skeleton tokens */
-        --skeleton-radius: var(--radius-lg);
-        --skeleton-media-radius: var(--radius-lg);
-        --skeleton-circle-size: 4.8rem;
+        --skeleton-size-unit: 0.4rem;
         --skeleton-duration: 1.6s;
         --skeleton-easing: cubic-bezier(0.4, 0, 0.2, 1);
     }
 }
 
 @layer themes {
-
-    [data-theme='light'] {
-        --primary: #ffffff;
-        --secondary: #000000;
-        --third: grey;
-        --accent-color: #0070f3;
-        --scrollbar-thumb: rgba(0, 0, 0, 0.2);
-        --scrollbar-track: rgba(0, 0, 0, 0.1);
+    [data-theme="dark"] {
+        --primary: oklch(15.434% 0.00002 271.152);
+        --secondary: oklch(19.125% 0.00002 271.152);
+        --accent: oklch(62% 0.17 257);
+        --danger: oklch(65.149% 0.20483 29.016);
+        --success: oklch(62.261% 0.12231 168.976);
+        --warning: oklch(75.659% 0.13791 73.503);
+        --ring: oklch(70% 0.13 257 / 0.42);
+        --highlight: oklch(97% 0.0001 271.152);
     }
 
-    [data-theme='dark'] {
-        --primary: #111111;
-        --secondary: #ffffff;
-        --third: rgb(204, 204, 204);
-
-        --accent-color: #0070f3;
-        --scrollbar-thumb: rgba(255, 255, 255, 0.2);
-        --scrollbar-track: rgba(255, 255, 255, 0.1);
+    [data-theme="light"] {
+        --primary: oklch(100% 0.00011 271.152);
+        --secondary: oklch(95.514% 0.00011 271.152);
+        --accent: oklch(53% 0.17 257);
+        --danger: oklch(58.813% 0.23092 28.282);
+        --success: oklch(62.261% 0.12231 168.976);
+        --warning: oklch(75.659% 0.13791 73.503);
+        --ring: oklch(56% 0.13 257 / 0.35);
+        --highlight: oklch(22.213% 0.00003 271.152);
     }
 
+    [data-theme="blue"] {
+        --primary: oklch(100% 0.00011 271.152);
+        --secondary: oklch(96% 0.01 255);
+        --accent: oklch(55.504% 0.19813 259.943);
+        --danger: oklch(62.625% 0.2079 29.319);
+        --success: oklch(70.466% 0.13983 168.621);
+        --warning: oklch(73.064% 0.16434 64.639);
+        --ring: oklch(57.94% 0.15495 249.976 / 0.438);
+        --highlight: oklch(18.22% 0.00002 271.152);
+    }
+
+    [data-theme="orange"] {
+        --primary: oklch(98% 0.02 50);
+        --accent: oklch(58% 0.18 48);
+        --secondary: color-mix(in oklch, var(--primary), var(--accent) 8%);
+        --danger: oklch(62% 0.22 29);
+        --success: oklch(66% 0.13 165);
+        --warning: oklch(78% 0.16 72);
+        --ring: oklch(72% 0.12 50 / 0.4);
+        --highlight: oklch(28% 0.03 45);
+    }
+
+    [data-theme="high-contrast"] {
+        --primary: oklch(8% 0 0);
+        --secondary: oklch(14% 0 0);
+        --accent: oklch(70% 0.19 255);
+        --danger: oklch(72% 0.22 29);
+        --success: oklch(78% 0.18 157);
+        --warning: oklch(86% 0.18 91);
+        --ring: oklch(96% 0 0 / 0.55);
+        --highlight: oklch(100% 0 0);
+    }
+}
+
+@layer utilities {
+    .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
 }

@@ -20,11 +20,9 @@ const Hero = () => {
 						</p>
 					</div>
 					<div className="hero__interaction">
-						<div className="element">
-							<Button variant="primary" size="lg" onClick={() => alert('Get Started clicked')}>
-								{t('hero.getStarted')}
-							</Button>
-						</div>
+						<Button variant="primary" size="lg" onClick={() => alert('Get Started clicked')}>
+							{t('hero.getStarted')}
+						</Button>
 					</div>
 				</div>
 
