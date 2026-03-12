@@ -9,5 +9,12 @@
         "features": "Fonctionnalites",
         "pricing": "Tarification",
         "contact": "Contact"
+    },
+    "hero": {
+        "title": "Boostez votre productivité avec nos nouveaux humains.",
+        "subtitle": "Les agents IA recrutent des humains pour livrer plus vite, ils sont maintenant x200 plus efficaces qu'avant.",
+        "actionsLabel": "Actions du héros",
+        "getStarted": "Commencer",
+        "secondaryCta": "En savoir plus"
     }
 }

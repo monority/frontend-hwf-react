@@ -2,8 +2,6 @@
     position: sticky;
     top: var(--space-md);
     z-index: 1;
-    margin-top: var(--space-lg);
-
     border-bottom: 1px solid color-mix(in srgb, var(--third) 22%, transparent);
 
     .header__container {

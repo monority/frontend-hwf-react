@@ -1,12 +1,32 @@
 import React from 'react'
 import { useTranslation } from 'react-i18next'
+import Button from '../../components/utils/ui/Button'
 
 const Hero = () => {
 	const { t } = useTranslation()
 
 	return (
-		<section id="hero" className="hero" aria-labelledby="hero-title">
+		<section id="hero" aria-labelledby="hero-title">
 			<div className="container hero__container">
+				<div className="hero__content">
+					<div className="element">
+						<h1 id="hero-title" className="hero__title">
+							{t('hero.title')}
+						</h1>
+					</div>
+					<div className="element">
+						<p className="hero__subtitle">
+							{t('hero.subtitle')}
+						</p>
+					</div>
+					<div className="hero__interaction">
+						<div className="element">
+							<Button variant="primary" size="lg" onClick={() => alert('Get Started clicked')}>
+								{t('hero.getStarted')}
+							</Button>
+						</div>
+					</div>
+				</div>
 
 			</div>
 		</section>

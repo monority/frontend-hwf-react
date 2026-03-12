@@ -4,6 +4,13 @@
         "siteTagline": "AI agents hire humans to ship faster",
         "languageSwitchLabel": "Language switch"
     },
+    "hero": {
+        "title": "Boost your productivity with our new humans.",
+        "subtitle": "AI agents hire humans to ship faster, they are now x200 more efficient than before.",
+        "actionsLabel": "Hero actions",
+        "getStarted": "Get Started",
+        "secondaryCta": "Learn More"
+    },
     "header": {
         "home": "Home",
         "features": "Features",
