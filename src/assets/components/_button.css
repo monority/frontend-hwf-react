@@ -14,6 +14,7 @@
         transition: all var(--transition-base);
         white-space: nowrap;
         user-select: none;
+        max-width: fit-content;
     }
 
     .btn:focus-visible {

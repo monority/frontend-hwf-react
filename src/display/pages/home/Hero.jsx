@@ -1,4 +1,4 @@
-import React from 'react'
+﻿import React from 'react'
 import { useTranslation } from 'react-i18next'
 import Button from '../../components/utils/ui/Button'
 
@@ -20,9 +20,17 @@ const Hero = () => {
 						</p>
 					</div>
 					<div className="hero__interaction">
-						<Button variant="primary" size="lg" onClick={() => alert('Get Started clicked')}>
-							{t('hero.getStarted')}
-						</Button>
+						<div className="element">
+							<Button variant="primary" size="lg" onClick={() => alert('Get Started clicked')}>
+								{t('hero.getStarted')}
+							</Button>
+						</div>
+						<div className="element">
+							<Button variant="secondary" size="lg" onClick={() => alert('Get Started clicked')}>
+								{t('hero.ourAis')}
+							</Button>
+						</div>
+
 					</div>
 				</div>
 

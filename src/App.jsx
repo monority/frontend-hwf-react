@@ -3,7 +3,10 @@ import Hero from './display/pages/home/Hero'
 
 const App = () => {
 	return (
-		<Hero />
+		<>
+			<div className="body__background" />
+			<Hero />
+		</>
 	)
 }
 

@@ -84,7 +84,7 @@
     }
 
     .header__nav-item {
-        color: color-mix(in oklch, var(--highlight) 58%, var(--secondary));
+        color: color-mix(in oklch, var(--highlight) 75%, var(--secondary));
         cursor: pointer;
         border-radius: 999px;
         transition: background-color var(--transition-base), color var(--transition-base), transform var(--transition-fast);

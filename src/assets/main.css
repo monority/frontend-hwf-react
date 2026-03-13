@@ -3,6 +3,20 @@
 @import "./components/_button.css";
 @import "./pages/_home.css";
 
+.body__background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.1;
+    background-color: var(--highlight);
+    /* ← this becomes the fill color */
+    -webkit-mask: url('/topography.svg') repeat;
+    mask: url('/topography.svg') repeat;
+    mask-size: auto;
+}
+
+
+
 main,
 .header__container {
     max-width: 85vw;
