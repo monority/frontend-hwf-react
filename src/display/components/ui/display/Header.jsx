@@ -63,6 +63,10 @@ const Header = () => {
 				</nav>
 
 				<div className="header__actions">
+					<div className="header__desktop-tools">
+						<DisplayMode />
+						<LanguageSwitcher />
+					</div>
 					<button
 						className={`burger${isOpen ? ' is-open' : ''}`}
 						onClick={() => setIsOpen((v) => !v)}
