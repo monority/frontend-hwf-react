@@ -1,16 +1,29 @@
-import React from 'react'
+import React, { useState, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
+import { motion, AnimatePresence } from 'motion/react'
 import LanguageSwitcher from '../LanguageSwitcher'
 import DisplayMode from '../DisplayMode'
 
+const NAV_KEYS = ['features', 'pricing', 'contact']
+
 const Header = () => {
-	const { t } = useTranslation();
+	const { t } = useTranslation()
+	const [isOpen, setIsOpen] = useState(false)
+	const headerRef = useRef(null)
+
+	useEffect(() => {
+		const handleOutside = (e) => {
+			if (headerRef.current && !headerRef.current.contains(e.target)) {
+				setIsOpen(false)
+			}
+		}
+		document.addEventListener('mousedown', handleOutside)
+		return () => document.removeEventListener('mousedown', handleOutside)
+	}, [])
 
 	return (
-		<header id="header-container">
+		<header id="header-container" ref={headerRef}>
 			<div className="container header__container">
-				<div className="header__branding">
-				</div>
 				<nav id="nav-container" role="navigation">
 					<div className="element">
 						<svg
@@ -26,58 +39,87 @@ const Header = () => {
 								strokeLinecap="round"
 								strokeLinejoin="round"
 							/>
-
 							<circle cx="256" cy="214" r="28" fill="currentColor" />
-
 							<path
 								d="M212 286c0-27 20-46 44-46s44 19 44 46v8h-88z"
 								fill="currentColor"
 							/>
-
-							<path
-								d="M190 318v40"
-								stroke="currentColor"
-								strokeWidth="18"
-								strokeLinecap="round"
-							/>
-							<path
-								d="M256 318v58"
-								stroke="currentColor"
-								strokeWidth="18"
-								strokeLinecap="round"
-							/>
-							<path
-								d="M322 318v40"
-								stroke="currentColor"
-								strokeWidth="18"
-								strokeLinecap="round"
-							/>
-
+							<path d="M190 318v40" stroke="currentColor" strokeWidth="18" strokeLinecap="round" />
+							<path d="M256 318v58" stroke="currentColor" strokeWidth="18" strokeLinecap="round" />
+							<path d="M322 318v40" stroke="currentColor" strokeWidth="18" strokeLinecap="round" />
 							<circle cx="190" cy="394" r="12" fill="currentColor" />
 							<circle cx="256" cy="412" r="12" fill="currentColor" />
 							<circle cx="322" cy="394" r="12" fill="currentColor" />
 						</svg>
-						<p className='element__title'>Human<strong>Work</strong>Force</p>
+						<p className="element__title">Human<strong>Work</strong>Force</p>
 					</div>
 					<ul className="header__nav-list">
-
-
-						<li className="header__nav-item">
-							<p>{t('header.features')}</p>
-						</li>
-						<li className="header__nav-item">
-							<p>{t('header.pricing')}</p>
-						</li>
-						<li className="header__nav-item">
-							<p>{t('header.contact')}</p>
-						</li>
+						{NAV_KEYS.map((key) => (
+							<li key={key} className="header__nav-item">
+								<p>{t(`header.${key}`)}</p>
+							</li>
+						))}
 					</ul>
 				</nav>
+
 				<div className="header__actions">
-					<DisplayMode />
-					<LanguageSwitcher />
+					<button
+						className={`burger${isOpen ? ' is-open' : ''}`}
+						onClick={() => setIsOpen((v) => !v)}
+						aria-label="Toggle menu"
+						aria-expanded={isOpen}
+					>
+						<motion.span
+							animate={isOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }}
+							transition={{ duration: 0.22, ease: [0.4, 0, 0.2, 1] }}
+						/>
+						<motion.span
+							animate={isOpen ? { opacity: 0, scaleX: 0.4 } : { opacity: 1, scaleX: 1 }}
+							transition={{ duration: 0.18, ease: [0.4, 0, 0.2, 1] }}
+						/>
+						<motion.span
+							animate={isOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }}
+							transition={{ duration: 0.22, ease: [0.4, 0, 0.2, 1] }}
+						/>
+					</button>
 				</div>
 			</div>
+
+			<AnimatePresence>
+				{isOpen && (
+					<motion.div
+						className="mobile-nav"
+						initial={{ opacity: 0, y: -8, scale: 0.97 }}
+						animate={{ opacity: 1, y: 0, scale: 1 }}
+						exit={{ opacity: 0, y: -8, scale: 0.97 }}
+						transition={{ duration: 0.22, ease: [0.4, 0, 0.2, 1] }}
+					>
+						<ul className="mobile-nav__list">
+							{NAV_KEYS.map((key, i) => (
+								<motion.li
+									key={key}
+									className="mobile-nav__item"
+									initial={{ opacity: 0, x: -10 }}
+									animate={{ opacity: 1, x: 0 }}
+									transition={{ delay: i * 0.055 + 0.06, duration: 0.18, ease: [0.4, 0, 0.2, 1] }}
+									onClick={() => setIsOpen(false)}
+								>
+									{t(`header.${key}`)}
+								</motion.li>
+							))}
+						</ul>
+						<motion.div
+							className="mobile-nav__tools"
+							initial={{ opacity: 0, y: 8 }}
+							animate={{ opacity: 1, y: 0 }}
+							transition={{ delay: 0.18, duration: 0.2, ease: [0.4, 0, 0.2, 1] }}
+						>
+							<DisplayMode />
+							<LanguageSwitcher />
+						</motion.div>
+					</motion.div>
+				)}
+			</AnimatePresence>
 		</header>
 	)
 }

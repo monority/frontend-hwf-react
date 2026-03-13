@@ -69,11 +69,7 @@
 
         /* Font tokens */
         --font-default: 'Inter', sans-serif;
-        --font-size-xs: 1.2rem;
-        --font-size-sm: 1.35rem;
-        --font-size-md: 1.5rem;
-        --font-size-lg: 1.8rem;
-        --font-size-xl: 2.4rem;
+        --font-size-unit: 0.05rem;
 
         /* Transition tokens */
         --transition-fast: 0.15s ease-in-out;
@@ -113,50 +109,5 @@
         --warning: oklch(75.659% 0.13791 73.503);
         --ring: oklch(56% 0.13 257 / 0.35);
         --highlight: oklch(22.213% 0.00003 271.152);
-    }
-
-    [data-theme="blue"] {
-        --primary: oklch(100% 0.00011 271.152);
-        --secondary: oklch(96% 0.01 255);
-        --accent: oklch(55.504% 0.19813 259.943);
-        --danger: oklch(62.625% 0.2079 29.319);
-        --success: oklch(70.466% 0.13983 168.621);
-        --warning: oklch(73.064% 0.16434 64.639);
-        --ring: oklch(57.94% 0.15495 249.976 / 0.438);
-        --highlight: oklch(18.22% 0.00002 271.152);
-    }
-
-    [data-theme="orange"] {
-        --primary: oklch(98% 0.02 50);
-        --accent: oklch(58% 0.18 48);
-        --secondary: color-mix(in oklch, var(--primary), var(--accent) 8%);
-        --danger: oklch(62% 0.22 29);
-        --success: oklch(66% 0.13 165);
-        --warning: oklch(78% 0.16 72);
-        --ring: oklch(72% 0.12 50 / 0.4);
-        --highlight: oklch(28% 0.03 45);
-    }
-
-    [data-theme="high-contrast"] {
-        --primary: oklch(8% 0 0);
-        --secondary: oklch(14% 0 0);
-        --accent: oklch(70% 0.19 255);
-        --danger: oklch(72% 0.22 29);
-        --success: oklch(78% 0.18 157);
-        --warning: oklch(86% 0.18 91);
-        --ring: oklch(96% 0 0 / 0.55);
-        --highlight: oklch(100% 0 0);
-    }
-}
-
-@layer utilities {
-    .visually-hidden {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-        border: 0;
     }
 }
