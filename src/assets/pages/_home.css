@@ -26,9 +26,17 @@
         gap: calc(var(--space-unit) * 4);
     }
 
+    .hero__container {
+        gap: calc(var(--space-unit) * 32);
+    }
+
     .hero__interaction {
         display: flex;
         gap: calc(var(--space-unit) * 4);
+    }
+
+    .hero__prompt {
+        width: clamp(28rem, 70vw, 52rem);
     }
 
     p,

@@ -10,7 +10,8 @@
         "actionsLabel": "Hero actions",
         "getStarted": "Get Started",
         "secondaryCta": "Learn More",
-        "ourAis": "Our AIs"
+        "ourAis": "Our AIs",
+        "textareaPlaceholder": "Type your prompt here..."
     },
     "header": {
         "home": "Home",

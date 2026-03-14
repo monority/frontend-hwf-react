@@ -16,6 +16,7 @@
         "actionsLabel": "Actions du héros",
         "getStarted": "Commencer",
         "secondaryCta": "En savoir plus",
-        "ourAis": "Nos IA"
+        "ourAis": "Nos IA",
+        "textareaPlaceholder": "Tapez votre prompt ici..."
     }
 }

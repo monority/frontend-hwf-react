@@ -1,6 +1,7 @@
 ﻿import React from 'react'
 import { useTranslation } from 'react-i18next'
 import Button from '../../components/utils/ui/Button'
+import Textarea from '../../components/utils/ui/Textarea'
 
 const Hero = () => {
 	const { t } = useTranslation()
@@ -32,6 +33,14 @@ const Hero = () => {
 						</div>
 
 					</div>
+				</div>
+				<div className="container__prompt">
+					<Textarea
+						placeholder={t('hero.textareaPlaceholder')}
+						size="lg"
+						variant="prompt"
+						containerClassName="hero__prompt"
+					/>
 				</div>
 
 			</div>
