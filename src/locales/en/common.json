@@ -18,5 +18,28 @@
         "features": "Features",
         "pricing": "Pricing",
         "contact": "Contact"
+    },
+    "steps": {
+        "title": "Boost your productivity with",
+        "titleHighlight": "3 easy steps",
+        "subtitle": "From setup to results in minutes — no technical knowledge needed.",
+        "listLabel": "Productivity steps",
+        "step1": {
+            "title": "Connect your tools",
+            "description": "Plug in your favourite apps and services in seconds. Our agent seamlessly integrates with your existing workflow."
+        },
+        "step2": {
+            "title": "Define your goals",
+            "description": "Tell the AI what you want to accomplish. Plain language is enough — no prompting expertise required."
+        },
+        "step3": {
+            "title": "Let the AI work",
+            "description": "Sit back while the agent executes tasks, monitors progress, and delivers results automatically."
+        }
+    },
+    "powered": {
+        "title": "Powered by top tech enterprises",
+        "text": "A random selection of enterprise leaders in technology and AI.",
+        "listLabel": "Random enterprise partners"
     }
 }

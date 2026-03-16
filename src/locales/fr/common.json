@@ -18,5 +18,28 @@
         "secondaryCta": "En savoir plus",
         "ourAis": "Nos IA",
         "textareaPlaceholder": "Tapez votre prompt ici..."
+    },
+    "steps": {
+        "title": "Boostez votre productivité avec",
+        "titleHighlight": "3 étapes simples",
+        "subtitle": "De l'installation aux résultats en quelques minutes — aucune expertise technique requise.",
+        "listLabel": "Étapes de productivité",
+        "step1": {
+            "title": "Connectez vos outils",
+            "description": "Branchez vos applications et services préférés en quelques secondes. Notre agent s'intègre parfaitement à votre flux de travail existant."
+        },
+        "step2": {
+            "title": "Définissez vos objectifs",
+            "description": "Dites à l'IA ce que vous souhaitez accomplir. Le langage naturel suffit — aucune expertise en prompting nécessaire."
+        },
+        "step3": {
+            "title": "Laissez l'IA travailler",
+            "description": "Asseyez-vous pendant que l'agent exécute les tâches, surveille la progression et livre les résultats automatiquement."
+        }
+    },
+    "powered": {
+        "title": "Propulsé par les meilleures entreprises tech",
+        "text": "Une sélection aléatoire de leaders d'entreprise en technologie et IA.",
+        "listLabel": "Partenaires entreprises aléatoires"
     }
 }

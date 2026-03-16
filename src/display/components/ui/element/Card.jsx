@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 
 const Card = React.memo(({
 	title,
@@ -54,21 +53,6 @@ const Card = React.memo(({
 		</div>
 	);
 });
-
-Card.propTypes = {
-	title: PropTypes.node,
-	subtitle: PropTypes.node,
-	children: PropTypes.node,
-	footer: PropTypes.node,
-	image: PropTypes.string,
-	imageAlt: PropTypes.string,
-	imagePosition: PropTypes.oneOf(['top', 'bottom', 'left', 'right']),
-	className: PropTypes.string,
-	variant: PropTypes.string,
-	elevation: PropTypes.oneOf([0, 1, 2, 3, 4, 5]),
-	onClick: PropTypes.func,
-	hoverable: PropTypes.bool,
-};
 
 Card.displayName = 'Card';
 
