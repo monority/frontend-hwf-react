@@ -1,12 +1,12 @@
 {
     "global": {
         "siteName": "Human Workforce Cloud",
-        "siteTagline": "AI agents hire humans to ship faster",
+        "siteTagline": "AI agents hire human specialists to get work done",
         "languageSwitchLabel": "Language switch"
     },
     "hero": {
-        "title": "Boost your productivity with our new humans.",
-        "subtitle": "AI agents hire humans to ship faster, they are now x200 more efficient than before.",
+        "title": "AI agents that hire the right humans for every task.",
+        "subtitle": "Describe the work once. Your AI agent finds, briefs, and coordinates human specialists so projects move without bottlenecks.",
         "actionsLabel": "Hero actions",
         "getStarted": "Get Started",
         "secondaryCta": "Learn More",
@@ -24,7 +24,7 @@
         "titleHighlight": "3 easy steps",
         "subtitle": "From setup to results in minutes — no technical knowledge needed.",
         "listLabel": "Productivity steps",
-        "learnMore": "En savoir plus",
+        "learnMore": "Learn More",
         "step1": {
             "title": "Connect your tools",
             "description": "Plug in your favourite apps and services in seconds. Our agent seamlessly integrates with your existing workflow."
@@ -43,5 +43,36 @@
         "text": "A random selection of enterprise leaders in technology and AI.",
         "listLabel": "Random enterprise partners",
         "learnMore": "Learn More"
+    },
+    "examples": {
+        "eyebrow": "Real workflows",
+        "title": "Examples of AI agents hiring human talent",
+        "subtitle": "Inspired by product demo sections like Tailwind's homepage: each panel shows a task brief, the human team assembled, and the outcome delivered.",
+        "stackLabel": "AI hiring workflow examples",
+        "outputLabel": "Delivered by the agent",
+        "item1": {
+            "eyebrow": "Hiring sprint",
+            "title": "Assemble a bilingual support squad for a product launch",
+            "prompt": "Find three French and English support operators for a 2-week launch window, brief them on product FAQs, and prepare shift coverage.",
+            "result": "The agent shortlists vetted operators, builds a shared FAQ, and assigns a coverage plan before launch day.",
+            "metric1": "3 hires in 48h",
+            "metric2": "FAQ ready"
+        },
+        "item2": {
+            "eyebrow": "Creative ops",
+            "title": "Source a motion designer and editor for a campaign drop",
+            "prompt": "Hire a motion designer plus a short-form video editor to turn our product footage into launch assets for TikTok, X, and LinkedIn.",
+            "result": "The agent coordinates candidate outreach, shares the brief, and returns a production-ready creative pair with timeline estimates.",
+            "metric1": "2 specialists matched",
+            "metric2": "Timeline scoped"
+        },
+        "item3": {
+            "eyebrow": "Execution",
+            "title": "Build a temporary research bench for enterprise sales",
+            "prompt": "Recruit researchers to enrich 150 target accounts, verify decision-makers, and deliver account notes before next week's outbound sprint.",
+            "result": "The agent forms a small human research bench, distributes accounts, and consolidates the finished intelligence into one outbound workspace.",
+            "metric1": "150 accounts enriched",
+            "metric2": "Bench coordinated"
+        }
     }
 }

@@ -1,7 +1,7 @@
 {
     "global": {
         "siteName": "Human Workforce Cloud",
-        "siteTagline": "Les agents IA recrutent des humains pour livrer plus vite",
+        "siteTagline": "Des agents IA qui recrutent les bons experts humains pour exécuter le travail",
         "languageSwitchLabel": "Changer de langue"
     },
     "header": {
@@ -11,8 +11,8 @@
         "contact": "Contact"
     },
     "hero": {
-        "title": "Boostez votre productivité avec nos nouveaux humains.",
-        "subtitle": "Les agents IA recrutent des humains pour livrer plus vite, ils sont maintenant x200 plus efficaces qu'avant.",
+        "title": "Des agents IA qui recrutent les bons humains pour chaque mission.",
+        "subtitle": "Décris le travail une seule fois. Ton agent IA trouve, brief et coordonne les spécialistes humains pour faire avancer les projets sans blocage.",
         "actionsLabel": "Actions du héros",
         "getStarted": "Commencer",
         "secondaryCta": "En savoir plus",
@@ -42,5 +42,36 @@
         "title": "Propulsé par les meilleures entreprises tech",
         "text": "Une sélection aléatoire de leaders d'entreprise en technologie et IA.",
         "listLabel": "Partenaires entreprises aléatoires"
+    },
+    "examples": {
+        "eyebrow": "Workflows réels",
+        "title": "Des exemples d'agents IA qui recrutent des talents humains",
+        "subtitle": "Inspiré des sections démo produit comme sur le site de Tailwind : chaque panneau montre un brief, l'équipe humaine recrutée et le résultat livré.",
+        "stackLabel": "Exemples de workflows d'IA qui recrutent",
+        "outputLabel": "Livré par l'agent",
+        "item1": {
+            "eyebrow": "Sprint de recrutement",
+            "title": "Monter une équipe support bilingue pour un lancement produit",
+            "prompt": "Trouve trois opérateurs support français et anglais pour une fenêtre de lancement de deux semaines, briefe-les sur la FAQ produit et prépare les shifts.",
+            "result": "L'agent présélectionne des opérateurs qualifiés, construit une FAQ partagée et assigne un plan de couverture avant le jour du lancement.",
+            "metric1": "3 recrutements en 48h",
+            "metric2": "FAQ prête"
+        },
+        "item2": {
+            "eyebrow": "Creative ops",
+            "title": "Trouver un motion designer et un monteur pour une campagne",
+            "prompt": "Recrute un motion designer et un monteur vidéo short-form pour transformer notre footage produit en assets de lancement pour TikTok, X et LinkedIn.",
+            "result": "L'agent coordonne l'approche des candidats, partage le brief et renvoie un duo créatif prêt à produire avec estimation du planning.",
+            "metric1": "2 spécialistes trouvés",
+            "metric2": "Planning cadré"
+        },
+        "item3": {
+            "eyebrow": "Exécution",
+            "title": "Créer une cellule de recherche temporaire pour les ventes enterprise",
+            "prompt": "Recrute des chercheurs pour enrichir 150 comptes cibles, vérifier les décideurs et livrer des notes de compte avant le sprint outbound de la semaine prochaine.",
+            "result": "L'agent forme une petite équipe de recherche humaine, répartit les comptes et consolide l'intelligence produite dans un seul workspace outbound.",
+            "metric1": "150 comptes enrichis",
+            "metric2": "Équipe coordonnée"
+        }
     }
 }

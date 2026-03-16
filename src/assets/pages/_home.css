@@ -92,6 +92,173 @@
     }
 }
 
+#examples {
+    .examples__container {
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+        gap: calc(var(--space-unit) * 6);
+        align-items: start;
+    }
+
+    .examples__intro {
+        position: sticky;
+        top: calc(var(--space-unit) * 8);
+    }
+
+    .examples__eyebrow {
+        margin-bottom: calc(var(--space-unit) * 1.5);
+        color: var(--accent);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+    }
+
+    .examples__title {
+        max-width: 12ch;
+        margin-bottom: calc(var(--space-unit) * 2.5);
+    }
+
+    .examples__subtitle {
+        max-width: 32rem;
+        color: color-mix(in oklch, var(--highlight) 70%, var(--primary));
+        line-height: 1.7;
+    }
+
+    .examples__stack {
+        display: flex;
+        flex-direction: column;
+        gap: calc(var(--space-unit) * 3);
+    }
+
+    .examples__panel {
+        border-radius: calc(var(--radius-unit) * 7);
+        border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
+        background:
+            radial-gradient(circle at top right, color-mix(in oklch, var(--accent) 14%, transparent), transparent 35%),
+            linear-gradient(180deg, color-mix(in oklch, var(--primary) 86%, black), color-mix(in oklch, var(--primary) 95%, black));
+        box-shadow: 0 22px 54px color-mix(in oklch, black 48%, transparent);
+        overflow: hidden;
+    }
+
+    .examples__panel-topbar {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.95rem 1rem;
+        border-bottom: 1px solid color-mix(in oklch, var(--highlight) 8%, transparent);
+        background-color: color-mix(in oklch, var(--highlight) 3%, transparent);
+    }
+
+    .examples__dot {
+        width: 0.62rem;
+        height: 0.62rem;
+        border-radius: 50%;
+        display: inline-block;
+    }
+
+    .examples__dot--rose {
+        background-color: #fb7185;
+    }
+
+    .examples__dot--amber {
+        background-color: #f59e0b;
+    }
+
+    .examples__dot--emerald {
+        background-color: #34d399;
+    }
+
+    .examples__panel-id {
+        margin-left: auto;
+        color: color-mix(in oklch, var(--highlight) 50%, var(--primary));
+        font-size: 0.76rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+    }
+
+    .examples__panel-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+        gap: 1px;
+        background-color: color-mix(in oklch, var(--highlight) 8%, transparent);
+    }
+
+    .examples__brief,
+    .examples__output {
+        min-height: 100%;
+        padding: calc(var(--space-unit) * 3.5);
+        background-color: color-mix(in oklch, var(--primary) 96%, black);
+    }
+
+    .examples__label {
+        display: inline-block;
+        margin-bottom: calc(var(--space-unit) * 1.4);
+        color: color-mix(in oklch, var(--highlight) 56%, var(--primary));
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+    }
+
+    .examples__panel-title {
+        margin-bottom: calc(var(--space-unit) * 1.8);
+        font-size: clamp(1.15rem, 2vw, 1.6rem);
+        line-height: 1.15;
+        max-width: 18ch;
+    }
+
+    .examples__panel-text {
+        color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
+        line-height: 1.7;
+    }
+
+    .examples__panel-text--strong {
+        color: var(--highlight);
+        font-weight: 500;
+    }
+
+    .examples__metrics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: calc(var(--space-unit) * 2.5);
+    }
+
+    .examples__metric {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.2rem;
+        padding: 0.45rem 0.85rem;
+        border-radius: 999px;
+        border: 1px solid color-mix(in oklch, var(--accent) 28%, transparent);
+        background-color: color-mix(in oklch, var(--accent) 12%, transparent);
+        color: color-mix(in oklch, var(--highlight) 92%, var(--primary));
+        font-size: 0.84rem;
+        font-weight: 600;
+    }
+
+    @media (max-width: 960px) {
+        .examples__container {
+            grid-template-columns: 1fr;
+        }
+
+        .examples__intro {
+            position: static;
+        }
+
+        .examples__title {
+            max-width: 18ch;
+        }
+    }
+
+    @media (max-width: 720px) {
+        .examples__panel-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
 #steps {
     .steps__container {
         display: flex;
