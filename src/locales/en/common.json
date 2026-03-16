@@ -24,6 +24,7 @@
         "titleHighlight": "3 easy steps",
         "subtitle": "From setup to results in minutes — no technical knowledge needed.",
         "listLabel": "Productivity steps",
+        "learnMore": "En savoir plus",
         "step1": {
             "title": "Connect your tools",
             "description": "Plug in your favourite apps and services in seconds. Our agent seamlessly integrates with your existing workflow."
@@ -40,6 +41,7 @@
     "powered": {
         "title": "Powered by top tech enterprises",
         "text": "A random selection of enterprise leaders in technology and AI.",
-        "listLabel": "Random enterprise partners"
+        "listLabel": "Random enterprise partners",
+        "learnMore": "Learn More"
     }
 }

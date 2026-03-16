@@ -1,6 +1,7 @@
 import React from 'react'
 import { useTranslation } from 'react-i18next'
 import Card from '../../components/ui/element/Card'
+import Button from '../../components/utils/ui/Button'
 
 const Steps = () => {
     const { t } = useTranslation()
@@ -56,7 +57,13 @@ const Steps = () => {
                         </li>
                     ))}
                 </ol>
+                <div className="steps__button">
+                    <Button variant="primary" size="lg">
+                        {t('steps.learnMore')}
+                    </Button>
+                </div>
             </div>
+
         </section>
     )
 }

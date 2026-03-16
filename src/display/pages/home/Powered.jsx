@@ -49,6 +49,7 @@ const Powered = () => {
                         </li>
                     ))}
                 </ul>
+
             </div>
         </section>
     )
