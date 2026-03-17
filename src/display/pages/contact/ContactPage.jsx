@@ -1,13 +1,16 @@
 import React, { useMemo, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import Button from '../../components/utils/ui/Button'
 import Footer from '../../components/ui/display/Footer'
 
 const ContactPage = () => {
     const { t } = useTranslation()
+    const navigate = useNavigate()
     const [searchParams] = useSearchParams()
     const selectedPlan = searchParams.get('plan')
+    const intent = searchParams.get('intent')
+    const track = searchParams.get('track')
 
     const planLabel = useMemo(() => {
         if (selectedPlan === 'starter' || selectedPlan === 'pro' || selectedPlan === 'team') {
@@ -16,11 +19,31 @@ const ContactPage = () => {
         return ''
     }, [selectedPlan, t])
 
+    const initialMessage = useMemo(() => {
+        if (planLabel) {
+            return t('contactPage.form.prefillMessage', { plan: planLabel })
+        }
+        if (intent === 'demo') {
+            if (track) {
+                const trackLabel = t(`demoPage.tracks.${track}.title`)
+                return t('contactPage.form.prefillDemoTrackMessage', { track: trackLabel })
+            }
+            return t('contactPage.form.prefillDemoMessage')
+        }
+        if (intent === 'start') {
+            return t('contactPage.form.prefillStartMessage')
+        }
+        if (intent === 'help') {
+            return t('contactPage.form.prefillHelpMessage')
+        }
+        return ''
+    }, [intent, planLabel, t, track])
+
     const [formData, setFormData] = useState({
         name: '',
         email: '',
         company: '',
-        message: planLabel ? t('contactPage.form.prefillMessage', { plan: planLabel }) : '',
+        message: initialMessage,
     })
     const [errors, setErrors] = useState({})
     const [submitState, setSubmitState] = useState('idle')
@@ -87,8 +110,21 @@ const ContactPage = () => {
                 name: '',
                 email: '',
                 company: '',
-                message: planLabel ? t('contactPage.form.prefillMessage', { plan: planLabel }) : '',
+                message: initialMessage,
             })
+            const source = intent || (selectedPlan ? 'pricing' : 'contact')
+            const nextParams = new URLSearchParams()
+            nextParams.set('source', source)
+
+            const utmSource = searchParams.get('utm_source')
+            const utmMedium = searchParams.get('utm_medium')
+            const utmCampaign = searchParams.get('utm_campaign')
+
+            if (utmSource) nextParams.set('utm_source', utmSource)
+            if (utmMedium) nextParams.set('utm_medium', utmMedium)
+            if (utmCampaign) nextParams.set('utm_campaign', utmCampaign)
+
+            navigate(`/contact/success?${nextParams.toString()}`, { replace: true })
         } catch {
             setSubmitState('error')
         }

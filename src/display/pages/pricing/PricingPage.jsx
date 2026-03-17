@@ -50,7 +50,7 @@ const PricingPage = () => {
                                 <Button
                                     variant={plan === 'pro' ? 'primary' : 'secondary'}
                                     fullWidth
-                                    onClick={() => navigate(`/contact?plan=${plan}`)}
+                                    onClick={() => navigate(`/contact?plan=${plan}&intent=pricing&utm_source=website&utm_medium=pricing_card&utm_campaign=pricing_conversion`)}
                                 >
                                     {t(`pricingPage.${plan}.cta`)}
                                 </Button>

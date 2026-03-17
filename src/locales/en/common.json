@@ -349,6 +349,10 @@
             "submit": "Send message",
             "selectedPlan": "Selected plan: {{plan}}",
             "prefillMessage": "I am interested in the {{plan}} plan. Please contact me with implementation details.",
+            "prefillDemoMessage": "I would like to book a product demo. Please share the next available slot.",
+            "prefillDemoTrackMessage": "I would like a demo focused on {{track}} workflows.",
+            "prefillStartMessage": "I want to start quickly. Please propose the best rollout plan for my team.",
+            "prefillHelpMessage": "I need help finding the right workflow setup for my use case.",
             "errors": {
                 "nameRequired": "Please enter your full name.",
                 "nameShort": "Name must contain at least 2 characters.",
@@ -381,6 +385,70 @@
                 "time": "11:30 - 12:00 CET"
             }
         }
+    },
+    "demoPage": {
+        "eyebrow": "Demo",
+        "title": "Book a guided product walkthrough",
+        "subtitle": "Choose the track that matches your team, and we will tailor the walkthrough to your workflows.",
+        "tracksTitle": "Select your demo track",
+        "tracksLabel": "Demo track list",
+        "trackCta": "Request this demo",
+        "tracks": {
+            "operations": {
+                "title": "Operations demo",
+                "text": "Workflow orchestration, approval chains, and SLA tracking for operations leaders."
+            },
+            "sales": {
+                "title": "Revenue demo",
+                "text": "Lead research, account enrichment, and outbound execution for sales teams."
+            },
+            "support": {
+                "title": "Support demo",
+                "text": "Ticket triage, multilingual routing, and QA loops for customer support."
+            }
+        }
+    },
+    "contactSuccessPage": {
+        "eyebrow": "Success",
+        "title": "Your request has been sent",
+        "subtitle": "Our team has received your details and will get back to you with the next steps shortly.",
+        "source": "Request source: {{source}}",
+        "primaryCta": "Back to home",
+        "secondaryCta": "Choose a time slot"
+    },
+    "thankYouPage": {
+        "eyebrow": "Thank you",
+        "title": "Final step: pick your preferred time",
+        "subtitle": "Select one of the available slots and our team will confirm your session by email.",
+        "source": "Lead source: {{source}}",
+        "calendarTitle": "Available slots this week",
+        "calendarLabel": "Calendar slots",
+        "slotCta": "Select slot",
+        "slot1": {
+            "day": "Monday",
+            "time": "10:00 - 10:30 CET"
+        },
+        "slot2": {
+            "day": "Tuesday",
+            "time": "15:00 - 15:30 CET"
+        },
+        "slot3": {
+            "day": "Thursday",
+            "time": "09:00 - 09:30 CET"
+        },
+        "slot4": {
+            "day": "Friday",
+            "time": "13:30 - 14:00 CET"
+        },
+        "primaryCta": "Return home",
+        "secondaryCta": "Read resources"
+    },
+    "notFound": {
+        "eyebrow": "Error 404",
+        "title": "This page does not exist",
+        "subtitle": "The page may have moved or the URL might be incorrect. You can go back home or contact us.",
+        "primaryCta": "Go to homepage",
+        "secondaryCta": "Contact support"
     },
     "aboutPage": {
         "eyebrow": "About",

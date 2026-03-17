@@ -21,10 +21,10 @@ const FeaturesPage = () => {
                     </h1>
                     <p className="features-page__subtitle">{t('featuresPage.subtitle')}</p>
                     <div className="features-page__actions">
-                        <Button variant="primary" size="lg" onClick={() => navigate('/contact')}>
+                        <Button variant="primary" size="lg" onClick={() => navigate('/contact?intent=start')}>
                             {t('featuresPage.primaryCta')}
                         </Button>
-                        <Button variant="secondary" size="lg" onClick={() => navigate('/pricing')}>
+                        <Button variant="secondary" size="lg" onClick={() => navigate('/demo?utm_source=website&utm_medium=cta&utm_campaign=features_demo')}>
                             {t('featuresPage.secondaryCta')}
                         </Button>
                     </div>

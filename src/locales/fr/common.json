@@ -348,6 +348,10 @@
             "submit": "Envoyer",
             "selectedPlan": "Plan sélectionné : {{plan}}",
             "prefillMessage": "Je suis intéressé par le plan {{plan}}. Merci de me contacter avec les détails d'implémentation.",
+            "prefillDemoMessage": "Je souhaite réserver une démonstration produit. Merci de partager le prochain créneau disponible.",
+            "prefillDemoTrackMessage": "Je souhaite une démo orientée sur les workflows {{track}}.",
+            "prefillStartMessage": "Je veux démarrer rapidement. Merci de proposer le meilleur plan de déploiement pour mon équipe.",
+            "prefillHelpMessage": "J'ai besoin d'aide pour définir le bon setup workflow pour mon cas d'usage.",
             "errors": {
                 "nameRequired": "Veuillez saisir votre nom complet.",
                 "nameShort": "Le nom doit contenir au moins 2 caractères.",
@@ -380,6 +384,70 @@
                 "time": "11:30 - 12:00 CET"
             }
         }
+    },
+    "demoPage": {
+        "eyebrow": "Démo",
+        "title": "Réservez une démonstration guidée du produit",
+        "subtitle": "Choisissez le parcours adapté à votre équipe, nous personnalisons la démo selon vos workflows.",
+        "tracksTitle": "Sélectionnez votre parcours de démo",
+        "tracksLabel": "Liste des parcours de démo",
+        "trackCta": "Demander cette démo",
+        "tracks": {
+            "operations": {
+                "title": "Démo opérations",
+                "text": "Orchestration de workflows, circuits de validation et suivi SLA pour les équipes ops."
+            },
+            "sales": {
+                "title": "Démo revenue",
+                "text": "Recherche leads, enrichissement comptes et exécution outbound pour les équipes sales."
+            },
+            "support": {
+                "title": "Démo support",
+                "text": "Tri des tickets, routage multilingue et boucles QA pour le support client."
+            }
+        }
+    },
+    "contactSuccessPage": {
+        "eyebrow": "Succès",
+        "title": "Votre demande a été envoyée",
+        "subtitle": "Notre équipe a bien reçu vos informations et vous recontactera rapidement avec les prochaines étapes.",
+        "source": "Source de la demande : {{source}}",
+        "primaryCta": "Retour à l'accueil",
+        "secondaryCta": "Choisir un créneau"
+    },
+    "thankYouPage": {
+        "eyebrow": "Merci",
+        "title": "Dernière étape : choisissez votre créneau",
+        "subtitle": "Sélectionnez un créneau disponible et notre équipe confirmera votre session par e-mail.",
+        "source": "Source du lead : {{source}}",
+        "calendarTitle": "Créneaux disponibles cette semaine",
+        "calendarLabel": "Créneaux calendrier",
+        "slotCta": "Sélectionner",
+        "slot1": {
+            "day": "Lundi",
+            "time": "10:00 - 10:30 CET"
+        },
+        "slot2": {
+            "day": "Mardi",
+            "time": "15:00 - 15:30 CET"
+        },
+        "slot3": {
+            "day": "Jeudi",
+            "time": "09:00 - 09:30 CET"
+        },
+        "slot4": {
+            "day": "Vendredi",
+            "time": "13:30 - 14:00 CET"
+        },
+        "primaryCta": "Retour accueil",
+        "secondaryCta": "Lire les ressources"
+    },
+    "notFound": {
+        "eyebrow": "Erreur 404",
+        "title": "Cette page n'existe pas",
+        "subtitle": "La page a peut-être été déplacée ou l'URL est incorrecte. Vous pouvez revenir à l'accueil ou nous contacter.",
+        "primaryCta": "Aller à l'accueil",
+        "secondaryCta": "Contacter le support"
     },
     "aboutPage": {
         "eyebrow": "À propos",

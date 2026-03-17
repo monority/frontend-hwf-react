@@ -1,13 +1,19 @@
 #about-page-hero,
+#demo-page-hero,
 #use-cases-page-hero,
 #integrations-page-hero,
 #security-page-hero,
 #resources-page-hero,
 #legal-page-hero,
-#testimonials-page-hero {
+#testimonials-page-hero,
+#contact-success-page,
+#not-found-page,
+#thank-you-page {
     margin-top: 16rem;
 }
 
+#demo-page-tracks,
+#thank-you-calendar,
 #about-page-values,
 #about-page-timeline,
 #about-page-metrics,
@@ -20,6 +26,41 @@
 #legal-page-docs,
 #testimonials-page-list {
     margin-top: 11rem;
+}
+
+.thank-you__calendar {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: calc(var(--space-unit) * 2);
+}
+
+.thank-you__slot {
+    padding: calc(var(--space-unit) * 3);
+    border-radius: calc(var(--radius-unit) * 5);
+    border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
+    background: color-mix(in oklch, var(--highlight) 3%, var(--primary));
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--space-unit) * 1.2);
+}
+
+.thank-you__slot-day {
+    color: color-mix(in oklch, var(--highlight) 88%, var(--primary));
+    font-weight: 600;
+}
+
+.thank-you__slot-time {
+    color: color-mix(in oklch, var(--highlight) 62%, var(--primary));
+    margin-bottom: calc(var(--space-unit) * 1.2);
+}
+
+.contact-success__source {
+    align-self: center;
+    padding: 0.45rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid color-mix(in oklch, var(--accent) 44%, transparent);
+    background: color-mix(in oklch, var(--accent) 12%, transparent);
+    color: color-mix(in oklch, var(--highlight) 90%, var(--primary));
 }
 
 .extra-page__hero-container {
@@ -222,15 +263,21 @@
 @media (max-width: 760px) {
 
     #about-page-hero,
+    #demo-page-hero,
     #use-cases-page-hero,
     #integrations-page-hero,
     #security-page-hero,
     #resources-page-hero,
     #legal-page-hero,
-    #testimonials-page-hero {
+    #testimonials-page-hero,
+    #contact-success-page,
+    #not-found-page,
+    #thank-you-page {
         margin-top: 10rem;
     }
 
+    #demo-page-tracks,
+    #thank-you-calendar,
     #about-page-values,
     #about-page-timeline,
     #about-page-metrics,
@@ -247,7 +294,8 @@
 
     .extra-page__grid--4,
     .extra-page__grid--3,
-    .extra-page__before-after {
+    .extra-page__before-after,
+    .thank-you__calendar {
         grid-template-columns: 1fr;
     }
 
