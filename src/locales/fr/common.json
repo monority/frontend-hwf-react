@@ -35,7 +35,28 @@
         "getStarted": "Commencer",
         "secondaryCta": "En savoir plus",
         "ourAis": "Nos IA",
-        "textareaPlaceholder": "Tapez votre prompt ici..."
+        "textareaPlaceholder": "Décrivez votre mission : recrutement, brief, délais de lancement et résultat attendu...",
+        "assistantBadge": "Orchestrateur IA",
+        "statusReady": "Prêt à construire",
+        "statusGenerating": "Génération du plan d'exécution...",
+        "roleAssistant": "Assistant",
+        "roleUser": "Vous",
+        "suggestionsLabel": "Prompts suggérés",
+        "sendPrompt": "Lancer le prompt",
+        "promptNote": "Mode démo : la réponse est simulée pour présenter l'expérience produit.",
+        "initialAssistantMessage": "Donnez-moi votre objectif et vos contraintes, et je vais construire un plan d'exécution humain + IA avec timing et responsables.",
+        "fallbackResponse": "Parfait. Je peux découper cela en phases staffing, onboarding et livraison, puis proposer les responsables et SLA.",
+        "promptSuggestions": [
+            "Recruter 2 spécialistes support bilingues pour un lancement dans 10 jours",
+            "Monter une squad contenu pour 12 posts LinkedIn + X ce mois-ci",
+            "Créer une cellule SDR de recherche pour 150 comptes enterprise"
+        ],
+        "mockResponses": [
+            "Je peux lancer cela en 3 phases : sourcing, calibration et exécution. D'abord, je présélectionne 4 opérateurs sales expérimentés en outbound enterprise, puis je lance un brief test de 48 h. Vous recevez ensuite une équipe finale avec ownership des comptes et suivi KPI quotidien.",
+            "Pour le support, je recommande un pod de jour et un pod de débordement. Je configure les SLA de temps de réponse, je prépare la FAQ FR/EN et j'assigne les parcours d'escalade avant le go-live pour garder des conversations homogènes.",
+            "Je peux structurer un workflow créatif avec un stratège, un copywriter et un éditeur. Le système générera un calendrier de contenu hebdo, attribuera les slots de production et retournera les assets avec contrôle qualité avant publication.",
+            "Compris. Je vais convertir votre prompt en jalons, besoins staffing et cadence de livraison avec des handoffs clairs entre automatisation IA et experts humains."
+        ]
     },
     "steps": {
         "title": "Boostez votre productivité avec",

@@ -15,9 +15,13 @@
     .hero__container {
         position: relative;
         z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: calc(var(--space-unit) * 12);
     }
 
-    .hero__container,
     .hero__content {
         display: flex;
         align-items: center;
@@ -26,22 +30,220 @@
         gap: calc(var(--space-unit) * 4);
     }
 
-    .hero__container {
-        gap: calc(var(--space-unit) * 32);
-    }
-
     .hero__interaction {
         display: flex;
         gap: calc(var(--space-unit) * 4);
     }
 
     .hero__prompt {
-        width: clamp(28rem, 70vw, 52rem);
+        width: min(100%, 58rem);
+        padding: clamp(1rem, 3vw, 1.35rem);
+        border: 1px solid color-mix(in oklch, var(--accent) 30%, transparent);
+        border-radius: calc(var(--radius-unit) * 7);
+        background:
+            radial-gradient(circle at 88% -24%, color-mix(in oklch, var(--accent) 22%, transparent), transparent 48%),
+            linear-gradient(180deg, color-mix(in oklch, var(--primary) 84%, black), color-mix(in oklch, var(--primary) 97%, black));
+        box-shadow:
+            inset 0 1px 0 color-mix(in oklch, white 16%, transparent),
+            0 22px 64px color-mix(in oklch, black 58%, transparent);
+    }
+
+    .hero__prompt-topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.8rem;
+        padding-bottom: 0.8rem;
+        border-bottom: 1px solid color-mix(in oklch, var(--highlight) 10%, transparent);
+        margin-bottom: 0.9rem;
+    }
+
+    .hero__prompt-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.35rem 0.7rem;
+        border-radius: 999px;
+        border: 1px solid color-mix(in oklch, var(--accent) 46%, transparent);
+        background-color: color-mix(in oklch, var(--accent) 14%, transparent);
+        color: color-mix(in oklch, var(--highlight) 96%, var(--primary));
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+    }
+
+    .hero__prompt-status {
+        color: color-mix(in oklch, var(--highlight) 62%, var(--primary));
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .hero__prompt-status.is-generating {
+        color: color-mix(in oklch, var(--accent) 74%, var(--highlight));
+    }
+
+    .hero__chat-log {
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+        max-height: 16rem;
+        overflow: auto;
+        padding-right: 0.3rem;
+        margin-bottom: 0.95rem;
+    }
+
+    .hero__chat-line {
+        max-width: 92%;
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        padding: 0.8rem;
+        border-radius: 1rem;
+    }
+
+    .hero__chat-line--assistant {
+        align-self: flex-start;
+        border: 1px solid color-mix(in oklch, var(--accent) 26%, transparent);
+        background-color: color-mix(in oklch, var(--accent) 10%, transparent);
+    }
+
+    .hero__chat-line--user {
+        align-self: flex-end;
+        border: 1px solid color-mix(in oklch, var(--highlight) 16%, transparent);
+        background-color: color-mix(in oklch, var(--highlight) 6%, transparent);
+    }
+
+    .hero__chat-role {
+        font-size: 0.68rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: color-mix(in oklch, var(--highlight) 62%, var(--primary));
+        font-weight: 700;
+    }
+
+    .hero__chat-content {
+        margin: 0;
+        color: color-mix(in oklch, var(--highlight) 90%, var(--primary));
+        line-height: 1.55;
+    }
+
+    .hero__cursor {
+        display: inline-block;
+        width: 0.45rem;
+        height: 1rem;
+        margin-left: 0.2rem;
+        border-radius: 1px;
+        background-color: color-mix(in oklch, var(--accent) 80%, var(--highlight));
+        animation: heroCursorBlink 1s steps(2) infinite;
+        vertical-align: middle;
+    }
+
+    .hero__prompt-textarea {
+        margin-bottom: 0.9rem;
+    }
+
+    .hero__prompt-input {
+        min-height: 6.8rem;
+        resize: none;
+    }
+
+    .hero__prompt-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.8rem;
+    }
+
+    .hero__suggestions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.55rem;
+    }
+
+    .hero__suggestion {
+        padding: 0.42rem 0.72rem;
+        border-radius: 999px;
+        border: 1px solid color-mix(in oklch, var(--highlight) 16%, transparent);
+        background-color: color-mix(in oklch, var(--highlight) 4%, transparent);
+        color: color-mix(in oklch, var(--highlight) 82%, var(--primary));
+        font-size: 0.79rem;
+        cursor: pointer;
+        transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .hero__suggestion:hover {
+        background-color: color-mix(in oklch, var(--accent) 12%, transparent);
+        border-color: color-mix(in oklch, var(--accent) 34%, transparent);
+    }
+
+    .hero__prompt-note {
+        margin-top: 0.85rem;
+        color: color-mix(in oklch, var(--highlight) 58%, var(--primary));
+        font-size: 0.8rem;
     }
 
     p,
     h1 {
         text-align: center;
+    }
+
+    @media (max-width: 900px) {
+        .hero__interaction {
+            width: 100%;
+            flex-direction: column;
+        }
+
+        .hero__interaction .btn {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .hero__chat-line {
+            max-width: 100%;
+        }
+
+        .hero__prompt-actions {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .hero__prompt-actions .btn {
+            width: 100%;
+            max-width: 100%;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .hero__container {
+            gap: calc(var(--space-unit) * 8);
+        }
+
+        .hero__prompt {
+            padding: 0.9rem;
+        }
+
+        .hero__chat-log {
+            max-height: 14rem;
+        }
+
+        .hero__suggestion {
+            width: 100%;
+            text-align: left;
+        }
+    }
+}
+
+@keyframes heroCursorBlink {
+    0%,
+    49% {
+        opacity: 1;
+    }
+
+    50%,
+    100% {
+        opacity: 0;
     }
 }
 

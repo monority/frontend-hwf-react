@@ -11,7 +11,28 @@
         "getStarted": "Get Started",
         "secondaryCta": "Learn More",
         "ourAis": "Our AIs",
-        "textareaPlaceholder": "Type your prompt here..."
+        "textareaPlaceholder": "Describe your mission: hiring, briefing, launch timeline, and expected outcomes...",
+        "assistantBadge": "AI Orchestrator",
+        "statusReady": "Ready to draft",
+        "statusGenerating": "Generating execution plan...",
+        "roleAssistant": "Assistant",
+        "roleUser": "You",
+        "suggestionsLabel": "Suggested prompts",
+        "sendPrompt": "Run prompt",
+        "promptNote": "Demo mode: response is simulated to preview the product experience.",
+        "initialAssistantMessage": "Give me your objective and constraints, and I will assemble a human + AI execution plan with timeline and owners.",
+        "fallbackResponse": "Great brief. I can split this into staffing, onboarding, and delivery phases, then propose owners and SLA targets.",
+        "promptSuggestions": [
+            "Hire 2 bilingual support specialists for a product launch in 10 days",
+            "Build a content squad for 12 LinkedIn + X posts this month",
+            "Create an SDR research pod for 150 enterprise accounts"
+        ],
+        "mockResponses": [
+            "I can launch this in 3 phases: sourcing, calibration, and execution. First, I will shortlist 4 sales operators with outbound enterprise experience, then run a 48-hour trial brief. You will get a final squad with account ownership and daily KPI tracking.",
+            "For support, I recommend one day-shift pod and one overflow pod. I will set response-time SLAs, draft the FAQ in FR/EN, and assign escalation paths before go-live so customer conversations stay consistent.",
+            "I can structure a creative workflow with one strategist, one copywriter, and one editor. The system will generate a weekly content calendar, assign production slots, and return assets with quality checks before publishing.",
+            "Understood. I will convert your prompt into milestones, staffing requirements, and a delivery cadence with clear handoffs between AI automation and human experts."
+        ]
     },
     "header": {
         "home": "Home",
