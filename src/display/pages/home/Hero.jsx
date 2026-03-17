@@ -217,9 +217,9 @@ const Hero = () => {
 						</span>
 					</div>
 
-<div ref={chatLogRef} className="hero__chat-log" role="status" aria-live="polite">
-					{messages.map((message) => (
-						<div key={message.id} className={`hero__chat-line hero__chat-line--${message.role}${message.isError ? ' hero__chat-line--error' : ''}`}>
+					<div ref={chatLogRef} className="hero__chat-log" role="status" aria-live="polite">
+						{messages.map((message) => (
+							<div key={message.id} className={`hero__chat-line hero__chat-line--${message.role}${message.isError ? ' hero__chat-line--error' : ''}`}>
 								<span className="hero__chat-role">{message.role === 'assistant' ? t('hero.roleAssistant') : t('hero.roleUser')}</span>
 								<p className="hero__chat-content">
 									{message.content}
