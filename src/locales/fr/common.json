@@ -1,7 +1,7 @@
 {
     "global": {
         "siteName": "Human Workforce Cloud",
-        "siteTagline": "Des agents IA qui recrutent les bons experts humains pour exécuter le travail",
+        "siteTagline": "Recrutez les bons spécialistes humains pour chaque projet, en quelques heures",
         "languageSwitchLabel": "Changer de langue"
     },
     "header": {
@@ -29,34 +29,34 @@
         }
     },
     "hero": {
-        "title": "Des agents IA qui recrutent les bons humains pour chaque mission.",
-        "subtitle": "Décris le travail une seule fois. Ton agent IA trouve, brief et coordonne les spécialistes humains pour faire avancer les projets sans blocage.",
+        "title": "Les bons spécialistes humains, recrutés en quelques heures.",
+        "subtitle": "Décrivez votre projet une seule fois. Nous identifions, briefons et intégrons les professionnels humains vérifiés pour que votre équipe avance vite — sans les délais d'un recrutement classique.",
         "actionsLabel": "Actions du héros",
-        "getStarted": "Commencer",
-        "secondaryCta": "En savoir plus",
-        "ourAis": "Nos IA",
-        "textareaPlaceholder": "Décrivez votre mission : recrutement, brief, délais de lancement et résultat attendu...",
-        "assistantBadge": "Orchestrateur IA",
-        "statusReady": "Prêt à construire",
-        "statusGenerating": "Génération du plan d'exécution...",
+        "getStarted": "Trouver des spécialistes",
+        "secondaryCta": "Voir comment ça marche",
+        "ourAis": "Nos spécialistes",
+        "textareaPlaceholder": "Décrivez votre projet : le rôle, les compétences nécessaires, la date de début et les livrables attendus...",
+        "assistantBadge": "Assistant recrutement",
+        "statusReady": "Prêt à matcher",
+        "statusGenerating": "Recherche des bons profils...",
         "roleAssistant": "Assistant",
         "roleUser": "Vous",
-        "suggestionsLabel": "Prompts suggérés",
-        "sendPrompt": "Lancer le prompt",
-        "promptNote": "Mode démo : la réponse est simulée pour présenter l'expérience produit.",
-        "apiError": "Impossible de contacter l'IA — vérifiez votre connexion ou votre clé API puis réessayez.",
-        "initialAssistantMessage": "Donnez-moi votre objectif et vos contraintes, et je vais construire un plan d'exécution humain + IA avec timing et responsables.",
-        "fallbackResponse": "Parfait. Je peux découper cela en phases staffing, onboarding et livraison, puis proposer les responsables et SLA.",
+        "suggestionsLabel": "Demandes suggérées",
+        "sendPrompt": "Trouver un talent",
+        "promptNote": "Mode démo : la réponse est simulée pour présenter l'expérience de recrutement.",
+        "apiError": "Impossible de contacter l'assistant — vérifiez votre connexion ou votre clé API puis réessayez.",
+        "initialAssistantMessage": "Dites-moi ce que vous devez accomplir. J'identifie les bons profils humains, la structure d'équipe et le planning pour que vous puissiez avancer rapidement.",
+        "fallbackResponse": "Parfait. Je peux identifier les profils humains adaptés à ce rôle, établir un plan d'intégration et proposer des SLA de livraison.",
         "promptSuggestions": [
-            "Recruter 2 spécialistes support bilingues pour un lancement dans 10 jours",
-            "Monter une squad contenu pour 12 posts LinkedIn + X ce mois-ci",
-            "Créer une cellule SDR de recherche pour 150 comptes enterprise"
+            "Trouver 2 spécialistes support bilingues pour un lancement dans 10 jours",
+            "Recruter une squad contenu pour 12 posts LinkedIn + X ce mois-ci",
+            "Sourcer 3 chercheurs SDR pour 150 comptes enterprise"
         ],
         "mockResponses": [
-            "Je peux lancer cela en 3 phases : sourcing, calibration et exécution. D'abord, je présélectionne 4 opérateurs sales expérimentés en outbound enterprise, puis je lance un brief test de 48 h. Vous recevez ensuite une équipe finale avec ownership des comptes et suivi KPI quotidien.",
-            "Pour le support, je recommande un pod de jour et un pod de débordement. Je configure les SLA de temps de réponse, je prépare la FAQ FR/EN et j'assigne les parcours d'escalade avant le go-live pour garder des conversations homogènes.",
-            "Je peux structurer un workflow créatif avec un stratège, un copywriter et un éditeur. Le système générera un calendrier de contenu hebdo, attribuera les slots de production et retournera les assets avec contrôle qualité avant publication.",
-            "Compris. Je vais convertir votre prompt en jalons, besoins staffing et cadence de livraison avec des handoffs clairs entre automatisation IA et experts humains."
+            "Je vais présélectionner 4 spécialistes sales outbound avec une expérience enterprise. Chaque candidat reçoit un brief structuré, une mission test et un checklist d'intégration. Vous aurez une équipe opérationnelle avec ownership des comptes et reporting quotidien sous 5 jours ouvrés.",
+            "Pour la couverture support, je recommande deux spécialistes humains : un pour le créneau de jour, un pour les pics de débordement. Je prépare le brief d'onboarding, la FAQ FR/EN et les parcours d'escalade pour qu'ils soient efficaces dès le premier jour.",
+            "Je peux constituer une équipe créative humaine : un stratège, un copywriter et un éditeur. Ils suivent un calendrier de production hebdo, livrent des lots de contenus pour validation et itèrent selon vos retours avant toute publication.",
+            "Compris. Je vais décomposer cela en profils recherchés, planning de recrutement et plan d'intégration phasé — avec des handoffs clairs et des jalons de livraison mesurables à chaque étape."
         ]
     },
     "steps": {

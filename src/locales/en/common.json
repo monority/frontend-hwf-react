@@ -1,38 +1,38 @@
 {
     "global": {
         "siteName": "Human Workforce Cloud",
-        "siteTagline": "AI agents hire human specialists to get work done",
+        "siteTagline": "Recruit the right human specialists for any project, in hours",
         "languageSwitchLabel": "Language switch"
     },
     "hero": {
-        "title": "AI agents that hire the right humans for every task.",
-        "subtitle": "Describe the work once. Your AI agent finds, briefs, and coordinates human specialists so projects move without bottlenecks.",
+        "title": "The right human specialists, recruited in hours.",
+        "subtitle": "Describe your project once. We match, brief, and onboard vetted human professionals so your team moves fast — without the overhead of traditional hiring.",
         "actionsLabel": "Hero actions",
-        "getStarted": "Get Started",
-        "secondaryCta": "Learn More",
-        "ourAis": "Our AIs",
-        "textareaPlaceholder": "Describe your mission: hiring, briefing, launch timeline, and expected outcomes...",
-        "assistantBadge": "AI Orchestrator",
-        "statusReady": "Ready to draft",
-        "statusGenerating": "Generating execution plan...",
+        "getStarted": "Find Specialists",
+        "secondaryCta": "See How It Works",
+        "ourAis": "Our Specialists",
+        "textareaPlaceholder": "Describe your project: the role, skills needed, start date, and expected deliverables...",
+        "assistantBadge": "Recruitment Assistant",
+        "statusReady": "Ready to match",
+        "statusGenerating": "Finding the right profiles...",
         "roleAssistant": "Assistant",
         "roleUser": "You",
-        "suggestionsLabel": "Suggested prompts",
-        "sendPrompt": "Run prompt",
-        "promptNote": "Demo mode: response is simulated to preview the product experience.",
-        "apiError": "Unable to reach the AI — please check your connection or API key and try again.",
-        "initialAssistantMessage": "Give me your objective and constraints, and I will assemble a human + AI execution plan with timeline and owners.",
-        "fallbackResponse": "Great brief. I can split this into staffing, onboarding, and delivery phases, then propose owners and SLA targets.",
+        "suggestionsLabel": "Suggested requests",
+        "sendPrompt": "Find talent",
+        "promptNote": "Demo mode: response is simulated to preview the recruitment experience.",
+        "apiError": "Unable to reach the assistant — please check your connection or API key and try again.",
+        "initialAssistantMessage": "Tell me what you need to get done. I will identify the right human profiles, timeline, and team structure so you can move fast.",
+        "fallbackResponse": "Great brief. I can identify the right human profiles for this role, outline an onboarding plan, and propose delivery SLAs.",
         "promptSuggestions": [
-            "Hire 2 bilingual support specialists for a product launch in 10 days",
-            "Build a content squad for 12 LinkedIn + X posts this month",
-            "Create an SDR research pod for 150 enterprise accounts"
+            "Find 2 bilingual support specialists for a product launch in 10 days",
+            "Recruit a content squad for 12 LinkedIn + X posts this month",
+            "Source 3 SDR researchers for 150 enterprise accounts"
         ],
         "mockResponses": [
-            "I can launch this in 3 phases: sourcing, calibration, and execution. First, I will shortlist 4 sales operators with outbound enterprise experience, then run a 48-hour trial brief. You will get a final squad with account ownership and daily KPI tracking.",
-            "For support, I recommend one day-shift pod and one overflow pod. I will set response-time SLAs, draft the FAQ in FR/EN, and assign escalation paths before go-live so customer conversations stay consistent.",
-            "I can structure a creative workflow with one strategist, one copywriter, and one editor. The system will generate a weekly content calendar, assign production slots, and return assets with quality checks before publishing.",
-            "Understood. I will convert your prompt into milestones, staffing requirements, and a delivery cadence with clear handoffs between AI automation and human experts."
+            "I will shortlist 4 outbound sales specialists with enterprise experience. Each candidate gets a structured brief, a trial assignment, and a handover checklist. You will have a ready-to-go squad with account ownership and daily reporting within 5 business days.",
+            "For support coverage, I recommend two human specialists: one for day-shift, one for peak overflow. I will draft the onboarding brief, prepare the FR/EN FAQ, and define escalation paths so they are effective from day one.",
+            "I can assemble a human creative team: one strategist, one copywriter, and one editor. They will follow a weekly production calendar, deliver content batches for review, and iterate based on your feedback before any post goes live.",
+            "Understood. I will break this down into profiles needed, a recruitment timeline, and a phased onboarding plan — with clear handoffs and measurable delivery milestones at each stage."
         ]
     },
     "header": {
