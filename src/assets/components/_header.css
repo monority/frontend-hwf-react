@@ -1,7 +1,8 @@
 #header-container {
     position: sticky;
     top: 1.6rem;
-    z-index: 1;
+    z-index: 40;
+    overflow: visible;
 
     .header__container {
         position: relative;
@@ -188,9 +189,12 @@
         background: color-mix(in oklch, var(--highlight) 4%, transparent);
         border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
         border-radius: 1rem;
+        color: color-mix(in oklch, var(--highlight) 88%, var(--secondary));
         cursor: pointer;
         transition: background-color var(--transition-base), border-color var(--transition-base);
         flex-shrink: 0;
+        position: relative;
+        z-index: 3;
     }
 
     .burger:hover {
@@ -202,15 +206,25 @@
         display: block;
         width: 1.65rem;
         height: 2px;
-        background: color-mix(in oklch, var(--highlight) 82%, var(--secondary));
+        background: currentColor;
         border-radius: 99px;
         transform-origin: center;
     }
 
+    .burger.is-open {
+        color: var(--accent);
+        background: color-mix(in oklch, var(--accent) 16%, transparent);
+        border-color: color-mix(in oklch, var(--accent) 46%, transparent);
+    }
+
     /* ── Mobile nav dropdown ── */
     .mobile-nav {
-        max-width: 85vw;
-        margin: 0.9rem auto 0;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: calc(100% + 0.9rem);
+        width: min(85vw, 64rem);
+        margin: 0 auto;
         border: 1px solid color-mix(in oklch, var(--highlight) 14%, transparent);
         border-radius: 1.4rem;
         background:
@@ -221,6 +235,7 @@
         backdrop-filter: blur(14px);
         transform-origin: top center;
         overflow: hidden;
+        z-index: 30;
     }
 
     .mobile-nav__list {

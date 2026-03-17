@@ -317,6 +317,12 @@
         transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
+    .steps__card .card_body {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
     .steps__card:hover {
         border-color: color-mix(in oklch, var(--accent) 42%, transparent);
         transform: translateY(-3px);
@@ -347,12 +353,51 @@
     .steps__card-title {
         font-weight: 700;
         font-size: 1.05rem;
+        line-height: 1.4;
     }
 
     .steps__card-desc {
         margin-top: calc(var(--space-unit) * 3);
         color: color-mix(in oklch, var(--highlight) 70%, var(--primary));
         line-height: 1.65;
+    }
+
+    @media (max-width: 1080px) {
+        .steps__list {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .steps__item:last-child {
+            grid-column: 1 / -1;
+        }
+    }
+
+    @media (max-width: 760px) {
+        .steps__container {
+            gap: calc(var(--space-unit) * 7);
+        }
+
+        .steps__list {
+            grid-template-columns: 1fr;
+            gap: calc(var(--space-unit) * 3);
+        }
+
+        .steps__item:last-child {
+            grid-column: auto;
+        }
+
+        .steps__card {
+            padding: calc(var(--space-unit) * 4);
+        }
+
+        .steps__card-header {
+            align-items: flex-start;
+        }
+
+        .steps__button .btn {
+            width: 100%;
+            max-width: 100%;
+        }
     }
 }
 

@@ -40,18 +40,13 @@ const Steps = () => {
                 <ol className="steps__list" aria-label={t('steps.listLabel')}>
                     {steps.map((step) => (
                         <li key={step.number} className="steps__item">
-                            <Card
-                                className="steps__card"
-                                hoverable
-                                title={
-                                    <div className="steps__card-header">
-                                        <span className="steps__number" aria-hidden="true">
-                                            {step.number}
-                                        </span>
-                                        <span className="steps__card-title">{step.title}</span>
-                                    </div>
-                                }
-                            >
+                            <Card className="steps__card" hoverable>
+                                <div className="steps__card-header">
+                                    <span className="steps__number" aria-hidden="true">
+                                        {step.number}
+                                    </span>
+                                    <h3 className="steps__card-title">{step.title}</h3>
+                                </div>
                                 <p className="steps__card-desc">{step.description}</p>
                             </Card>
                         </li>
