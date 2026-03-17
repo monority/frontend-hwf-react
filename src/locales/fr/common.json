@@ -412,10 +412,22 @@
         "metricsTitle": "Indicateurs clés",
         "metricsLabel": "Indicateurs clés à propos",
         "metrics": {
-            "clients": { "value": "320+", "label": "Équipes clientes actives" },
-            "tasks": { "value": "1,8M", "label": "Tâches coordonnées" },
-            "countries": { "value": "28", "label": "Pays couverts" },
-            "uptime": { "value": "99,95%", "label": "Disponibilité plateforme" }
+            "clients": {
+                "value": "320+",
+                "label": "Équipes clientes actives"
+            },
+            "tasks": {
+                "value": "1,8M",
+                "label": "Tâches coordonnées"
+            },
+            "countries": {
+                "value": "28",
+                "label": "Pays couverts"
+            },
+            "uptime": {
+                "value": "99,95%",
+                "label": "Disponibilité plateforme"
+            }
         }
     },
     "useCasesPage": {
@@ -472,10 +484,22 @@
         "categoriesTitle": "Catégories d'intégrations",
         "categoriesLabel": "Catégories intégrations",
         "categories": {
-            "crm": { "title": "CRM", "text": "Cycle de vie leads, mise à jour comptes et orchestration pipeline." },
-            "support": { "title": "Support", "text": "Routage des tickets, QA, escalades et opérations de réponse." },
-            "workspace": { "title": "Workspace", "text": "Docs, chat, tableaux projets et collaboration équipe." },
-            "data": { "title": "Data", "text": "Entrepôts, outils BI et reporting opérationnel." }
+            "crm": {
+                "title": "CRM",
+                "text": "Cycle de vie leads, mise à jour comptes et orchestration pipeline."
+            },
+            "support": {
+                "title": "Support",
+                "text": "Routage des tickets, QA, escalades et opérations de réponse."
+            },
+            "workspace": {
+                "title": "Workspace",
+                "text": "Docs, chat, tableaux projets et collaboration équipe."
+            },
+            "data": {
+                "title": "Data",
+                "text": "Entrepôts, outils BI et reporting opérationnel."
+            }
         },
         "statusTitle": "Disponibilité des intégrations",
         "statusLabel": "Tableau statut intégrations",
@@ -485,12 +509,36 @@
             "status": "Statut"
         },
         "tableRows": {
-            "hubspot": { "name": "HubSpot", "category": "CRM", "status": "Natif" },
-            "salesforce": { "name": "Salesforce", "category": "CRM", "status": "Natif" },
-            "zendesk": { "name": "Zendesk", "category": "Support", "status": "Natif" },
-            "notion": { "name": "Notion", "category": "Workspace", "status": "Beta" },
-            "slack": { "name": "Slack", "category": "Workspace", "status": "Natif" },
-            "snowflake": { "name": "Snowflake", "category": "Data", "status": "Roadmap" }
+            "hubspot": {
+                "name": "HubSpot",
+                "category": "CRM",
+                "status": "Natif"
+            },
+            "salesforce": {
+                "name": "Salesforce",
+                "category": "CRM",
+                "status": "Natif"
+            },
+            "zendesk": {
+                "name": "Zendesk",
+                "category": "Support",
+                "status": "Natif"
+            },
+            "notion": {
+                "name": "Notion",
+                "category": "Workspace",
+                "status": "Beta"
+            },
+            "slack": {
+                "name": "Slack",
+                "category": "Workspace",
+                "status": "Natif"
+            },
+            "snowflake": {
+                "name": "Snowflake",
+                "category": "Data",
+                "status": "Roadmap"
+            }
         }
     },
     "securityPage": {
@@ -500,9 +548,18 @@
         "pillarsTitle": "Piliers sécurité",
         "pillarsLabel": "Liste des piliers sécurité",
         "pillars": {
-            "encryption": { "title": "Chiffrement", "text": "Données chiffrées en transit et au repos avec politiques de clés maîtrisées." },
-            "access": { "title": "Contrôle d'accès", "text": "Permissions par rôle et segmentation des espaces pour le moindre privilège." },
-            "audit": { "title": "Auditabilité", "text": "Journalisation des actions utilisateurs, agents et intégrations pour la traçabilité." }
+            "encryption": {
+                "title": "Chiffrement",
+                "text": "Données chiffrées en transit et au repos avec politiques de clés maîtrisées."
+            },
+            "access": {
+                "title": "Contrôle d'accès",
+                "text": "Permissions par rôle et segmentation des espaces pour le moindre privilège."
+            },
+            "audit": {
+                "title": "Auditabilité",
+                "text": "Journalisation des actions utilisateurs, agents et intégrations pour la traçabilité."
+            }
         },
         "complianceTitle": "Posture conformité",
         "complianceLabel": "Badges conformité",
@@ -515,9 +572,18 @@
         "libraryTitle": "Bibliothèque de ressources",
         "libraryLabel": "Bibliothèque ressources",
         "library": {
-            "docs": { "title": "Documentation", "text": "Références techniques, API et checklists d'implémentation." },
-            "playbooks": { "title": "Playbooks", "text": "Templates éprouvés pour support, sales et opérations." },
-            "academy": { "title": "Academy", "text": "Modules guidés pour opérateurs, managers et administrateurs." }
+            "docs": {
+                "title": "Documentation",
+                "text": "Références techniques, API et checklists d'implémentation."
+            },
+            "playbooks": {
+                "title": "Playbooks",
+                "text": "Templates éprouvés pour support, sales et opérations."
+            },
+            "academy": {
+                "title": "Academy",
+                "text": "Modules guidés pour opérateurs, managers et administrateurs."
+            }
         }
     },
     "legalPage": {
@@ -527,9 +593,18 @@
         "docsTitle": "Documents juridiques principaux",
         "docsLabel": "Liste des documents légaux",
         "docs": {
-            "terms": { "title": "Conditions d'utilisation", "text": "Cadre commercial, usage acceptable et périmètre de service." },
-            "privacy": { "title": "Politique de confidentialité", "text": "Collecte, traitement, conservation et protection des données personnelles." },
-            "cookies": { "title": "Politique cookies", "text": "Catégories de cookies, contrôle utilisateur et gestion du consentement." }
+            "terms": {
+                "title": "Conditions d'utilisation",
+                "text": "Cadre commercial, usage acceptable et périmètre de service."
+            },
+            "privacy": {
+                "title": "Politique de confidentialité",
+                "text": "Collecte, traitement, conservation et protection des données personnelles."
+            },
+            "cookies": {
+                "title": "Politique cookies",
+                "text": "Catégories de cookies, contrôle utilisateur et gestion du consentement."
+            }
         },
         "updated": "Dernière mise à jour : mars 2026"
     },

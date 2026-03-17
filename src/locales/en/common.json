@@ -391,7 +391,7 @@
         "values": {
             "ownership": {
                 "title": "End-to-end ownership",
-                "text": "Every workflow has a clear owner, measurable objectives, and accountable delivery." 
+                "text": "Every workflow has a clear owner, measurable objectives, and accountable delivery."
             },
             "clarity": {
                 "title": "Operational clarity",
@@ -413,10 +413,22 @@
         "metricsTitle": "Key metrics",
         "metricsLabel": "About key metrics",
         "metrics": {
-            "clients": { "value": "320+", "label": "Active client teams" },
-            "tasks": { "value": "1.8M", "label": "Tasks coordinated" },
-            "countries": { "value": "28", "label": "Countries served" },
-            "uptime": { "value": "99.95%", "label": "Platform uptime" }
+            "clients": {
+                "value": "320+",
+                "label": "Active client teams"
+            },
+            "tasks": {
+                "value": "1.8M",
+                "label": "Tasks coordinated"
+            },
+            "countries": {
+                "value": "28",
+                "label": "Countries served"
+            },
+            "uptime": {
+                "value": "99.95%",
+                "label": "Platform uptime"
+            }
         }
     },
     "useCasesPage": {
@@ -473,10 +485,22 @@
         "categoriesTitle": "Integration categories",
         "categoriesLabel": "Integration categories",
         "categories": {
-            "crm": { "title": "CRM", "text": "Lead lifecycle, account updates, and pipeline orchestration." },
-            "support": { "title": "Support", "text": "Ticket routing, QA, escalation, and response operations." },
-            "workspace": { "title": "Workspace", "text": "Docs, chat, project boards, and team collaboration." },
-            "data": { "title": "Data", "text": "Warehouses, BI tooling, and operational reporting." }
+            "crm": {
+                "title": "CRM",
+                "text": "Lead lifecycle, account updates, and pipeline orchestration."
+            },
+            "support": {
+                "title": "Support",
+                "text": "Ticket routing, QA, escalation, and response operations."
+            },
+            "workspace": {
+                "title": "Workspace",
+                "text": "Docs, chat, project boards, and team collaboration."
+            },
+            "data": {
+                "title": "Data",
+                "text": "Warehouses, BI tooling, and operational reporting."
+            }
         },
         "statusTitle": "Integration availability",
         "statusLabel": "Integration status table",
@@ -486,12 +510,36 @@
             "status": "Status"
         },
         "tableRows": {
-            "hubspot": { "name": "HubSpot", "category": "CRM", "status": "Native" },
-            "salesforce": { "name": "Salesforce", "category": "CRM", "status": "Native" },
-            "zendesk": { "name": "Zendesk", "category": "Support", "status": "Native" },
-            "notion": { "name": "Notion", "category": "Workspace", "status": "Beta" },
-            "slack": { "name": "Slack", "category": "Workspace", "status": "Native" },
-            "snowflake": { "name": "Snowflake", "category": "Data", "status": "Roadmap" }
+            "hubspot": {
+                "name": "HubSpot",
+                "category": "CRM",
+                "status": "Native"
+            },
+            "salesforce": {
+                "name": "Salesforce",
+                "category": "CRM",
+                "status": "Native"
+            },
+            "zendesk": {
+                "name": "Zendesk",
+                "category": "Support",
+                "status": "Native"
+            },
+            "notion": {
+                "name": "Notion",
+                "category": "Workspace",
+                "status": "Beta"
+            },
+            "slack": {
+                "name": "Slack",
+                "category": "Workspace",
+                "status": "Native"
+            },
+            "snowflake": {
+                "name": "Snowflake",
+                "category": "Data",
+                "status": "Roadmap"
+            }
         }
     },
     "securityPage": {
@@ -501,9 +549,18 @@
         "pillarsTitle": "Security pillars",
         "pillarsLabel": "Security pillars",
         "pillars": {
-            "encryption": { "title": "Encryption", "text": "Data encrypted in transit and at rest with managed key policies." },
-            "access": { "title": "Access control", "text": "Role-based permissions and workspace segmentation for least-privilege access." },
-            "audit": { "title": "Auditability", "text": "Action logs across users, agents, and integrations for traceability." }
+            "encryption": {
+                "title": "Encryption",
+                "text": "Data encrypted in transit and at rest with managed key policies."
+            },
+            "access": {
+                "title": "Access control",
+                "text": "Role-based permissions and workspace segmentation for least-privilege access."
+            },
+            "audit": {
+                "title": "Auditability",
+                "text": "Action logs across users, agents, and integrations for traceability."
+            }
         },
         "complianceTitle": "Compliance posture",
         "complianceLabel": "Compliance badges",
@@ -516,9 +573,18 @@
         "libraryTitle": "Resource library",
         "libraryLabel": "Resource library",
         "library": {
-            "docs": { "title": "Documentation", "text": "Technical references, API docs, and implementation checklists." },
-            "playbooks": { "title": "Playbooks", "text": "Proven workflow templates for support, sales, and operations teams." },
-            "academy": { "title": "Academy", "text": "Guided training modules for operators, managers, and admins." }
+            "docs": {
+                "title": "Documentation",
+                "text": "Technical references, API docs, and implementation checklists."
+            },
+            "playbooks": {
+                "title": "Playbooks",
+                "text": "Proven workflow templates for support, sales, and operations teams."
+            },
+            "academy": {
+                "title": "Academy",
+                "text": "Guided training modules for operators, managers, and admins."
+            }
         }
     },
     "legalPage": {
@@ -528,9 +594,18 @@
         "docsTitle": "Core legal documents",
         "docsLabel": "Legal document list",
         "docs": {
-            "terms": { "title": "Terms of Service", "text": "Commercial framework, acceptable use, and service boundaries." },
-            "privacy": { "title": "Privacy Policy", "text": "How we collect, process, retain, and protect personal data." },
-            "cookies": { "title": "Cookie Policy", "text": "Cookie categories, controls, and consent management details." }
+            "terms": {
+                "title": "Terms of Service",
+                "text": "Commercial framework, acceptable use, and service boundaries."
+            },
+            "privacy": {
+                "title": "Privacy Policy",
+                "text": "How we collect, process, retain, and protect personal data."
+            },
+            "cookies": {
+                "title": "Cookie Policy",
+                "text": "Cookie categories, controls, and consent management details."
+            }
         },
         "updated": "Last updated: March 2026"
     },
