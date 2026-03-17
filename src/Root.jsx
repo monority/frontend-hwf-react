@@ -16,6 +16,7 @@ import SecurityPage from './display/pages/security/SecurityPage'
 import TestimonialsPage from './display/pages/testimonials/TestimonialsPage'
 import ThankYouPage from './display/pages/ThankYouPage'
 import UseCasesPage from './display/pages/use-cases/UseCasesPage'
+import ScrollToTop from './display/components/utils/ScrollToTop'
 import App from './App'
 
 const Root = () => {
@@ -23,6 +24,7 @@ const Root = () => {
 
 	return (
 		<BrowserRouter>
+			<ScrollToTop />
 			<Header />
 			<main>
 				<Routes>

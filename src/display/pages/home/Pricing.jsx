@@ -1,9 +1,11 @@
 import React from 'react'
+import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import Button from '../../components/utils/ui/Button'
 
 const Pricing = () => {
     const { t } = useTranslation()
+    const navigate = useNavigate()
 
     const plans = [
         {
@@ -55,7 +57,7 @@ const Pricing = () => {
                                 <span className="pricing__period">/{t('pricing.perMonth')}</span>
                             </p>
 
-                            <Button variant={plan.variant} size="md" fullWidth>
+                            <Button variant={plan.variant} size="md" fullWidth onClick={() => navigate(`/pricing`)}>
                                 {t(`pricing.${plan.key}.cta`)}
                             </Button>
 

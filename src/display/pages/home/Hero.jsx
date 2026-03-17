@@ -1,11 +1,12 @@
 ﻿import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { hasApiKey, streamChatCompletion } from '../../../cfg/openai'
 import Button from '../../components/utils/ui/Button'
-import Textarea from '../../components/utils/ui/Textarea'
 
 const Hero = () => {
 	const { t, i18n } = useTranslation()
+	const navigate = useNavigate()
 	const [prompt, setPrompt] = useState('')
 	const [isGenerating, setIsGenerating] = useState(false)
 	const intervalRef = useRef(null)
@@ -201,29 +202,21 @@ const Hero = () => {
 					</div>
 					<div className="hero__interaction">
 						<div className="element">
-							<Button variant="primary" size="lg">
+							<Button variant="primary" size="lg" onClick={() => navigate('/contact?intent=start')}>
 								{t('hero.getStarted')}
 							</Button>
 						</div>
 						<div className="element">
-							<Button variant="secondary" size="lg">
-								{t('hero.ourAis')}
+							<Button as={Link} to="/features" variant="secondary" size="lg">
+								{t('hero.secondaryCta')}
 							</Button>
 						</div>
 					</div>
 				</div>
 				<div className="hero__prompt">
-					<div className="hero__prompt-topbar">
-						<span className="hero__prompt-badge">{t('hero.assistantBadge')}</span>
-						<span className={`hero__prompt-status ${isGenerating ? 'is-generating' : ''}`}>
-							{isGenerating ? t('hero.statusGenerating') : t('hero.statusReady')}
-						</span>
-					</div>
-
 					<div ref={chatLogRef} className="hero__chat-log" role="status" aria-live="polite">
 						{messages.map((message) => (
 							<div key={message.id} className={`hero__chat-line hero__chat-line--${message.role}${message.isError ? ' hero__chat-line--error' : ''}`}>
-								<span className="hero__chat-role">{message.role === 'assistant' ? t('hero.roleAssistant') : t('hero.roleUser')}</span>
 								<p className="hero__chat-content">
 									{message.content}
 									{message.isStreaming ? <span className="hero__cursor" aria-hidden="true" /> : null}
@@ -232,19 +225,7 @@ const Hero = () => {
 						))}
 					</div>
 
-					<Textarea
-						value={prompt}
-						onChange={(event) => setPrompt(event.target.value)}
-						onKeyDown={handlePromptKeyDown}
-						placeholder={t('hero.textareaPlaceholder')}
-						rows={3}
-						size="lg"
-						variant="prompt"
-						className="hero__prompt-input"
-						containerClassName="hero__prompt-textarea"
-					/>
-
-					<div className="hero__prompt-actions">
+					<div className="hero__input-bar">
 						<div className="hero__suggestions" aria-label={t('hero.suggestionsLabel')}>
 							{suggestionPrompts.map((suggestion) => (
 								<button
@@ -257,12 +238,36 @@ const Hero = () => {
 								</button>
 							))}
 						</div>
-						<Button size="md" variant="outline" isLoading={isGenerating} onClick={handleSend}>
-							{t('hero.sendPrompt')}
-						</Button>
-					</div>
 
-					<p className="hero__prompt-note">{t('hero.promptNote')}</p>
+						<div className="hero__input-wrap">
+							<textarea
+								className="hero__input-field"
+								value={prompt}
+								onChange={(event) => setPrompt(event.target.value)}
+								onKeyDown={handlePromptKeyDown}
+								placeholder={t('hero.textareaPlaceholder')}
+								rows={1}
+								aria-label={t('hero.textareaPlaceholder')}
+							/>
+							<button
+								type="button"
+								className={`hero__send-btn${isGenerating ? ' is-loading' : ''}`}
+								onClick={handleSend}
+								disabled={isGenerating}
+								aria-label={t('hero.sendPrompt')}
+							>
+								{isGenerating ? (
+									<span className="hero__send-spinner" aria-hidden="true" />
+								) : (
+									<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+										<path d="M12 19V5M12 5L6 11M12 5l6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+									</svg>
+								)}
+							</button>
+						</div>
+
+						<p className="hero__prompt-note">{t('hero.promptNote')}</p>
+					</div>
 				</div>
 			</div>
 		</section>

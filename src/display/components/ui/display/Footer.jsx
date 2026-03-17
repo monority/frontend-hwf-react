@@ -28,7 +28,7 @@ const Footer = () => {
 						<p className="footer__col-title">{t('footer.company.title')}</p>
 						<ul className="footer__links">
 							<li><Link to="/about">{t('footer.company.about')}</Link></li>
-							<li>{t('footer.company.careers')}</li>
+							<li><Link to="/contact?intent=careers">{t('footer.company.careers')}</Link></li>
 							<li><Link to="/contact">{t('header.contact')}</Link></li>
 						</ul>
 					</div>
