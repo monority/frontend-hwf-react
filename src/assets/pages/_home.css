@@ -355,3 +355,249 @@
         line-height: 1.65;
     }
 }
+
+#pricing {
+    .pricing__container {
+        display: flex;
+        flex-direction: column;
+        gap: calc(var(--space-unit) * 6);
+    }
+
+    .pricing__intro {
+        text-align: center;
+        max-width: 56rem;
+        margin: 0 auto;
+    }
+
+    .pricing__eyebrow {
+        margin-bottom: calc(var(--space-unit) * 1.4);
+        color: var(--accent);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+    }
+
+    .pricing__title {
+        margin-bottom: calc(var(--space-unit) * 2);
+    }
+
+    .pricing__subtitle {
+        color: color-mix(in oklch, var(--highlight) 70%, var(--primary));
+        line-height: 1.72;
+    }
+
+    .pricing__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: calc(var(--space-unit) * 3);
+    }
+
+    .pricing__card {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: calc(var(--space-unit) * 3);
+        min-height: 100%;
+        padding: calc(var(--space-unit) * 4);
+        border-radius: calc(var(--radius-unit) * 6);
+        border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
+        background:
+            radial-gradient(circle at top right, color-mix(in oklch, var(--accent) 10%, transparent), transparent 45%),
+            linear-gradient(160deg,
+                color-mix(in oklch, var(--primary) 94%, black) 0%,
+                color-mix(in oklch, var(--primary) 98%, black) 100%);
+        box-shadow: 0 20px 42px color-mix(in oklch, black 36%, transparent);
+        transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .pricing__card:hover {
+        transform: translateY(-4px);
+        border-color: color-mix(in oklch, var(--accent) 34%, transparent);
+        box-shadow: 0 24px 56px color-mix(in oklch, black 46%, transparent);
+    }
+
+    .pricing__card--featured {
+        border-color: color-mix(in oklch, var(--accent) 55%, transparent);
+        background:
+            radial-gradient(circle at top right, color-mix(in oklch, var(--accent) 20%, transparent), transparent 46%),
+            linear-gradient(160deg,
+                color-mix(in oklch, var(--accent) 8%, var(--primary)) 0%,
+                color-mix(in oklch, var(--primary) 96%, black) 100%);
+    }
+
+    .pricing__badge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        padding: 0.35rem 0.65rem;
+        border-radius: 999px;
+        border: 1px solid color-mix(in oklch, var(--accent) 55%, transparent);
+        background-color: color-mix(in oklch, var(--accent) 18%, transparent);
+        color: color-mix(in oklch, var(--highlight) 95%, var(--primary));
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+    }
+
+    .pricing__card-header {
+        display: flex;
+        flex-direction: column;
+        gap: calc(var(--space-unit) * 1.2);
+    }
+
+    .pricing__plan-name {
+        font-size: 1.2rem;
+        font-weight: 700;
+    }
+
+    .pricing__plan-desc {
+        color: color-mix(in oklch, var(--highlight) 68%, var(--primary));
+        line-height: 1.6;
+    }
+
+    .pricing__price-line {
+        display: flex;
+        align-items: baseline;
+        gap: 0.35rem;
+    }
+
+    .pricing__price {
+        font-size: clamp(2rem, 3.8vw, 2.5rem);
+        line-height: 1;
+        font-weight: 800;
+        color: color-mix(in oklch, var(--highlight) 96%, var(--primary));
+    }
+
+    .pricing__period {
+        color: color-mix(in oklch, var(--highlight) 54%, var(--primary));
+        font-weight: 600;
+    }
+
+    .pricing__features {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .pricing__features li {
+        position: relative;
+        padding-left: 1.2rem;
+        color: color-mix(in oklch, var(--highlight) 78%, var(--primary));
+    }
+
+    .pricing__features li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.58rem;
+        width: 0.42rem;
+        height: 0.42rem;
+        border-radius: 50%;
+        background-color: color-mix(in oklch, var(--accent) 76%, var(--success));
+        box-shadow: 0 0 0 4px color-mix(in oklch, var(--accent) 20%, transparent);
+    }
+
+    @media (max-width: 980px) {
+        .pricing__grid {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+#faq {
+    .faq__container {
+        display: flex;
+        flex-direction: column;
+        gap: calc(var(--space-unit) * 5);
+    }
+
+    .faq__intro {
+        text-align: center;
+        max-width: 52rem;
+        margin: 0 auto;
+    }
+
+    .faq__eyebrow {
+        margin-bottom: calc(var(--space-unit) * 1.4);
+        color: var(--accent);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+    }
+
+    .faq__title {
+        margin-bottom: calc(var(--space-unit) * 2);
+    }
+
+    .faq__subtitle {
+        color: color-mix(in oklch, var(--highlight) 70%, var(--primary));
+        line-height: 1.72;
+    }
+
+    .faq__grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: calc(var(--space-unit) * 3);
+    }
+
+    .faq__card {
+        padding: calc(var(--space-unit) * 4);
+        border-radius: calc(var(--radius-unit) * 6);
+        border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
+        background:
+            radial-gradient(circle at top right, color-mix(in oklch, var(--accent) 12%, transparent), transparent 45%),
+            linear-gradient(165deg,
+                color-mix(in oklch, var(--primary) 95%, black) 0%,
+                color-mix(in oklch, var(--primary) 98%, black) 100%);
+        transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .faq__card:hover {
+        transform: translateY(-3px);
+        border-color: color-mix(in oklch, var(--accent) 40%, transparent);
+    }
+
+    .faq__card-head {
+        display: flex;
+        align-items: center;
+        gap: calc(var(--space-unit) * 2);
+        margin-bottom: calc(var(--space-unit) * 2.5);
+    }
+
+    .faq__index {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 2rem;
+        height: 2rem;
+        border-radius: 999px;
+        border: 1px solid color-mix(in oklch, var(--accent) 48%, transparent);
+        background-color: color-mix(in oklch, var(--accent) 14%, transparent);
+        color: var(--accent);
+        font-size: 0.74rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+    }
+
+    .faq__question {
+        font-size: 1.08rem;
+        line-height: 1.35;
+    }
+
+    .faq__answer {
+        color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
+        line-height: 1.72;
+    }
+
+    @media (max-width: 900px) {
+        .faq__grid {
+            grid-template-columns: 1fr;
+        }
+    }
+}

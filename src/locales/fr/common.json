@@ -73,5 +73,68 @@
             "metric1": "150 comptes enrichis",
             "metric2": "Équipe coordonnée"
         }
+    },
+    "pricing": {
+        "eyebrow": "Tarifs",
+        "title": "Des plans pensés pour les indépendants et les équipes complètes",
+        "subtitle": "Commencez avec une configuration légère puis passez à des opérations multi-agents à mesure que vos workflows grandissent.",
+        "listLabel": "Plans tarifaires",
+        "popular": "Le plus populaire",
+        "perMonth": "mois",
+        "starter": {
+            "name": "Starter",
+            "description": "Pour les fondateurs et freelances qui automatisent les tâches quotidiennes.",
+            "price": "19 €",
+            "cta": "Commencer Starter",
+            "featuresLabel": "Fonctionnalités du plan Starter",
+            "feature1": "1 espace de travail d'agent IA",
+            "feature2": "50 tâches assistées / mois",
+            "feature3": "Support par e-mail",
+            "feature4": "Templates communautaires"
+        },
+        "pro": {
+            "name": "Pro",
+            "description": "Pour les équipes en croissance qui veulent plus d'automatisation et de rapidité.",
+            "price": "49 €",
+            "cta": "Passer au Pro",
+            "featuresLabel": "Fonctionnalités du plan Pro",
+            "feature1": "5 espaces de travail d'agent IA",
+            "feature2": "500 tâches assistées / mois",
+            "feature3": "Support prioritaire",
+            "feature4": "Tableau de bord analytique"
+        },
+        "team": {
+            "name": "Team",
+            "description": "Pour les équipes ops, sales et produit qui coordonnent plusieurs départements.",
+            "price": "129 €",
+            "cta": "Choisir Team",
+            "featuresLabel": "Fonctionnalités du plan Team",
+            "feature1": "Espaces de travail d'agent IA illimités",
+            "feature2": "Tâches assistées illimitées",
+            "feature3": "Permissions d'équipe partagées",
+            "feature4": "Customer success manager dédié"
+        }
+    },
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Questions fréquentes",
+        "subtitle": "Tout ce que les équipes demandent généralement avant de lancer des workflows pilotés par agents.",
+        "listLabel": "Liste des questions fréquentes",
+        "item1": {
+            "question": "En combien de temps peut-on lancer notre premier workflow d'agent IA ?",
+            "answer": "La plupart des équipes publient un premier workflow en moins d'une journée en réutilisant des templates et leurs outils existants."
+        },
+        "item2": {
+            "question": "Peut-on garder des validations humaines dans le processus ?",
+            "answer": "Oui. Vous pouvez ajouter des points de validation manuelle pour que les tâches sensibles soient revues avant exécution."
+        },
+        "item3": {
+            "question": "Les plans incluent-ils la collaboration entre plusieurs membres ?",
+            "answer": "Les plans Pro et Team prennent en charge les espaces partagés, les permissions et l'historique d'activité pour une coordination sûre."
+        },
+        "item4": {
+            "question": "Que se passe-t-il si nous avons besoin d'un onboarding personnalisé ?",
+            "answer": "Les clients Team bénéficient d'un onboarding guidé et d'un success manager dédié pour adapter les workflows à leurs processus."
+        }
     }
 }

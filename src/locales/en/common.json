@@ -74,5 +74,68 @@
             "metric1": "150 accounts enriched",
             "metric2": "Bench coordinated"
         }
+    },
+    "pricing": {
+        "eyebrow": "Pricing",
+        "title": "Plans built for solo builders and full operating teams",
+        "subtitle": "Start with a lightweight setup and scale to multi-agent operations as your workflows grow.",
+        "listLabel": "Pricing plans",
+        "popular": "Most Popular",
+        "perMonth": "month",
+        "starter": {
+            "name": "Starter",
+            "description": "For founders and freelancers automating daily admin and content tasks.",
+            "price": "$19",
+            "cta": "Start Starter",
+            "featuresLabel": "Starter plan features",
+            "feature1": "1 AI agent workspace",
+            "feature2": "50 assisted tasks / month",
+            "feature3": "Email support",
+            "feature4": "Community templates"
+        },
+        "pro": {
+            "name": "Pro",
+            "description": "For growing teams that need stronger automation and faster delivery cycles.",
+            "price": "$49",
+            "cta": "Upgrade to Pro",
+            "featuresLabel": "Pro plan features",
+            "feature1": "5 AI agent workspaces",
+            "feature2": "500 assisted tasks / month",
+            "feature3": "Priority support",
+            "feature4": "Workflow analytics dashboard"
+        },
+        "team": {
+            "name": "Team",
+            "description": "For operations, sales, and product teams coordinating work across departments.",
+            "price": "$129",
+            "cta": "Choose Team",
+            "featuresLabel": "Team plan features",
+            "feature1": "Unlimited AI agent workspaces",
+            "feature2": "Unlimited assisted tasks",
+            "feature3": "Shared team permissions",
+            "feature4": "Dedicated success manager"
+        }
+    },
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Frequently asked questions",
+        "subtitle": "Everything teams usually ask before launching agent-led workflows.",
+        "listLabel": "Frequently asked questions list",
+        "item1": {
+            "question": "How fast can we launch our first AI agent workflow?",
+            "answer": "Most teams publish their first workflow in less than one day by reusing templates and connecting existing tools."
+        },
+        "item2": {
+            "question": "Can we keep humans in the loop for approvals?",
+            "answer": "Yes. You can add manual approval checkpoints so sensitive tasks are reviewed by a person before execution."
+        },
+        "item3": {
+            "question": "Do plans include collaboration for multiple teammates?",
+            "answer": "Pro and Team plans support shared workspaces, permissions, and activity history so teams can coordinate safely."
+        },
+        "item4": {
+            "question": "What happens if we need custom onboarding?",
+            "answer": "Team customers get guided onboarding and a dedicated success manager to adapt workflows to their processes."
+        }
     }
 }
