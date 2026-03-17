@@ -15,28 +15,31 @@ const Hero = () => {
 	const suggestionPrompts = useMemo(() => {
 		const values = t('hero.promptSuggestions', { returnObjects: true })
 		return Array.isArray(values) ? values : []
-	}, [t, i18n.resolvedLanguage])
+	}, [t])
 
 	const mockResponses = useMemo(() => {
 		const values = t('hero.mockResponses', { returnObjects: true })
 		return Array.isArray(values) ? values : []
-	}, [t, i18n.resolvedLanguage])
+	}, [t])
 
 	const [messages, setMessages] = useState(() => ([
 		{ id: 'assistant-welcome', role: 'assistant', content: t('hero.initialAssistantMessage') },
 	]))
 
-	// Reset on language change and cancel any in-flight request
+	// Reset on language change and cancel any in-flight request.
 	useEffect(() => {
 		abortRef.current?.abort()
 		if (intervalRef.current) {
 			clearInterval(intervalRef.current)
 			intervalRef.current = null
 		}
+		// eslint-disable-next-line react-hooks/set-state-in-effect
 		setMessages([
 			{ id: 'assistant-welcome', role: 'assistant', content: t('hero.initialAssistantMessage') },
 		])
+
 		setPrompt('')
+
 		setIsGenerating(false)
 	}, [t, i18n.resolvedLanguage])
 

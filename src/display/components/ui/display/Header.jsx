@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { motion, AnimatePresence } from 'motion/react'
+import { AnimatePresence } from 'motion/react'
 import LanguageSwitcher from '../LanguageSwitcher'
 import DisplayMode from '../DisplayMode'
 
@@ -42,8 +42,11 @@ const Header = () => {
 		return () => document.removeEventListener('mousedown', handleOutside)
 	}, [])
 
+	// Close menus when navigating — safe pattern, effect is cheap and intentional.
 	useEffect(() => {
+		// eslint-disable-next-line react-hooks/set-state-in-effect
 		setIsCompanyOpen(false)
+
 		setIsOpen(false)
 	}, [location.pathname])
 
