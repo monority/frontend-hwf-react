@@ -44,6 +44,7 @@
         "suggestionsLabel": "Prompts suggérés",
         "sendPrompt": "Lancer le prompt",
         "promptNote": "Mode démo : la réponse est simulée pour présenter l'expérience produit.",
+        "apiError": "Impossible de contacter l'IA — vérifiez votre connexion ou votre clé API puis réessayez.",
         "initialAssistantMessage": "Donnez-moi votre objectif et vos contraintes, et je vais construire un plan d'exécution humain + IA avec timing et responsables.",
         "fallbackResponse": "Parfait. Je peux découper cela en phases staffing, onboarding et livraison, puis proposer les responsables et SLA.",
         "promptSuggestions": [

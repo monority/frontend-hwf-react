@@ -20,6 +20,7 @@
         "suggestionsLabel": "Suggested prompts",
         "sendPrompt": "Run prompt",
         "promptNote": "Demo mode: response is simulated to preview the product experience.",
+        "apiError": "Unable to reach the AI — please check your connection or API key and try again.",
         "initialAssistantMessage": "Give me your objective and constraints, and I will assemble a human + AI execution plan with timeline and owners.",
         "fallbackResponse": "Great brief. I can split this into staffing, onboarding, and delivery phases, then propose owners and SLA targets.",
         "promptSuggestions": [

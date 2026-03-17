@@ -1,5 +1,6 @@
-﻿import React, { useEffect, useMemo, useRef, useState } from 'react'
+﻿import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { hasApiKey, streamChatCompletion } from '../../../cfg/openai'
 import Button from '../../components/utils/ui/Button'
 import Textarea from '../../components/utils/ui/Textarea'
 
@@ -8,6 +9,8 @@ const Hero = () => {
 	const [prompt, setPrompt] = useState('')
 	const [isGenerating, setIsGenerating] = useState(false)
 	const intervalRef = useRef(null)
+	const abortRef = useRef(null)
+	const chatLogRef = useRef(null)
 
 	const suggestionPrompts = useMemo(() => {
 		const values = t('hero.promptSuggestions', { returnObjects: true })
@@ -23,7 +26,13 @@ const Hero = () => {
 		{ id: 'assistant-welcome', role: 'assistant', content: t('hero.initialAssistantMessage') },
 	]))
 
+	// Reset on language change and cancel any in-flight request
 	useEffect(() => {
+		abortRef.current?.abort()
+		if (intervalRef.current) {
+			clearInterval(intervalRef.current)
+			intervalRef.current = null
+		}
 		setMessages([
 			{ id: 'assistant-welcome', role: 'assistant', content: t('hero.initialAssistantMessage') },
 		])
@@ -31,49 +40,42 @@ const Hero = () => {
 		setIsGenerating(false)
 	}, [t, i18n.resolvedLanguage])
 
+	// Cleanup on unmount
 	useEffect(() => {
 		return () => {
+			abortRef.current?.abort()
 			if (intervalRef.current) {
 				clearInterval(intervalRef.current)
 			}
 		}
 	}, [])
 
-	const pickMockResponse = (submittedPrompt) => {
-		if (!mockResponses.length) {
-			return t('hero.fallbackResponse')
+	// Auto-scroll chat log to bottom when new messages arrive
+	useEffect(() => {
+		const el = chatLogRef.current
+		if (el) {
+			el.scrollTop = el.scrollHeight
 		}
+	}, [messages])
 
-		const loweredPrompt = submittedPrompt.toLowerCase()
-		if (loweredPrompt.includes('sales') || loweredPrompt.includes('vente')) {
-			return mockResponses[0]
-		}
-		if (loweredPrompt.includes('support') || loweredPrompt.includes('client')) {
-			return mockResponses[Math.min(1, mockResponses.length - 1)]
-		}
-		if (loweredPrompt.includes('content') || loweredPrompt.includes('campaign') || loweredPrompt.includes('contenu')) {
-			return mockResponses[Math.min(2, mockResponses.length - 1)]
-		}
+	// ── Mock fallback (used when no API key is set) ──────────────────────────
+	const pickMockResponse = useCallback((submittedPrompt) => {
+		if (!mockResponses.length) return t('hero.fallbackResponse')
+		const lp = submittedPrompt.toLowerCase()
+		if (lp.includes('sales') || lp.includes('vente')) return mockResponses[0]
+		if (lp.includes('support') || lp.includes('client')) return mockResponses[Math.min(1, mockResponses.length - 1)]
+		if (lp.includes('content') || lp.includes('campaign') || lp.includes('contenu')) return mockResponses[Math.min(2, mockResponses.length - 1)]
 		return mockResponses[mockResponses.length - 1]
-	}
+	}, [mockResponses, t])
 
-	const streamResponse = (fullText) => {
-		if (intervalRef.current) {
-			clearInterval(intervalRef.current)
-		}
-
-		const chunks = fullText.split(' ')
-		let chunkIndex = 0
-
+	const streamMockResponse = useCallback((fullText) => {
+		if (intervalRef.current) clearInterval(intervalRef.current)
+		const words = fullText.split(' ')
+		let idx = 0
 		intervalRef.current = setInterval(() => {
-			chunkIndex += 1
-			const partial = chunks.slice(0, chunkIndex).join(' ')
-
+			idx += 1
+			const partial = words.slice(0, idx).join(' ')
 			setMessages((prev) => {
-				if (!prev.length) {
-					return prev
-				}
-
 				const next = [...prev]
 				const last = next[next.length - 1]
 				if (last?.role === 'assistant' && last.isStreaming) {
@@ -81,16 +83,11 @@ const Hero = () => {
 				}
 				return next
 			})
-
-			if (chunkIndex >= chunks.length) {
+			if (idx >= words.length) {
 				clearInterval(intervalRef.current)
 				intervalRef.current = null
 				setIsGenerating(false)
 				setMessages((prev) => {
-					if (!prev.length) {
-						return prev
-					}
-
 					const next = [...prev]
 					const last = next[next.length - 1]
 					if (last?.role === 'assistant' && last.isStreaming) {
@@ -100,28 +97,83 @@ const Hero = () => {
 				})
 			}
 		}, 45)
-	}
+	}, [])
 
-	const handleSend = () => {
-		if (isGenerating) {
-			return
-		}
+	// ── Finish streaming assistant message ───────────────────────────────────
+	const finaliseStream = useCallback(() => {
+		setIsGenerating(false)
+		setMessages((prev) => {
+			const next = [...prev]
+			const last = next[next.length - 1]
+			if (last?.role === 'assistant' && last.isStreaming) {
+				next[next.length - 1] = { ...last, isStreaming: false }
+			}
+			return next
+		})
+	}, [])
 
+	// ── Main send handler ────────────────────────────────────────────────────
+	const handleSend = useCallback(async () => {
+		if (isGenerating) return
 		const submittedPrompt = prompt.trim()
-		if (!submittedPrompt) {
-			return
-		}
+		if (!submittedPrompt) return
 
 		setPrompt('')
 		setIsGenerating(true)
+
+		// Build history snapshot before setState batches
+		const historySnapshot = messages.filter((m) => m.content && !m.isStreaming)
+
 		setMessages((prev) => ([
 			...prev,
 			{ id: `user-${Date.now()}`, role: 'user', content: submittedPrompt },
 			{ id: `assistant-${Date.now()}`, role: 'assistant', content: '', isStreaming: true },
 		]))
 
-		streamResponse(pickMockResponse(submittedPrompt))
-	}
+		// ── Real API path ─────────────────────────────────────────────────────
+		if (hasApiKey()) {
+			// Build OpenAI message array (last 8 messages for context window)
+			const conversationMessages = [
+				...historySnapshot.map((m) => ({ role: m.role, content: m.content })),
+				{ role: 'user', content: submittedPrompt },
+			].slice(-8)
+
+			abortRef.current = new AbortController()
+
+			try {
+				await streamChatCompletion({
+					messages: conversationMessages,
+					signal: abortRef.current.signal,
+					onChunk: (chunk) => {
+						setMessages((prev) => {
+							const next = [...prev]
+							const last = next[next.length - 1]
+							if (last?.role === 'assistant' && last.isStreaming) {
+								next[next.length - 1] = { ...last, content: last.content + chunk }
+							}
+							return next
+						})
+					},
+					onDone: finaliseStream,
+				})
+			} catch (err) {
+				if (err.name === 'AbortError') return
+				setMessages((prev) => {
+					const next = [...prev]
+					const last = next[next.length - 1]
+					if (last?.role === 'assistant') {
+						next[next.length - 1] = { ...last, content: t('hero.apiError'), isStreaming: false, isError: true }
+					}
+					return next
+				})
+				setIsGenerating(false)
+			}
+			return
+		}
+
+		// ── Mock fallback ─────────────────────────────────────────────────────
+		streamMockResponse(pickMockResponse(submittedPrompt))
+	}, [isGenerating, prompt, messages, pickMockResponse, streamMockResponse, finaliseStream, t])
 
 	const handlePromptKeyDown = (event) => {
 		if (event.key === 'Enter' && !event.shiftKey) {
@@ -165,9 +217,9 @@ const Hero = () => {
 						</span>
 					</div>
 
-					<div className="hero__chat-log" role="status" aria-live="polite">
-						{messages.map((message) => (
-							<div key={message.id} className={`hero__chat-line hero__chat-line--${message.role}`}>
+<div ref={chatLogRef} className="hero__chat-log" role="status" aria-live="polite">
+					{messages.map((message) => (
+						<div key={message.id} className={`hero__chat-line hero__chat-line--${message.role}${message.isError ? ' hero__chat-line--error' : ''}`}>
 								<span className="hero__chat-role">{message.role === 'assistant' ? t('hero.roleAssistant') : t('hero.roleUser')}</span>
 								<p className="hero__chat-content">
 									{message.content}

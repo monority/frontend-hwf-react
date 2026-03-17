@@ -114,6 +114,15 @@
         background-color: color-mix(in oklch, var(--highlight) 6%, transparent);
     }
 
+    .hero__chat-line--error {
+        border-color: color-mix(in oklch, var(--danger) 36%, transparent);
+        background-color: color-mix(in oklch, var(--danger) 8%, transparent);
+    }
+
+    .hero__chat-line--error .hero__chat-content {
+        color: color-mix(in oklch, var(--danger) 72%, var(--highlight));
+    }
+
     .hero__chat-role {
         font-size: 0.68rem;
         letter-spacing: 0.1em;
