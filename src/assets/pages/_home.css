@@ -727,6 +727,15 @@
         color: color-mix(in oklch, var(--highlight) 68%, var(--primary));
     }
 
+    .footer__links a {
+        color: inherit;
+        transition: color var(--transition-base);
+    }
+
+    .footer__links a:hover {
+        color: color-mix(in oklch, var(--highlight) 95%, var(--primary));
+    }
+
     .footer__bottom {
         margin-top: calc(var(--space-unit) * 4);
         padding-top: calc(var(--space-unit) * 2.2);

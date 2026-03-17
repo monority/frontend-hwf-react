@@ -1,10 +1,12 @@
 import React from 'react'
+import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import Button from '../../components/utils/ui/Button'
 import Footer from '../../components/ui/display/Footer'
 
 const PricingPage = () => {
     const { t } = useTranslation()
+    const navigate = useNavigate()
 
     const plans = ['starter', 'pro', 'team']
     const rows = ['workspaces', 'tasks', 'support', 'governance', 'analytics', 'onboarding']
@@ -45,7 +47,11 @@ const PricingPage = () => {
                                     <li>{t(`pricingPage.${plan}.feature4`)}</li>
                                     <li>{t(`pricingPage.${plan}.feature5`)}</li>
                                 </ul>
-                                <Button variant={plan === 'pro' ? 'primary' : 'secondary'} fullWidth>
+                                <Button
+                                    variant={plan === 'pro' ? 'primary' : 'secondary'}
+                                    fullWidth
+                                    onClick={() => navigate(`/contact?plan=${plan}`)}
+                                >
                                     {t(`pricingPage.${plan}.cta`)}
                                 </Button>
                             </article>

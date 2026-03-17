@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { motion, AnimatePresence } from 'motion/react'
 import LanguageSwitcher from '../LanguageSwitcher'
@@ -11,20 +11,41 @@ const NAV_ITEMS = [
 	{ key: 'contact', path: '/contact' },
 ]
 
+const COMPANY_ITEMS = [
+	{ key: 'about', path: '/about' },
+	{ key: 'useCases', path: '/use-cases' },
+	{ key: 'integrations', path: '/integrations' },
+	{ key: 'security', path: '/security' },
+	{ key: 'resources', path: '/resources' },
+	{ key: 'legal', path: '/legal' },
+	{ key: 'testimonials', path: '/testimonials' },
+]
+
 const Header = () => {
 	const { t } = useTranslation()
+	const location = useLocation()
 	const [isOpen, setIsOpen] = useState(false)
+	const [isCompanyOpen, setIsCompanyOpen] = useState(false)
 	const headerRef = useRef(null)
+	const isCompanyRouteActive = COMPANY_ITEMS.some(({ path }) => (
+		location.pathname === path || location.pathname.startsWith(`${path}/`)
+	))
 
 	useEffect(() => {
 		const handleOutside = (e) => {
 			if (headerRef.current && !headerRef.current.contains(e.target)) {
 				setIsOpen(false)
+				setIsCompanyOpen(false)
 			}
 		}
 		document.addEventListener('mousedown', handleOutside)
 		return () => document.removeEventListener('mousedown', handleOutside)
 	}, [])
+
+	useEffect(() => {
+		setIsCompanyOpen(false)
+		setIsOpen(false)
+	}, [location.pathname])
 
 	return (
 		<header id="header-container" ref={headerRef}>
@@ -69,6 +90,32 @@ const Header = () => {
 								</NavLink>
 							</li>
 						))}
+						<li className={`header__nav-item header__company${isCompanyOpen ? ' is-open' : ''}`}>
+							<button
+								type="button"
+								className={`header__company-trigger${isCompanyRouteActive ? ' is-active' : ''}`}
+								onClick={() => setIsCompanyOpen((v) => !v)}
+								aria-expanded={isCompanyOpen}
+							>
+								{t('header.company')}
+							</button>
+							{isCompanyOpen && (
+								<div className="header__company-menu" role="menu">
+									<p className="header__company-menu-title">{t('header.companyMenuTitle')}</p>
+									{COMPANY_ITEMS.map((item) => (
+										<NavLink
+											key={item.key}
+											to={item.path}
+											className={({ isActive }) => `header__company-link${isActive ? ' is-active' : ''}`}
+											onClick={() => setIsCompanyOpen(false)}
+										>
+											<span className="header__company-link-title">{t(`header.${item.key}`)}</span>
+											<span className="header__company-link-text">{t(`header.companyItems.${item.key}`)}</span>
+										</NavLink>
+									))}
+								</div>
+							)}
+						</li>
 					</ul>
 				</nav>
 
@@ -116,6 +163,24 @@ const Header = () => {
 									initial={{ opacity: 0, x: -10 }}
 									animate={{ opacity: 1, x: 0 }}
 									transition={{ delay: i * 0.055 + 0.06, duration: 0.18, ease: [0.4, 0, 0.2, 1] }}
+								>
+									<NavLink
+										to={item.path}
+										className={({ isActive }) => `mobile-nav__link${isActive ? ' is-active' : ''}`}
+										onClick={() => setIsOpen(false)}
+									>
+										{t(`header.${item.key}`)}
+									</NavLink>
+								</motion.li>
+							))}
+							<li className="mobile-nav__section-title">{t('header.company')}</li>
+							{COMPANY_ITEMS.map((item, i) => (
+								<motion.li
+									key={item.key}
+									className="mobile-nav__item"
+									initial={{ opacity: 0, x: -10 }}
+									animate={{ opacity: 1, x: 0 }}
+									transition={{ delay: (NAV_ITEMS.length + i) * 0.055 + 0.1, duration: 0.18, ease: [0.4, 0, 0.2, 1] }}
 								>
 									<NavLink
 										to={item.path}

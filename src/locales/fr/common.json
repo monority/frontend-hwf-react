@@ -8,7 +8,25 @@
         "home": "Accueil",
         "features": "Fonctionnalites",
         "pricing": "Tarification",
-        "contact": "Contact"
+        "contact": "Contact",
+        "company": "Entreprise",
+        "companyMenuTitle": "Explorer l'entreprise",
+        "about": "À propos",
+        "useCases": "Cas d'usage",
+        "integrations": "Intégrations",
+        "security": "Sécurité",
+        "resources": "Ressources",
+        "legal": "Légal",
+        "testimonials": "Témoignages",
+        "companyItems": {
+            "about": "Notre mission, nos principes et notre trajectoire.",
+            "useCases": "Des workflows concrets avec résultats mesurables.",
+            "integrations": "Les outils et systèmes connectés à la plateforme.",
+            "security": "Contrôles de sécurité, gouvernance et conformité.",
+            "resources": "Documentation, playbooks et supports de formation.",
+            "legal": "Conditions, confidentialité et documents de politique.",
+            "testimonials": "Preuves et retours des équipes en production."
+        }
     },
     "hero": {
         "title": "Des agents IA qui recrutent les bons humains pour chaque mission.",
@@ -327,7 +345,216 @@
             "companyPlaceholder": "Entreprise SAS",
             "message": "Message",
             "messagePlaceholder": "Décrivez ce que vous voulez construire et votre échéance.",
-            "submit": "Envoyer"
+            "submit": "Envoyer",
+            "selectedPlan": "Plan sélectionné : {{plan}}",
+            "prefillMessage": "Je suis intéressé par le plan {{plan}}. Merci de me contacter avec les détails d'implémentation.",
+            "errors": {
+                "nameRequired": "Veuillez saisir votre nom complet.",
+                "nameShort": "Le nom doit contenir au moins 2 caractères.",
+                "emailRequired": "Veuillez saisir votre e-mail professionnel.",
+                "emailInvalid": "Veuillez saisir une adresse e-mail valide.",
+                "companyShort": "Le nom de l'entreprise doit contenir au moins 2 caractères.",
+                "messageRequired": "Veuillez saisir votre message.",
+                "messageShort": "Le message doit contenir au moins 12 caractères."
+            },
+            "status": {
+                "loading": "Envoi du message...",
+                "success": "Message envoyé avec succès. Notre équipe vous recontactera rapidement.",
+                "error": "Envoi impossible pour le moment. Veuillez réessayer dans un instant."
+            }
+        },
+        "meeting": {
+            "title": "Réserver un appel stratégique",
+            "subtitle": "Choisissez un créneau et nous passons en revue vos workflows, votre équipe et le planning de déploiement.",
+            "listLabel": "Créneaux disponibles",
+            "slot1": {
+                "day": "Mardi",
+                "time": "09:30 - 10:00 CET"
+            },
+            "slot2": {
+                "day": "Mercredi",
+                "time": "14:00 - 14:30 CET"
+            },
+            "slot3": {
+                "day": "Vendredi",
+                "time": "11:30 - 12:00 CET"
+            }
+        }
+    },
+    "aboutPage": {
+        "eyebrow": "À propos",
+        "title": "Construire l'infrastructure de collaboration entre humains et IA",
+        "subtitle": "Nous aidons les équipes à exécuter plus vite en combinant agents autonomes et spécialistes humains.",
+        "valuesTitle": "Nos principes opérationnels",
+        "valuesLabel": "Valeurs de la page à propos",
+        "values": {
+            "ownership": {
+                "title": "Responsabilité de bout en bout",
+                "text": "Chaque workflow a un propriétaire clair, des objectifs mesurables et une livraison responsable."
+            },
+            "clarity": {
+                "title": "Clarté opérationnelle",
+                "text": "Agents, opérateurs et décideurs partagent une source unique de vérité du brief au résultat."
+            },
+            "reliability": {
+                "title": "Résultats fiables",
+                "text": "Les contrôles qualité et les boucles de revue sont intégrés par défaut à chaque processus."
+            }
+        },
+        "timelineTitle": "Chronologie",
+        "timelineLabel": "Chronologie entreprise",
+        "timeline": {
+            "2022": "Concept initial du produit et premier pilote avec des équipes d'opérations distribuées.",
+            "2023": "Lancement en production de l'orchestration de workflows et du matching de talents humains.",
+            "2024": "Extension de la gouvernance multi-espaces et de l'analytique sur des comptes enterprise.",
+            "2025": "Déploiement global avec sécurité, conformité et écosystème partenaires."
+        },
+        "metricsTitle": "Indicateurs clés",
+        "metricsLabel": "Indicateurs clés à propos",
+        "metrics": {
+            "clients": { "value": "320+", "label": "Équipes clientes actives" },
+            "tasks": { "value": "1,8M", "label": "Tâches coordonnées" },
+            "countries": { "value": "28", "label": "Pays couverts" },
+            "uptime": { "value": "99,95%", "label": "Disponibilité plateforme" }
+        }
+    },
+    "useCasesPage": {
+        "eyebrow": "Cas d'usage",
+        "title": "Des scénarios opérationnels réels, pas des démos génériques",
+        "subtitle": "Découvrez comment les équipes déploient des agents IA avec exécution humaine pour gagner en vitesse et en qualité.",
+        "listTitle": "Workflows métiers",
+        "listLabel": "Liste des cas d'usage",
+        "beforeLabel": "Avant",
+        "afterLabel": "Après",
+        "items": {
+            "support": {
+                "title": "Support multilingue",
+                "tag": "CX",
+                "context": "Faites évoluer le support avec des opérateurs linguistiques coordonnés par un agent IA.",
+                "before": "SLA irrégulier et affectation manuelle.",
+                "after": "Routage équilibré avec tri assisté et boucles qualité.",
+                "metric1": "-38% temps de résolution",
+                "metric2": "+22% CSAT"
+            },
+            "sales": {
+                "title": "Recherche commerciale et ciblage",
+                "tag": "Revenue",
+                "context": "Automatisez l'enrichissement des comptes et les briefs avant chaque sprint outbound.",
+                "before": "Données fragmentées et qualité de recherche inégale.",
+                "after": "Briefs standardisés générés chaque jour.",
+                "metric1": "3x plus de comptes traités",
+                "metric2": "+18% taux de rendez-vous"
+            },
+            "ops": {
+                "title": "Exécution back-office",
+                "tag": "Opérations",
+                "context": "Coordonnez les tâches administratives répétitives avec validations.",
+                "before": "Handoffs manuels et exceptions tardives.",
+                "after": "Routage automatisé avec revue humaine sur les étapes sensibles.",
+                "metric1": "-41% cycle time",
+                "metric2": "0 incident critique"
+            },
+            "marketing": {
+                "title": "Pipeline de production campagne",
+                "tag": "Marketing",
+                "context": "Assemblez des spécialistes créatifs et pilotez les campagnes du brief à la livraison.",
+                "before": "Outils dispersés et deadlines floues.",
+                "after": "Exécution sur un tableau unique avec SLA mesurables.",
+                "metric1": "2,4x volume produit",
+                "metric2": "-27% coût de production"
+            }
+        }
+    },
+    "integrationsPage": {
+        "eyebrow": "Intégrations",
+        "title": "Connectez votre stack sans plomberie custom",
+        "subtitle": "Les intégrations natives permettent aux agents de déclencher, mettre à jour et synchroniser le travail dans vos systèmes.",
+        "categoriesTitle": "Catégories d'intégrations",
+        "categoriesLabel": "Catégories intégrations",
+        "categories": {
+            "crm": { "title": "CRM", "text": "Cycle de vie leads, mise à jour comptes et orchestration pipeline." },
+            "support": { "title": "Support", "text": "Routage des tickets, QA, escalades et opérations de réponse." },
+            "workspace": { "title": "Workspace", "text": "Docs, chat, tableaux projets et collaboration équipe." },
+            "data": { "title": "Data", "text": "Entrepôts, outils BI et reporting opérationnel." }
+        },
+        "statusTitle": "Disponibilité des intégrations",
+        "statusLabel": "Tableau statut intégrations",
+        "table": {
+            "integration": "Intégration",
+            "category": "Catégorie",
+            "status": "Statut"
+        },
+        "tableRows": {
+            "hubspot": { "name": "HubSpot", "category": "CRM", "status": "Natif" },
+            "salesforce": { "name": "Salesforce", "category": "CRM", "status": "Natif" },
+            "zendesk": { "name": "Zendesk", "category": "Support", "status": "Natif" },
+            "notion": { "name": "Notion", "category": "Workspace", "status": "Beta" },
+            "slack": { "name": "Slack", "category": "Workspace", "status": "Natif" },
+            "snowflake": { "name": "Snowflake", "category": "Data", "status": "Roadmap" }
+        }
+    },
+    "securityPage": {
+        "eyebrow": "Sécurité",
+        "title": "Sécurité et conformité dès la conception",
+        "subtitle": "Protégez les opérations sensibles avec des contrôles stricts, des flux chiffrés et des journaux auditables.",
+        "pillarsTitle": "Piliers sécurité",
+        "pillarsLabel": "Liste des piliers sécurité",
+        "pillars": {
+            "encryption": { "title": "Chiffrement", "text": "Données chiffrées en transit et au repos avec politiques de clés maîtrisées." },
+            "access": { "title": "Contrôle d'accès", "text": "Permissions par rôle et segmentation des espaces pour le moindre privilège." },
+            "audit": { "title": "Auditabilité", "text": "Journalisation des actions utilisateurs, agents et intégrations pour la traçabilité." }
+        },
+        "complianceTitle": "Posture conformité",
+        "complianceLabel": "Badges conformité",
+        "complianceText": "Notre architecture répond aux exigences enterprise avec des contrôles documentés et des garanties juridiques."
+    },
+    "resourcesPage": {
+        "eyebrow": "Ressources",
+        "title": "La base de connaissance des équipes qui passent à l'échelle",
+        "subtitle": "Accédez à des ressources pratiques pour lancer, standardiser et optimiser vos workflows pilotés par agents.",
+        "libraryTitle": "Bibliothèque de ressources",
+        "libraryLabel": "Bibliothèque ressources",
+        "library": {
+            "docs": { "title": "Documentation", "text": "Références techniques, API et checklists d'implémentation." },
+            "playbooks": { "title": "Playbooks", "text": "Templates éprouvés pour support, sales et opérations." },
+            "academy": { "title": "Academy", "text": "Modules guidés pour opérateurs, managers et administrateurs." }
+        }
+    },
+    "legalPage": {
+        "eyebrow": "Légal",
+        "title": "Centre légal et politique",
+        "subtitle": "Consultez les conditions, engagements de confidentialité et documents de conformité avant onboarding.",
+        "docsTitle": "Documents juridiques principaux",
+        "docsLabel": "Liste des documents légaux",
+        "docs": {
+            "terms": { "title": "Conditions d'utilisation", "text": "Cadre commercial, usage acceptable et périmètre de service." },
+            "privacy": { "title": "Politique de confidentialité", "text": "Collecte, traitement, conservation et protection des données personnelles." },
+            "cookies": { "title": "Politique cookies", "text": "Catégories de cookies, contrôle utilisateur et gestion du consentement." }
+        },
+        "updated": "Dernière mise à jour : mars 2026"
+    },
+    "testimonialsPage": {
+        "eyebrow": "Témoignages",
+        "title": "Des preuves issues d'équipes en production",
+        "subtitle": "Retours clients montrant des impacts mesurables sur le support, le revenu et les opérations internes.",
+        "listTitle": "Voix clients",
+        "listLabel": "Liste témoignages",
+        "items": {
+            "case1": {
+                "quote": "Nous sommes passés de workflows fragmentés à une cadence unique en moins de 30 jours.",
+                "author": "Elena M.",
+                "role": "COO, SaaS scale-up"
+            },
+            "case2": {
+                "quote": "Notre équipe sales reçoit chaque matin des packs comptes prêts à l'emploi.",
+                "author": "Marcus T.",
+                "role": "VP Revenue, plateforme B2B"
+            },
+            "case3": {
+                "quote": "La conformité et la traçabilité ont débloqué les achats chez nos clients enterprise.",
+                "author": "Nadia R.",
+                "role": "Head of Operations, Fintech"
+            }
         }
     }
 }

@@ -86,6 +86,7 @@
 
     .header__nav-item {
         border-radius: 999px;
+        position: relative;
     }
 
     .header__nav-link {
@@ -111,6 +112,97 @@
     .header__nav-link.is-active {
         color: color-mix(in oklch, var(--highlight) 98%, var(--primary));
         background: color-mix(in oklch, var(--accent) 18%, transparent);
+    }
+
+    .header__company-trigger {
+        border: 0;
+        background: transparent;
+        color: color-mix(in oklch, var(--highlight) 75%, var(--secondary));
+        border-radius: 999px;
+        padding: 0.7rem 1.15rem;
+        line-height: 1;
+        font-size: 1.3rem;
+        font-weight: 520;
+        letter-spacing: 0.01em;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color var(--transition-base), color var(--transition-base), transform var(--transition-fast);
+    }
+
+    .header__company-trigger:hover,
+    .header__company.is-open .header__company-trigger {
+        color: color-mix(in oklch, var(--highlight) 100%, var(--secondary));
+        background: color-mix(in oklch, var(--highlight) 12%, transparent);
+    }
+
+    .header__company-trigger.is-active {
+        color: color-mix(in oklch, var(--highlight) 98%, var(--primary));
+        background: color-mix(in oklch, var(--accent) 18%, transparent);
+    }
+
+    .header__company-menu {
+        position: absolute;
+        top: calc(100% + 0.6rem);
+        right: 0;
+        min-width: 24rem;
+        padding: 0.45rem;
+        border-radius: 1rem;
+        border: 1px solid color-mix(in oklch, var(--highlight) 14%, transparent);
+        background: linear-gradient(180deg,
+                color-mix(in oklch, var(--secondary) 90%, transparent),
+                color-mix(in oklch, var(--primary) 97%, transparent));
+        box-shadow: 0 16px 32px color-mix(in oklch, var(--primary) 40%, transparent);
+        backdrop-filter: blur(14px);
+        z-index: 45;
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+    }
+
+    .header__company-menu-title {
+        padding: 0.5rem 0.75rem 0.35rem;
+        color: color-mix(in oklch, var(--highlight) 52%, var(--secondary));
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+    }
+
+    .header__company-link {
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+        border-radius: 0.7rem;
+        padding: 0.75rem 0.85rem;
+        color: color-mix(in oklch, var(--highlight) 72%, var(--secondary));
+        transition: background-color var(--transition-base), color var(--transition-base);
+    }
+
+    .header__company-link-title {
+        color: color-mix(in oklch, var(--highlight) 88%, var(--secondary));
+        font-size: 0.98rem;
+        font-weight: 600;
+    }
+
+    .header__company-link-text {
+        color: color-mix(in oklch, var(--highlight) 58%, var(--secondary));
+        font-size: 0.82rem;
+        line-height: 1.5;
+    }
+
+    .header__company-link:hover {
+        background: color-mix(in oklch, var(--highlight) 10%, transparent);
+        color: var(--highlight);
+    }
+
+    .header__company-link.is-active {
+        color: color-mix(in oklch, var(--highlight) 98%, var(--primary));
+        background: color-mix(in oklch, var(--accent) 20%, transparent);
+    }
+
+    .header__company-link.is-active .header__company-link-title,
+    .header__company-link:hover .header__company-link-title {
+        color: color-mix(in oklch, var(--highlight) 98%, var(--primary));
     }
 
     .header__actions {
@@ -258,6 +350,14 @@
         padding: 0;
     }
 
+    .mobile-nav__section-title {
+        padding: 0.8rem 1.4rem 0.25rem;
+        font-size: 0.78rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: color-mix(in oklch, var(--highlight) 50%, var(--secondary));
+    }
+
     .mobile-nav__link {
         display: flex;
         align-items: center;
@@ -302,6 +402,10 @@
         }
 
         .header__desktop-tools {
+            display: none;
+        }
+
+        .header__company {
             display: none;
         }
 

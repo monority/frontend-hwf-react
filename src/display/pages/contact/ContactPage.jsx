@@ -1,12 +1,98 @@
-import React from 'react'
+import React, { useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import Button from '../../components/utils/ui/Button'
 import Footer from '../../components/ui/display/Footer'
 
 const ContactPage = () => {
     const { t } = useTranslation()
+    const [searchParams] = useSearchParams()
+    const selectedPlan = searchParams.get('plan')
+
+    const planLabel = useMemo(() => {
+        if (selectedPlan === 'starter' || selectedPlan === 'pro' || selectedPlan === 'team') {
+            return t(`pricingPage.${selectedPlan}.name`)
+        }
+        return ''
+    }, [selectedPlan, t])
+
+    const [formData, setFormData] = useState({
+        name: '',
+        email: '',
+        company: '',
+        message: planLabel ? t('contactPage.form.prefillMessage', { plan: planLabel }) : '',
+    })
+    const [errors, setErrors] = useState({})
+    const [submitState, setSubmitState] = useState('idle')
 
     const channelKeys = ['sales', 'support', 'partners']
+    const meetingSlots = ['slot1', 'slot2', 'slot3']
+
+    const validateForm = () => {
+        const nextErrors = {}
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+        if (!formData.name.trim()) {
+            nextErrors.name = t('contactPage.form.errors.nameRequired')
+        } else if (formData.name.trim().length < 2) {
+            nextErrors.name = t('contactPage.form.errors.nameShort')
+        }
+
+        if (!formData.email.trim()) {
+            nextErrors.email = t('contactPage.form.errors.emailRequired')
+        } else if (!emailRegex.test(formData.email.trim())) {
+            nextErrors.email = t('contactPage.form.errors.emailInvalid')
+        }
+
+        if (formData.company.trim() && formData.company.trim().length < 2) {
+            nextErrors.company = t('contactPage.form.errors.companyShort')
+        }
+
+        if (!formData.message.trim()) {
+            nextErrors.message = t('contactPage.form.errors.messageRequired')
+        } else if (formData.message.trim().length < 12) {
+            nextErrors.message = t('contactPage.form.errors.messageShort')
+        }
+
+        return nextErrors
+    }
+
+    const handleChange = (field) => (event) => {
+        const value = event.target.value
+        setFormData((prev) => ({ ...prev, [field]: value }))
+        setErrors((prev) => ({ ...prev, [field]: '' }))
+    }
+
+    const handleSubmit = async (event) => {
+        event.preventDefault()
+        setSubmitState('idle')
+        const nextErrors = validateForm()
+
+        if (Object.keys(nextErrors).length > 0) {
+            setErrors(nextErrors)
+            return
+        }
+
+        setErrors({})
+        setSubmitState('loading')
+
+        try {
+            await new Promise((resolve) => setTimeout(resolve, 850))
+            if (typeof navigator !== 'undefined' && !navigator.onLine) {
+                throw new Error('offline')
+            }
+
+            setSubmitState('success')
+            setFormData({
+                name: '',
+                email: '',
+                company: '',
+                message: planLabel ? t('contactPage.form.prefillMessage', { plan: planLabel }) : '',
+            })
+        } catch {
+            setSubmitState('error')
+        }
+    }
 
     return (
         <>
@@ -35,6 +121,23 @@ const ContactPage = () => {
                 </div>
             </section>
 
+            <section id="contact-page-meeting" aria-labelledby="contact-page-meeting-title">
+                <div className="container contact-page__meeting-container">
+                    <h2 id="contact-page-meeting-title" className="contact-page__section-title">
+                        {t('contactPage.meeting.title')}
+                    </h2>
+                    <p className="contact-page__meeting-text">{t('contactPage.meeting.subtitle')}</p>
+                    <div className="contact-page__meeting-slots" role="list" aria-label={t('contactPage.meeting.listLabel')}>
+                        {meetingSlots.map((slot) => (
+                            <article key={slot} role="listitem" className="contact-page__meeting-slot">
+                                <p className="contact-page__meeting-day">{t(`contactPage.meeting.${slot}.day`)}</p>
+                                <p className="contact-page__meeting-time">{t(`contactPage.meeting.${slot}.time`)}</p>
+                            </article>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
             <section id="contact-page-form" aria-labelledby="contact-page-form-title">
                 <div className="container contact-page__form-container">
                     <div className="contact-page__form-intro">
@@ -44,29 +147,83 @@ const ContactPage = () => {
                         <p className="contact-page__form-subtitle">{t('contactPage.formSubtitle')}</p>
                     </div>
 
-                    <form className="contact-page__form" onSubmit={(e) => e.preventDefault()}>
+                    <form className="contact-page__form" onSubmit={handleSubmit} noValidate>
+                        {planLabel && (
+                            <p className="contact-page__plan-hint" role="status">
+                                {t('contactPage.form.selectedPlan', { plan: planLabel })}
+                            </p>
+                        )}
+
                         <label className="contact-page__field">
                             <span>{t('contactPage.form.name')}</span>
-                            <input type="text" placeholder={t('contactPage.form.namePlaceholder')} />
+                            <input
+                                type="text"
+                                value={formData.name}
+                                onChange={handleChange('name')}
+                                placeholder={t('contactPage.form.namePlaceholder')}
+                                aria-invalid={Boolean(errors.name)}
+                            />
+                            {errors.name && <small className="contact-page__error">{errors.name}</small>}
                         </label>
 
                         <label className="contact-page__field">
                             <span>{t('contactPage.form.email')}</span>
-                            <input type="email" placeholder={t('contactPage.form.emailPlaceholder')} />
+                            <input
+                                type="email"
+                                value={formData.email}
+                                onChange={handleChange('email')}
+                                placeholder={t('contactPage.form.emailPlaceholder')}
+                                aria-invalid={Boolean(errors.email)}
+                            />
+                            {errors.email && <small className="contact-page__error">{errors.email}</small>}
                         </label>
 
                         <label className="contact-page__field">
                             <span>{t('contactPage.form.company')}</span>
-                            <input type="text" placeholder={t('contactPage.form.companyPlaceholder')} />
+                            <input
+                                type="text"
+                                value={formData.company}
+                                onChange={handleChange('company')}
+                                placeholder={t('contactPage.form.companyPlaceholder')}
+                                aria-invalid={Boolean(errors.company)}
+                            />
+                            {errors.company && <small className="contact-page__error">{errors.company}</small>}
                         </label>
 
                         <label className="contact-page__field contact-page__field--full">
                             <span>{t('contactPage.form.message')}</span>
-                            <textarea rows="6" placeholder={t('contactPage.form.messagePlaceholder')} />
+                            <textarea
+                                rows="6"
+                                value={formData.message}
+                                onChange={handleChange('message')}
+                                placeholder={t('contactPage.form.messagePlaceholder')}
+                                aria-invalid={Boolean(errors.message)}
+                            />
+                            {errors.message && <small className="contact-page__error">{errors.message}</small>}
                         </label>
 
+                        <div className="contact-page__status" aria-live="polite">
+                            {submitState === 'loading' && (
+                                <p className="contact-page__status-text contact-page__status-text--loading">
+                                    {t('contactPage.form.status.loading')}
+                                </p>
+                            )}
+                            {submitState === 'success' && (
+                                <p className="contact-page__status-text contact-page__status-text--success">
+                                    {t('contactPage.form.status.success')}
+                                </p>
+                            )}
+                            {submitState === 'error' && (
+                                <p className="contact-page__status-text contact-page__status-text--error">
+                                    {t('contactPage.form.status.error')}
+                                </p>
+                            )}
+                        </div>
+
                         <div className="contact-page__submit">
-                            <Button variant="primary" size="lg">{t('contactPage.form.submit')}</Button>
+                            <Button variant="primary" size="lg" type="submit" isLoading={submitState === 'loading'}>
+                                {t('contactPage.form.submit')}
+                            </Button>
                         </div>
                     </form>
                 </div>

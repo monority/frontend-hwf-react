@@ -17,7 +17,25 @@
         "home": "Home",
         "features": "Features",
         "pricing": "Pricing",
-        "contact": "Contact"
+        "contact": "Contact",
+        "company": "Company",
+        "companyMenuTitle": "Explore company",
+        "about": "About",
+        "useCases": "Use cases",
+        "integrations": "Integrations",
+        "security": "Security",
+        "resources": "Resources",
+        "legal": "Legal",
+        "testimonials": "Testimonials",
+        "companyItems": {
+            "about": "Our mission, principles, and trajectory.",
+            "useCases": "Concrete workflows with measurable outcomes.",
+            "integrations": "Tools and systems connected to the platform.",
+            "security": "Security controls, governance, and compliance.",
+            "resources": "Documentation, playbooks, and training material.",
+            "legal": "Terms, privacy, and policy documents.",
+            "testimonials": "Proof and feedback from operating teams."
+        }
     },
     "steps": {
         "title": "Boost your productivity with",
@@ -328,7 +346,216 @@
             "companyPlaceholder": "Company Inc.",
             "message": "Message",
             "messagePlaceholder": "Tell us what you want to build and your timeline.",
-            "submit": "Send message"
+            "submit": "Send message",
+            "selectedPlan": "Selected plan: {{plan}}",
+            "prefillMessage": "I am interested in the {{plan}} plan. Please contact me with implementation details.",
+            "errors": {
+                "nameRequired": "Please enter your full name.",
+                "nameShort": "Name must contain at least 2 characters.",
+                "emailRequired": "Please enter your work email.",
+                "emailInvalid": "Please enter a valid email address.",
+                "companyShort": "Company must contain at least 2 characters.",
+                "messageRequired": "Please enter your message.",
+                "messageShort": "Message must contain at least 12 characters."
+            },
+            "status": {
+                "loading": "Sending your message...",
+                "success": "Message sent successfully. Our team will contact you shortly.",
+                "error": "Unable to send right now. Please try again in a moment."
+            }
+        },
+        "meeting": {
+            "title": "Book a strategy call",
+            "subtitle": "Pick a slot and we will walk through your workflows, team setup, and rollout timeline.",
+            "listLabel": "Available meeting slots",
+            "slot1": {
+                "day": "Tuesday",
+                "time": "09:30 - 10:00 CET"
+            },
+            "slot2": {
+                "day": "Wednesday",
+                "time": "14:00 - 14:30 CET"
+            },
+            "slot3": {
+                "day": "Friday",
+                "time": "11:30 - 12:00 CET"
+            }
+        }
+    },
+    "aboutPage": {
+        "eyebrow": "About",
+        "title": "Building the infrastructure for human and AI collaboration",
+        "subtitle": "We help teams execute faster by combining autonomous agents with trusted human specialists.",
+        "valuesTitle": "Our operating principles",
+        "valuesLabel": "About values",
+        "values": {
+            "ownership": {
+                "title": "End-to-end ownership",
+                "text": "Every workflow has a clear owner, measurable objectives, and accountable delivery." 
+            },
+            "clarity": {
+                "title": "Operational clarity",
+                "text": "Agents, operators, and stakeholders share one source of truth from brief to output."
+            },
+            "reliability": {
+                "title": "Reliable outcomes",
+                "text": "Quality controls and review loops are built into every process by default."
+            }
+        },
+        "timelineTitle": "Company timeline",
+        "timelineLabel": "About timeline",
+        "timeline": {
+            "2022": "Initial product concept and first pilot with distributed operations teams.",
+            "2023": "Launched workflow orchestration and human talent matching in production.",
+            "2024": "Expanded multi-workspace governance and analytics across enterprise accounts.",
+            "2025": "Scaled globally with security, compliance, and partner ecosystem capabilities."
+        },
+        "metricsTitle": "Key metrics",
+        "metricsLabel": "About key metrics",
+        "metrics": {
+            "clients": { "value": "320+", "label": "Active client teams" },
+            "tasks": { "value": "1.8M", "label": "Tasks coordinated" },
+            "countries": { "value": "28", "label": "Countries served" },
+            "uptime": { "value": "99.95%", "label": "Platform uptime" }
+        }
+    },
+    "useCasesPage": {
+        "eyebrow": "Use Cases",
+        "title": "Real operational scenarios, not generic demos",
+        "subtitle": "See how teams deploy AI agents with human execution to improve speed, quality, and predictability.",
+        "listTitle": "Business workflows",
+        "listLabel": "Use case list",
+        "beforeLabel": "Before",
+        "afterLabel": "After",
+        "items": {
+            "support": {
+                "title": "Multilingual support operations",
+                "tag": "CX",
+                "context": "Scale support with language-specific operators coordinated by one AI queue manager.",
+                "before": "Uneven SLA and manual assignment.",
+                "after": "Balanced routing with agent-assisted triage and QA loops.",
+                "metric1": "-38% resolution time",
+                "metric2": "+22% CSAT"
+            },
+            "sales": {
+                "title": "Outbound research and targeting",
+                "tag": "Revenue",
+                "context": "Automate account enrichment and briefing before each outbound sprint.",
+                "before": "Fragmented data and inconsistent research quality.",
+                "after": "Standardized account briefs generated daily.",
+                "metric1": "3x account throughput",
+                "metric2": "+18% meeting rate"
+            },
+            "ops": {
+                "title": "Back-office process execution",
+                "tag": "Operations",
+                "context": "Coordinate repetitive administrative work with approval checkpoints.",
+                "before": "Manual handoffs and delayed exceptions.",
+                "after": "Automated routing with human review on sensitive steps.",
+                "metric1": "-41% cycle time",
+                "metric2": "0 critical misses"
+            },
+            "marketing": {
+                "title": "Campaign production pipeline",
+                "tag": "Marketing",
+                "context": "Assemble creative specialists and run campaign workflows from brief to delivery.",
+                "before": "Scattered tools and unclear deadlines.",
+                "after": "Single board execution with measurable SLAs.",
+                "metric1": "2.4x output volume",
+                "metric2": "-27% production cost"
+            }
+        }
+    },
+    "integrationsPage": {
+        "eyebrow": "Integrations",
+        "title": "Connect your stack without custom plumbing",
+        "subtitle": "Native integrations let agents trigger, update, and synchronize work across your existing systems.",
+        "categoriesTitle": "Integration categories",
+        "categoriesLabel": "Integration categories",
+        "categories": {
+            "crm": { "title": "CRM", "text": "Lead lifecycle, account updates, and pipeline orchestration." },
+            "support": { "title": "Support", "text": "Ticket routing, QA, escalation, and response operations." },
+            "workspace": { "title": "Workspace", "text": "Docs, chat, project boards, and team collaboration." },
+            "data": { "title": "Data", "text": "Warehouses, BI tooling, and operational reporting." }
+        },
+        "statusTitle": "Integration availability",
+        "statusLabel": "Integration status table",
+        "table": {
+            "integration": "Integration",
+            "category": "Category",
+            "status": "Status"
+        },
+        "tableRows": {
+            "hubspot": { "name": "HubSpot", "category": "CRM", "status": "Native" },
+            "salesforce": { "name": "Salesforce", "category": "CRM", "status": "Native" },
+            "zendesk": { "name": "Zendesk", "category": "Support", "status": "Native" },
+            "notion": { "name": "Notion", "category": "Workspace", "status": "Beta" },
+            "slack": { "name": "Slack", "category": "Workspace", "status": "Native" },
+            "snowflake": { "name": "Snowflake", "category": "Data", "status": "Roadmap" }
+        }
+    },
+    "securityPage": {
+        "eyebrow": "Security",
+        "title": "Security and compliance by design",
+        "subtitle": "Protect sensitive operations with strict controls, encrypted data flows, and auditable activity logs.",
+        "pillarsTitle": "Security pillars",
+        "pillarsLabel": "Security pillars",
+        "pillars": {
+            "encryption": { "title": "Encryption", "text": "Data encrypted in transit and at rest with managed key policies." },
+            "access": { "title": "Access control", "text": "Role-based permissions and workspace segmentation for least-privilege access." },
+            "audit": { "title": "Auditability", "text": "Action logs across users, agents, and integrations for traceability." }
+        },
+        "complianceTitle": "Compliance posture",
+        "complianceLabel": "Compliance badges",
+        "complianceText": "Our architecture supports enterprise procurement requirements with documented controls and legal safeguards."
+    },
+    "resourcesPage": {
+        "eyebrow": "Resources",
+        "title": "Operational knowledge for scaling teams",
+        "subtitle": "Get practical material to launch, standardize, and optimize your agent-powered workflows.",
+        "libraryTitle": "Resource library",
+        "libraryLabel": "Resource library",
+        "library": {
+            "docs": { "title": "Documentation", "text": "Technical references, API docs, and implementation checklists." },
+            "playbooks": { "title": "Playbooks", "text": "Proven workflow templates for support, sales, and operations teams." },
+            "academy": { "title": "Academy", "text": "Guided training modules for operators, managers, and admins." }
+        }
+    },
+    "legalPage": {
+        "eyebrow": "Legal",
+        "title": "Legal and policy center",
+        "subtitle": "Review terms, privacy commitments, and compliance documents before onboarding your team.",
+        "docsTitle": "Core legal documents",
+        "docsLabel": "Legal document list",
+        "docs": {
+            "terms": { "title": "Terms of Service", "text": "Commercial framework, acceptable use, and service boundaries." },
+            "privacy": { "title": "Privacy Policy", "text": "How we collect, process, retain, and protect personal data." },
+            "cookies": { "title": "Cookie Policy", "text": "Cookie categories, controls, and consent management details." }
+        },
+        "updated": "Last updated: March 2026"
+    },
+    "testimonialsPage": {
+        "eyebrow": "Testimonials",
+        "title": "Proof from teams running real operations",
+        "subtitle": "Customer stories showing measurable impact across support, revenue, and internal operations.",
+        "listTitle": "Customer voices",
+        "listLabel": "Testimonials list",
+        "items": {
+            "case1": {
+                "quote": "We moved from fragmented workflows to one operational cadence in less than 30 days.",
+                "author": "Elena M.",
+                "role": "COO, SaaS scale-up"
+            },
+            "case2": {
+                "quote": "Our sales team now receives research-ready account packs every morning.",
+                "author": "Marcus T.",
+                "role": "VP Revenue, B2B platform"
+            },
+            "case3": {
+                "quote": "The compliance and audit trail unlocked procurement with enterprise clients.",
+                "author": "Nadia R.",
+                "role": "Head of Operations, Fintech"
+            }
         }
     }
 }

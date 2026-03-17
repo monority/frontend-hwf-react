@@ -3,6 +3,7 @@
 @import "./components/_button.css";
 @import "./pages/_home.css";
 @import "./pages/_routes.css";
+@import "./pages/_extra-pages.css";
 @import "./components/_textarea.css";
 
 /* .body__background {

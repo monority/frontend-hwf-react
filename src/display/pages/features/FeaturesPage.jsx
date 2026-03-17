@@ -1,10 +1,12 @@
 import React from 'react'
+import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import Button from '../../components/utils/ui/Button'
 import Footer from '../../components/ui/display/Footer'
 
 const FeaturesPage = () => {
     const { t } = useTranslation()
+    const navigate = useNavigate()
 
     const featureKeys = ['orchestration', 'matching', 'quality', 'analytics', 'automation', 'security']
     const workflowKeys = ['brief', 'assemble', 'deliver']
@@ -19,8 +21,12 @@ const FeaturesPage = () => {
                     </h1>
                     <p className="features-page__subtitle">{t('featuresPage.subtitle')}</p>
                     <div className="features-page__actions">
-                        <Button variant="primary" size="lg">{t('featuresPage.primaryCta')}</Button>
-                        <Button variant="secondary" size="lg">{t('featuresPage.secondaryCta')}</Button>
+                        <Button variant="primary" size="lg" onClick={() => navigate('/contact')}>
+                            {t('featuresPage.primaryCta')}
+                        </Button>
+                        <Button variant="secondary" size="lg" onClick={() => navigate('/pricing')}>
+                            {t('featuresPage.secondaryCta')}
+                        </Button>
                     </div>
                 </div>
             </section>

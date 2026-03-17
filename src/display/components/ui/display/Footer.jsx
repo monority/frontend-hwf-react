@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 
 const Footer = () => {
@@ -17,27 +18,27 @@ const Footer = () => {
 					<div className="footer__col" role="listitem">
 						<p className="footer__col-title">{t('footer.product.title')}</p>
 						<ul className="footer__links">
-							<li>{t('header.features')}</li>
-							<li>{t('header.pricing')}</li>
-							<li>{t('footer.product.roadmap')}</li>
+							<li><Link to="/features">{t('header.features')}</Link></li>
+							<li><Link to="/pricing">{t('header.pricing')}</Link></li>
+							<li><Link to="/integrations">{t('footer.product.roadmap')}</Link></li>
 						</ul>
 					</div>
 
 					<div className="footer__col" role="listitem">
 						<p className="footer__col-title">{t('footer.company.title')}</p>
 						<ul className="footer__links">
-							<li>{t('footer.company.about')}</li>
+							<li><Link to="/about">{t('footer.company.about')}</Link></li>
 							<li>{t('footer.company.careers')}</li>
-							<li>{t('header.contact')}</li>
+							<li><Link to="/contact">{t('header.contact')}</Link></li>
 						</ul>
 					</div>
 
 					<div className="footer__col" role="listitem">
 						<p className="footer__col-title">{t('footer.resources.title')}</p>
 						<ul className="footer__links">
-							<li>{t('footer.resources.docs')}</li>
-							<li>{t('footer.resources.status')}</li>
-							<li>{t('footer.resources.community')}</li>
+							<li><Link to="/resources">{t('footer.resources.docs')}</Link></li>
+							<li><Link to="/security">{t('footer.resources.status')}</Link></li>
+							<li><Link to="/testimonials">{t('footer.resources.community')}</Link></li>
 						</ul>
 					</div>
 				</div>
