@@ -137,5 +137,198 @@
             "question": "What happens if we need custom onboarding?",
             "answer": "Team customers get guided onboarding and a dedicated success manager to adapt workflows to their processes."
         }
+    },
+    "footer": {
+        "columnsLabel": "Footer columns",
+        "rights": "{{year}} Human Workforce Cloud. All rights reserved.",
+        "product": {
+            "title": "Product",
+            "roadmap": "Roadmap"
+        },
+        "company": {
+            "title": "Company",
+            "about": "About",
+            "careers": "Careers"
+        },
+        "resources": {
+            "title": "Resources",
+            "docs": "Documentation",
+            "status": "System status",
+            "community": "Community"
+        }
+    },
+    "featuresPage": {
+        "eyebrow": "Features",
+        "title": "A complete operating system for AI agents and human execution",
+        "subtitle": "Design workflows, assign the right people, and monitor delivery from one collaborative control center.",
+        "primaryCta": "Start Building",
+        "secondaryCta": "Book a Demo",
+        "gridTitle": "Core capabilities",
+        "gridLabel": "Features list",
+        "items": {
+            "orchestration": {
+                "title": "Workflow orchestration",
+                "text": "Model multi-step processes with approvals, branching, and scheduling so agents can execute reliably at scale."
+            },
+            "matching": {
+                "title": "Human talent matching",
+                "text": "Automatically match each task with vetted specialists based on skills, availability, and past performance."
+            },
+            "quality": {
+                "title": "Quality guardrails",
+                "text": "Add review checkpoints, compliance rules, and fallback paths before results are delivered to clients."
+            },
+            "analytics": {
+                "title": "Operational analytics",
+                "text": "Track throughput, turnaround, quality scores, and cost per task across all active workflows."
+            },
+            "automation": {
+                "title": "Tool automation",
+                "text": "Connect your stack to trigger actions in CRM, docs, support tools, and communication apps."
+            },
+            "security": {
+                "title": "Security and permissions",
+                "text": "Control access by role, segment data by workspace, and keep a full activity history for audits."
+            }
+        },
+        "workflowTitle": "How teams ship with the platform",
+        "workflowLabel": "Feature workflow steps",
+        "workflow": {
+            "brief": {
+                "title": "Brief your objective",
+                "text": "Define outcomes, constraints, and deadlines once. The agent turns this into an executable plan."
+            },
+            "assemble": {
+                "title": "Assemble execution",
+                "text": "The system allocates AI and human specialists to each stage with clear responsibilities."
+            },
+            "deliver": {
+                "title": "Deliver and optimize",
+                "text": "Monitor progress in real time and improve future runs using performance data and feedback loops."
+            }
+        }
+    },
+    "pricingPage": {
+        "eyebrow": "Pricing",
+        "title": "Detailed pricing built for growth",
+        "subtitle": "Choose the plan that fits your current volume, then upgrade without rebuilding your workflows.",
+        "plansTitle": "All plans include core automation",
+        "plansLabel": "Detailed pricing plans",
+        "popular": "Most Popular",
+        "perMonth": "month",
+        "compareTitle": "Plan comparison",
+        "compareLabel": "Pricing comparison table",
+        "tableFeature": "Feature",
+        "starter": {
+            "name": "Starter",
+            "description": "For solo operators launching initial workflows.",
+            "price": "$19",
+            "cta": "Choose Starter",
+            "featuresLabel": "Starter detailed features",
+            "feature1": "1 workspace",
+            "feature2": "50 assisted tasks / month",
+            "feature3": "Basic task templates",
+            "feature4": "Email support",
+            "feature5": "3 team members"
+        },
+        "pro": {
+            "name": "Pro",
+            "description": "For teams that need stronger execution velocity.",
+            "price": "$49",
+            "cta": "Choose Pro",
+            "featuresLabel": "Pro detailed features",
+            "feature1": "5 workspaces",
+            "feature2": "500 assisted tasks / month",
+            "feature3": "Advanced automation rules",
+            "feature4": "Priority support",
+            "feature5": "15 team members"
+        },
+        "team": {
+            "name": "Team",
+            "description": "For cross-functional organizations running at scale.",
+            "price": "$129",
+            "cta": "Choose Team",
+            "featuresLabel": "Team detailed features",
+            "feature1": "Unlimited workspaces",
+            "feature2": "Unlimited assisted tasks",
+            "feature3": "Governance and audit logs",
+            "feature4": "Dedicated success manager",
+            "feature5": "Unlimited members"
+        },
+        "comparison": {
+            "workspaces": {
+                "label": "Workspaces",
+                "starter": "1",
+                "pro": "5",
+                "team": "Unlimited"
+            },
+            "tasks": {
+                "label": "Assisted tasks / month",
+                "starter": "50",
+                "pro": "500",
+                "team": "Unlimited"
+            },
+            "support": {
+                "label": "Support level",
+                "starter": "Email",
+                "pro": "Priority",
+                "team": "Dedicated"
+            },
+            "governance": {
+                "label": "Governance controls",
+                "starter": "Basic",
+                "pro": "Standard",
+                "team": "Advanced"
+            },
+            "analytics": {
+                "label": "Analytics",
+                "starter": "Overview",
+                "pro": "Detailed dashboard",
+                "team": "Custom reports"
+            },
+            "onboarding": {
+                "label": "Onboarding",
+                "starter": "Self-serve",
+                "pro": "Guided setup",
+                "team": "White-glove"
+            }
+        }
+    },
+    "contactPage": {
+        "eyebrow": "Contact",
+        "title": "Let us design your ideal operating model",
+        "subtitle": "Talk to product, support, or partnerships and get the right team involved in less than one business day.",
+        "channelsTitle": "Choose the right channel",
+        "channelsLabel": "Contact channels",
+        "channels": {
+            "sales": {
+                "title": "Sales",
+                "text": "Discuss pricing, implementation scope, and deployment timelines with our revenue team.",
+                "meta": "Reply time: under 4 hours"
+            },
+            "support": {
+                "title": "Support",
+                "text": "Get help for active workflows, blockers, and configuration questions from specialists.",
+                "meta": "Reply time: under 2 hours"
+            },
+            "partners": {
+                "title": "Partnerships",
+                "text": "Explore integrations, co-selling opportunities, and service partner programs.",
+                "meta": "Reply time: under 1 business day"
+            }
+        },
+        "formTitle": "Send a message",
+        "formSubtitle": "Share your context and we will route your request to the right team immediately.",
+        "form": {
+            "name": "Full name",
+            "namePlaceholder": "Jane Cooper",
+            "email": "Work email",
+            "emailPlaceholder": "jane@company.com",
+            "company": "Company",
+            "companyPlaceholder": "Company Inc.",
+            "message": "Message",
+            "messagePlaceholder": "Tell us what you want to build and your timeline.",
+            "submit": "Send message"
+        }
     }
 }

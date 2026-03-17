@@ -85,25 +85,32 @@
     }
 
     .header__nav-item {
-        color: color-mix(in oklch, var(--highlight) 75%, var(--secondary));
-        cursor: pointer;
         border-radius: 999px;
-        transition: background-color var(--transition-base), color var(--transition-base), transform var(--transition-fast);
     }
 
-    .header__nav-item p {
+    .header__nav-link {
+        display: inline-flex;
+        align-items: center;
+        color: color-mix(in oklch, var(--highlight) 75%, var(--secondary));
+        border-radius: 999px;
         padding: 0.7rem 1.15rem;
         line-height: 1;
         font-size: 1.3rem;
         font-weight: 520;
         letter-spacing: 0.01em;
         white-space: nowrap;
+        transition: background-color var(--transition-base), color var(--transition-base), transform var(--transition-fast);
     }
 
-    .header__nav-item:hover {
+    .header__nav-link:hover {
         color: color-mix(in oklch, var(--highlight) 100%, var(--secondary));
         background: color-mix(in oklch, var(--highlight) 12%, transparent);
         transform: translateY(-1px);
+    }
+
+    .header__nav-link.is-active {
+        color: color-mix(in oklch, var(--highlight) 98%, var(--primary));
+        background: color-mix(in oklch, var(--accent) 18%, transparent);
     }
 
     .header__actions {
@@ -248,8 +255,13 @@
     }
 
     .mobile-nav__item {
+        padding: 0;
+    }
+
+    .mobile-nav__link {
         display: flex;
         align-items: center;
+        width: 100%;
         padding: 1.25rem 1.4rem;
         font-size: 1.5rem;
         font-weight: 500;
@@ -260,9 +272,14 @@
         transition: background-color var(--transition-base), color var(--transition-base);
     }
 
-    .mobile-nav__item:hover {
+    .mobile-nav__link:hover {
         background: color-mix(in oklch, var(--highlight) 8%, transparent);
         color: var(--highlight);
+    }
+
+    .mobile-nav__link.is-active {
+        color: color-mix(in oklch, var(--highlight) 98%, var(--primary));
+        background: color-mix(in oklch, var(--accent) 20%, transparent);
     }
 
     .mobile-nav__tools {

@@ -1,4 +1,5 @@
 import React from 'react'
+import Footer from './display/components/ui/display/Footer'
 import Examples from './display/pages/home/Examples'
 import Faq from './display/pages/home/Faq'
 import Hero from './display/pages/home/Hero'
@@ -16,6 +17,7 @@ const App = () => {
 			<Examples />
 			<Pricing />
 			<Faq />
+			<Footer />
 		</>
 	)
 }

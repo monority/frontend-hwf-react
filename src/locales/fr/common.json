@@ -136,5 +136,198 @@
             "question": "Que se passe-t-il si nous avons besoin d'un onboarding personnalisé ?",
             "answer": "Les clients Team bénéficient d'un onboarding guidé et d'un success manager dédié pour adapter les workflows à leurs processus."
         }
+    },
+    "footer": {
+        "columnsLabel": "Colonnes du pied de page",
+        "rights": "{{year}} Human Workforce Cloud. Tous droits réservés.",
+        "product": {
+            "title": "Produit",
+            "roadmap": "Feuille de route"
+        },
+        "company": {
+            "title": "Entreprise",
+            "about": "À propos",
+            "careers": "Carrières"
+        },
+        "resources": {
+            "title": "Ressources",
+            "docs": "Documentation",
+            "status": "Statut système",
+            "community": "Communauté"
+        }
+    },
+    "featuresPage": {
+        "eyebrow": "Fonctionnalités",
+        "title": "Un système complet pour orchestrer agents IA et exécution humaine",
+        "subtitle": "Concevez vos workflows, assignez les bons profils et suivez les livraisons depuis un seul espace collaboratif.",
+        "primaryCta": "Commencer",
+        "secondaryCta": "Demander une démo",
+        "gridTitle": "Capacités clés",
+        "gridLabel": "Liste des fonctionnalités",
+        "items": {
+            "orchestration": {
+                "title": "Orchestration des workflows",
+                "text": "Modélisez des processus multi-étapes avec validations, embranchements et planification pour une exécution fiable."
+            },
+            "matching": {
+                "title": "Matching des talents humains",
+                "text": "Associez automatiquement chaque tâche aux bons spécialistes selon leurs compétences, disponibilité et performance."
+            },
+            "quality": {
+                "title": "Garde-fous qualité",
+                "text": "Ajoutez des points de contrôle, des règles de conformité et des chemins de secours avant livraison."
+            },
+            "analytics": {
+                "title": "Analytique opérationnelle",
+                "text": "Suivez le débit, les délais, la qualité et le coût par tâche sur l'ensemble des workflows actifs."
+            },
+            "automation": {
+                "title": "Automatisation des outils",
+                "text": "Connectez votre stack pour déclencher des actions dans le CRM, la doc, le support et la communication."
+            },
+            "security": {
+                "title": "Sécurité et permissions",
+                "text": "Contrôlez les accès par rôle, segmentez les données par espace et conservez un historique complet."
+            }
+        },
+        "workflowTitle": "Comment les équipes livrent avec la plateforme",
+        "workflowLabel": "Étapes du workflow fonctionnalités",
+        "workflow": {
+            "brief": {
+                "title": "Définissez votre objectif",
+                "text": "Précisez résultats, contraintes et délais une seule fois. L'agent transforme cela en plan exécutable."
+            },
+            "assemble": {
+                "title": "Assemblez l'exécution",
+                "text": "Le système alloue agents IA et spécialistes humains à chaque étape avec des responsabilités claires."
+            },
+            "deliver": {
+                "title": "Livrez et optimisez",
+                "text": "Suivez l'avancement en temps réel et améliorez les prochaines exécutions grâce aux données de performance."
+            }
+        }
+    },
+    "pricingPage": {
+        "eyebrow": "Tarification",
+        "title": "Une tarification détaillée pensée pour la croissance",
+        "subtitle": "Choisissez le plan adapté à votre volume actuel puis évoluez sans reconstruire vos workflows.",
+        "plansTitle": "Tous les plans incluent l'automatisation de base",
+        "plansLabel": "Plans tarifaires détaillés",
+        "popular": "Le plus populaire",
+        "perMonth": "mois",
+        "compareTitle": "Comparatif des plans",
+        "compareLabel": "Tableau comparatif des tarifs",
+        "tableFeature": "Fonctionnalité",
+        "starter": {
+            "name": "Starter",
+            "description": "Pour les profils solo qui lancent leurs premiers workflows.",
+            "price": "19 €",
+            "cta": "Choisir Starter",
+            "featuresLabel": "Fonctionnalités détaillées Starter",
+            "feature1": "1 espace de travail",
+            "feature2": "50 tâches assistées / mois",
+            "feature3": "Templates de base",
+            "feature4": "Support e-mail",
+            "feature5": "3 membres"
+        },
+        "pro": {
+            "name": "Pro",
+            "description": "Pour les équipes qui veulent accélérer l'exécution.",
+            "price": "49 €",
+            "cta": "Choisir Pro",
+            "featuresLabel": "Fonctionnalités détaillées Pro",
+            "feature1": "5 espaces de travail",
+            "feature2": "500 tâches assistées / mois",
+            "feature3": "Règles d'automatisation avancées",
+            "feature4": "Support prioritaire",
+            "feature5": "15 membres"
+        },
+        "team": {
+            "name": "Team",
+            "description": "Pour les organisations multi-équipes qui opèrent à grande échelle.",
+            "price": "129 €",
+            "cta": "Choisir Team",
+            "featuresLabel": "Fonctionnalités détaillées Team",
+            "feature1": "Espaces illimités",
+            "feature2": "Tâches assistées illimitées",
+            "feature3": "Gouvernance et journaux d'audit",
+            "feature4": "Success manager dédié",
+            "feature5": "Membres illimités"
+        },
+        "comparison": {
+            "workspaces": {
+                "label": "Espaces de travail",
+                "starter": "1",
+                "pro": "5",
+                "team": "Illimité"
+            },
+            "tasks": {
+                "label": "Tâches assistées / mois",
+                "starter": "50",
+                "pro": "500",
+                "team": "Illimité"
+            },
+            "support": {
+                "label": "Niveau de support",
+                "starter": "E-mail",
+                "pro": "Prioritaire",
+                "team": "Dédié"
+            },
+            "governance": {
+                "label": "Gouvernance",
+                "starter": "Basique",
+                "pro": "Standard",
+                "team": "Avancée"
+            },
+            "analytics": {
+                "label": "Analytique",
+                "starter": "Vue d'ensemble",
+                "pro": "Dashboard détaillé",
+                "team": "Rapports personnalisés"
+            },
+            "onboarding": {
+                "label": "Onboarding",
+                "starter": "Autonome",
+                "pro": "Accompagné",
+                "team": "Premium"
+            }
+        }
+    },
+    "contactPage": {
+        "eyebrow": "Contact",
+        "title": "Construisons votre modèle opérationnel idéal",
+        "subtitle": "Échangez avec les équipes produit, support ou partenariats et obtenez une réponse en moins d'un jour ouvré.",
+        "channelsTitle": "Choisissez le bon canal",
+        "channelsLabel": "Canaux de contact",
+        "channels": {
+            "sales": {
+                "title": "Ventes",
+                "text": "Discutez des tarifs, du périmètre d'implémentation et du planning de déploiement avec notre équipe revenue.",
+                "meta": "Temps de réponse : moins de 4 heures"
+            },
+            "support": {
+                "title": "Support",
+                "text": "Obtenez de l'aide pour les workflows actifs, les blocages et les questions de configuration.",
+                "meta": "Temps de réponse : moins de 2 heures"
+            },
+            "partners": {
+                "title": "Partenariats",
+                "text": "Explorez les intégrations, la co-vente et les programmes partenaires de services.",
+                "meta": "Temps de réponse : moins d'un jour ouvré"
+            }
+        },
+        "formTitle": "Envoyer un message",
+        "formSubtitle": "Partagez votre contexte et nous routons votre demande vers la bonne équipe immédiatement.",
+        "form": {
+            "name": "Nom complet",
+            "namePlaceholder": "Jeanne Dupont",
+            "email": "E-mail professionnel",
+            "emailPlaceholder": "jeanne@entreprise.com",
+            "company": "Entreprise",
+            "companyPlaceholder": "Entreprise SAS",
+            "message": "Message",
+            "messagePlaceholder": "Décrivez ce que vous voulez construire et votre échéance.",
+            "submit": "Envoyer"
+        }
     }
 }

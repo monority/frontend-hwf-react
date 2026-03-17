@@ -1,10 +1,15 @@
 import React, { useState, useEffect, useRef } from 'react'
+import { Link, NavLink } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { motion, AnimatePresence } from 'motion/react'
 import LanguageSwitcher from '../LanguageSwitcher'
 import DisplayMode from '../DisplayMode'
 
-const NAV_KEYS = ['features', 'pricing', 'contact']
+const NAV_ITEMS = [
+	{ key: 'features', path: '/features' },
+	{ key: 'pricing', path: '/pricing' },
+	{ key: 'contact', path: '/contact' },
+]
 
 const Header = () => {
 	const { t } = useTranslation()
@@ -25,7 +30,7 @@ const Header = () => {
 		<header id="header-container" ref={headerRef}>
 			<div className="container header__container">
 				<nav id="nav-container" role="navigation">
-					<div className="element">
+					<Link to="/" className="element" onClick={() => setIsOpen(false)}>
 						<svg
 							viewBox="0 0 512 512"
 							xmlns="http://www.w3.org/2000/svg"
@@ -52,11 +57,16 @@ const Header = () => {
 							<circle cx="322" cy="394" r="12" fill="currentColor" />
 						</svg>
 						<p className="element__title">Human<strong>Work</strong>Force</p>
-					</div>
+					</Link>
 					<ul className="header__nav-list">
-						{NAV_KEYS.map((key) => (
-							<li key={key} className="header__nav-item">
-								<p>{t(`header.${key}`)}</p>
+						{NAV_ITEMS.map((item) => (
+							<li key={item.key} className="header__nav-item">
+								<NavLink
+									to={item.path}
+									className={({ isActive }) => `header__nav-link${isActive ? ' is-active' : ''}`}
+								>
+									{t(`header.${item.key}`)}
+								</NavLink>
 							</li>
 						))}
 					</ul>
@@ -99,16 +109,21 @@ const Header = () => {
 						transition={{ duration: 0.22, ease: [0.4, 0, 0.2, 1] }}
 					>
 						<ul className="mobile-nav__list">
-							{NAV_KEYS.map((key, i) => (
+							{NAV_ITEMS.map((item, i) => (
 								<motion.li
-									key={key}
+									key={item.key}
 									className="mobile-nav__item"
 									initial={{ opacity: 0, x: -10 }}
 									animate={{ opacity: 1, x: 0 }}
 									transition={{ delay: i * 0.055 + 0.06, duration: 0.18, ease: [0.4, 0, 0.2, 1] }}
-									onClick={() => setIsOpen(false)}
 								>
-									{t(`header.${key}`)}
+									<NavLink
+										to={item.path}
+										className={({ isActive }) => `mobile-nav__link${isActive ? ' is-active' : ''}`}
+										onClick={() => setIsOpen(false)}
+									>
+										{t(`header.${item.key}`)}
+									</NavLink>
 								</motion.li>
 							))}
 						</ul>
