@@ -3,7 +3,6 @@
 @layer reset {
     * {
         box-sizing: border-box;
-        scroll-behavior: smooth;
         scrollbar-color: color-mix(in oklch, var(--highlight) 22%, var(--secondary)) color-mix(in oklch, var(--secondary) 65%, var(--primary));
         scrollbar-width: thin;
     }

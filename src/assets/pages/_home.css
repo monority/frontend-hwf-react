@@ -87,7 +87,7 @@
         margin: 0;
         color: color-mix(in oklch, var(--highlight) 90%, var(--primary));
         line-height: 1.55;
-        font-size: 0.9rem;
+        font-size: 1.5rem;
     }
 
     .hero__cursor {
@@ -129,7 +129,7 @@
         border: none;
         outline: none;
         color: var(--highlight);
-        font-size: 0.93rem;
+        font-size: 1.5rem;
         resize: none;
         min-height: 1.5rem;
         max-height: 8rem;
@@ -146,8 +146,8 @@
 
     .hero__send-btn {
         flex-shrink: 0;
-        width: 2.1rem;
-        height: 2.1rem;
+        width: 2.4rem;
+        height: 2.4rem;
         border-radius: 50%;
         background-color: var(--accent);
         border: none;
@@ -160,8 +160,8 @@
     }
 
     .hero__send-btn svg {
-        width: 0.95rem;
-        height: 0.95rem;
+        width: 1rem;
+        height: 1rem;
     }
 
     .hero__send-btn:disabled {
@@ -194,7 +194,7 @@
         border: 1px solid color-mix(in oklch, var(--highlight) 14%, transparent);
         background-color: color-mix(in oklch, var(--highlight) 4%, transparent);
         color: color-mix(in oklch, var(--highlight) 78%, var(--primary));
-        font-size: 0.78rem;
+        font-size: 1.2 rem;
         cursor: pointer;
         transition: background-color 0.2s ease, border-color 0.2s ease;
     }
@@ -206,7 +206,7 @@
 
     .hero__prompt-note {
         color: color-mix(in oklch, var(--highlight) 45%, var(--primary));
-        font-size: 0.75rem;
+        font-size: 1rem;
         text-align: center;
     }
 
