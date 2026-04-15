@@ -13,20 +13,20 @@ const HeroModern = () => {
 
     const features = [
         {
-            title: t('heroModern.feature1.title'),
-            description: t('heroModern.feature1.description'),
+            title: t('heroModern.features.feature1.title'),
+            description: t('heroModern.features.feature1.description'),
             icon: '🚀',
             color: 'var(--accent)'
         },
         {
-            title: t('heroModern.feature2.title'),
-            description: t('heroModern.feature2.description'),
+            title: t('heroModern.features.feature2.title'),
+            description: t('heroModern.features.feature2.description'),
             icon: '🎯',
             color: 'var(--success)'
         },
         {
-            title: t('heroModern.feature3.title'),
-            description: t('heroModern.feature3.description'),
+            title: t('heroModern.features.feature3.title'),
+            description: t('heroModern.features.feature3.description'),
             icon: '⚡',
             color: 'var(--warning)'
         }
@@ -56,18 +56,16 @@ const HeroModern = () => {
         <section id="hero-modern" aria-labelledby="hero-modern-title">
             <div className="hero-modern__container">
                 {/* Background elements */}
-                <div className="hero-modern__bg">
-                    <div className="hero-modern__gradient" />
-                    <div className="hero-modern__grid" />
-                    <div className="hero-modern__orbs">
-                        {[...Array(5)].map((_, i) => (
-                            <div key={i} className="hero-modern__orb" style={{
-                                '--delay': `${i * 0.5}s`,
-                                '--size': `${20 + i * 8}px`,
-                                '--opacity': 0.1 + i * 0.05
-                            }} />
-                        ))}
-                    </div>
+
+                <div className="hero-modern__grid" />
+                <div className="hero-modern__orbs">
+                    {[...Array(5)].map((_, i) => (
+                        <div key={i} className="hero-modern__orb" style={{
+                            '--delay': `${i * 0.5}s`,
+                            '--size': `${20 + i * 8}px`,
+                            '--opacity': 0.1 + i * 0.05
+                        }} />
+                    ))}
                 </div>
 
                 {/* Main content */}

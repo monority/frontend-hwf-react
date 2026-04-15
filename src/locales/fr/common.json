@@ -59,6 +59,43 @@
             "Compris. Je vais décomposer cela en profils recherchés, planning de recrutement et plan d'intégration phasé — avec des handoffs clairs et des jalons de livraison mesurables à chaque étape."
         ]
     },
+    "heroModern": {
+        "badge": "Édition 2026",
+        "title": {
+            "line1": "Le Futur de la",
+            "line2": "Collaboration Humain-IA",
+            "line3": "Commence Ici"
+        },
+        "subtitle": "Déployez des spécialistes humains vérifiés orchestrés par l'intelligence artificielle. Évoluez vos opérations, assurez la qualité et livrez des résultats plus rapidement que jamais.",
+        "cta": {
+            "primary": "Essai Gratuit",
+            "secondary": "Voir la Démo"
+        },
+        "stats": {
+            "satisfaction": "Satisfaction Client",
+            "deployment": "Déploiement Moyen",
+            "specialists": "Spécialistes Vérifiés",
+            "uptime": "Disponibilité Plateforme"
+        },
+        "features": {
+            "title": "Pourquoi Nous Choisir",
+            "feature1": {
+                "title": "Matching Intelligent",
+                "description": "Des algorithmes IA matchent les tâches avec les spécialistes humains parfaits selon compétences, disponibilité et historique de performance."
+            },
+            "feature2": {
+                "title": "Orchestration en Temps Réel",
+                "description": "Surveillez et ajustez vos workflows en temps réel avec contrôles qualité automatisés et analytique de performance."
+            },
+            "feature3": {
+                "title": "Sécurité Entreprise",
+                "description": "Sécurité bancaire avec chiffrement de bout en bout, contrôles de conformité et traçabilité complète pour chaque opération."
+            }
+        },
+        "trusted": {
+            "label": "Reconnu par les leaders du secteur"
+        }
+    },
     "steps": {
         "title": "Boostez votre productivité avec",
         "titleHighlight": "3 étapes simples",

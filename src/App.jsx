@@ -1,12 +1,7 @@
 import React from 'react'
 import { Helmet } from 'react-helmet-async'
 import Footer from '@components/ui/display/Footer'
-import Examples from '@pages/home/Examples'
-import Faq from '@pages/home/Faq'
-import Hero from '@pages/home/Hero'
-import Pricing from '@pages/home/Pricing'
-import Powered from '@pages/home/Powered'
-import Steps from '@pages/home/Steps'
+import Home from '@pages/home/Home'
 
 const App = () => {
 	return (
@@ -19,12 +14,7 @@ const App = () => {
 				<meta property="og:type" content="website" />
 			</Helmet>
 			<div className="body__background" />
-			<Hero />
-			<Powered />
-			<Steps />
-			<Examples />
-			<Pricing />
-			<Faq />
+			<Home />
 			<Footer />
 		</>
 	)

@@ -35,6 +35,43 @@
             "Understood. I will break this down into profiles needed, a recruitment timeline, and a phased onboarding plan — with clear handoffs and measurable delivery milestones at each stage."
         ]
     },
+    "heroModern": {
+        "badge": "2026 Edition",
+        "title": {
+            "line1": "The Future of",
+            "line2": "Human-AI Collaboration",
+            "line3": "Starts Here"
+        },
+        "subtitle": "Deploy vetted human specialists powered by intelligent orchestration. Scale operations, ensure quality, and deliver results faster than ever before.",
+        "cta": {
+            "primary": "Start Free Trial",
+            "secondary": "Watch Demo"
+        },
+        "stats": {
+            "satisfaction": "Client Satisfaction",
+            "deployment": "Average Deployment",
+            "specialists": "Vetted Specialists",
+            "uptime": "Platform Uptime"
+        },
+        "features": {
+            "title": "Why Choose Us",
+            "feature1": {
+                "title": "Intelligent Matching",
+                "description": "AI-powered algorithms match tasks with the perfect human specialists based on skills, availability, and performance history."
+            },
+            "feature2": {
+                "title": "Real-time Orchestration",
+                "description": "Monitor and adjust workflows in real-time with automated quality checks and performance analytics."
+            },
+            "feature3": {
+                "title": "Enterprise Security",
+                "description": "Bank-grade security with end-to-end encryption, compliance controls, and audit trails for every operation."
+            }
+        },
+        "trusted": {
+            "label": "Trusted by industry leaders"
+        }
+    },
     "header": {
         "home": "Home",
         "features": "Features",
