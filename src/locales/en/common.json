@@ -12,16 +12,16 @@
         "secondaryCta": "See How It Works",
         "ourAis": "Our Specialists",
         "textareaPlaceholder": "Describe your project: the role, skills needed, start date, and expected deliverables...",
-        "assistantBadge": "Recruitment Assistant",
+        "assistantBadge": "AI Recruiter",
         "statusReady": "Ready to match",
         "statusGenerating": "Finding the right profiles...",
-        "roleAssistant": "Assistant",
+        "roleAssistant": "AI Recruiter",
         "roleUser": "You",
         "suggestionsLabel": "Suggested requests",
         "sendPrompt": "Find talent",
         "promptNote": "Demo mode: response is simulated to preview the recruitment experience.",
-        "apiError": "Unable to reach the assistant — please check your connection or API key and try again.",
-        "initialAssistantMessage": "Tell me what you need to get done. I will identify the right human profiles, timeline, and team structure so you can move fast.",
+        "apiError": "Unable to reach the AI recruiter — please check your connection or API key and try again.",
+        "initialAssistantMessage": "Tell me what you need to get done. I will match the right human specialists, timeline, and team structure so you can move fast.",
         "fallbackResponse": "Great brief. I can identify the right human profiles for this role, outline an onboarding plan, and propose delivery SLAs.",
         "promptSuggestions": [
             "Find 2 bilingual support specialists for a product launch in 10 days",
@@ -67,15 +67,15 @@
         "learnMore": "Learn More",
         "step1": {
             "title": "Connect your tools",
-            "description": "Plug in your favourite apps and services in seconds. Our agent seamlessly integrates with your existing workflow."
+            "description": "Plug in your favourite apps and services in seconds. Our AI recruiter seamlessly integrates with your existing workflow."
         },
         "step2": {
             "title": "Define your goals",
-            "description": "Tell the AI what you want to accomplish. Plain language is enough — no prompting expertise required."
+            "description": "Tell the AI recruiter what you want to accomplish. Plain language is enough — no prompting expertise required."
         },
         "step3": {
-            "title": "Let the AI work",
-            "description": "Sit back while the agent executes tasks, monitors progress, and delivers results automatically."
+            "title": "Let the AI recruiter work",
+            "description": "Sit back while the AI recruiter executes tasks, monitors progress, and delivers results automatically."
         }
     },
     "powered": {
@@ -86,15 +86,15 @@
     },
     "examples": {
         "eyebrow": "Real workflows",
-        "title": "Examples of AI agents hiring human talent",
+        "title": "Examples of AI recruiters matching human talent",
         "subtitle": "Inspired by product demo sections like Tailwind's homepage: each panel shows a task brief, the human team assembled, and the outcome delivered.",
-        "stackLabel": "AI hiring workflow examples",
-        "outputLabel": "Delivered by the agent",
+        "stackLabel": "AI recruiter workflow examples",
+        "outputLabel": "Delivered by the AI recruiter",
         "item1": {
             "eyebrow": "Hiring sprint",
             "title": "Assemble a bilingual support squad for a product launch",
             "prompt": "Find three French and English support operators for a 2-week launch window, brief them on product FAQs, and prepare shift coverage.",
-            "result": "The agent shortlists vetted operators, builds a shared FAQ, and assigns a coverage plan before launch day.",
+            "result": "The AI recruiter shortlists vetted operators, builds a shared FAQ, and assigns a coverage plan before launch day.",
             "metric1": "3 hires in 48h",
             "metric2": "FAQ ready"
         },
@@ -102,7 +102,7 @@
             "eyebrow": "Creative ops",
             "title": "Source a motion designer and editor for a campaign drop",
             "prompt": "Hire a motion designer plus a short-form video editor to turn our product footage into launch assets for TikTok, X, and LinkedIn.",
-            "result": "The agent coordinates candidate outreach, shares the brief, and returns a production-ready creative pair with timeline estimates.",
+            "result": "The AI recruiter coordinates candidate outreach, shares the brief, and returns a production-ready creative pair with timeline estimates.",
             "metric1": "2 specialists matched",
             "metric2": "Timeline scoped"
         },
@@ -110,7 +110,7 @@
             "eyebrow": "Execution",
             "title": "Build a temporary research bench for enterprise sales",
             "prompt": "Recruit researchers to enrich 150 target accounts, verify decision-makers, and deliver account notes before next week's outbound sprint.",
-            "result": "The agent forms a small human research bench, distributes accounts, and consolidates the finished intelligence into one outbound workspace.",
+            "result": "The AI recruiter forms a small human research bench, distributes accounts, and consolidates the finished intelligence into one outbound workspace.",
             "metric1": "150 accounts enriched",
             "metric2": "Bench coordinated"
         }
@@ -118,7 +118,7 @@
     "pricing": {
         "eyebrow": "Pricing",
         "title": "Plans built for solo builders and full operating teams",
-        "subtitle": "Start with a lightweight setup and scale to multi-agent operations as your workflows grow.",
+        "subtitle": "Start with a lightweight setup and scale to multi-AI recruiter operations as your workflows grow.",
         "listLabel": "Pricing plans",
         "popular": "Most Popular",
         "perMonth": "month",
@@ -128,7 +128,7 @@
             "price": "$19",
             "cta": "Start Starter",
             "featuresLabel": "Starter plan features",
-            "feature1": "1 AI agent workspace",
+            "feature1": "1 AI recruiter workspace",
             "feature2": "50 assisted tasks / month",
             "feature3": "Email support",
             "feature4": "Community templates"
@@ -139,7 +139,7 @@
             "price": "$49",
             "cta": "Upgrade to Pro",
             "featuresLabel": "Pro plan features",
-            "feature1": "5 AI agent workspaces",
+            "feature1": "5 AI recruiter workspaces",
             "feature2": "500 assisted tasks / month",
             "feature3": "Priority support",
             "feature4": "Workflow analytics dashboard"
@@ -150,7 +150,7 @@
             "price": "$129",
             "cta": "Choose Team",
             "featuresLabel": "Team plan features",
-            "feature1": "Unlimited AI agent workspaces",
+            "feature1": "Unlimited AI recruiter workspaces",
             "feature2": "Unlimited assisted tasks",
             "feature3": "Shared team permissions",
             "feature4": "Dedicated success manager"
@@ -159,10 +159,10 @@
     "faq": {
         "eyebrow": "FAQ",
         "title": "Frequently asked questions",
-        "subtitle": "Everything teams usually ask before launching agent-led workflows.",
+        "subtitle": "Everything teams usually ask before launching AI recruiter-led workflows.",
         "listLabel": "Frequently asked questions list",
         "item1": {
-            "question": "How fast can we launch our first AI agent workflow?",
+            "question": "How fast can we launch our first AI recruiter workflow?",
             "answer": "Most teams publish their first workflow in less than one day by reusing templates and connecting existing tools."
         },
         "item2": {
@@ -199,7 +199,7 @@
     },
     "featuresPage": {
         "eyebrow": "Features",
-        "title": "A complete operating system for AI agents and human execution",
+        "title": "A complete operating system for AI recruiters and human talent",
         "subtitle": "Design workflows, assign the right people, and monitor delivery from one collaborative control center.",
         "primaryCta": "Start Building",
         "secondaryCta": "Book a Demo",
@@ -208,7 +208,7 @@
         "items": {
             "orchestration": {
                 "title": "Workflow orchestration",
-                "text": "Model multi-step processes with approvals, branching, and scheduling so agents can execute reliably at scale."
+                "text": "Model multi-step processes with approvals, branching, and scheduling so AI recruiters can execute reliably at scale."
             },
             "matching": {
                 "title": "Human talent matching",
@@ -236,7 +236,7 @@
         "workflow": {
             "brief": {
                 "title": "Brief your objective",
-                "text": "Define outcomes, constraints, and deadlines once. The agent turns this into an executable plan."
+                "text": "Define outcomes, constraints, and deadlines once. The AI recruiter turns this into an executable plan."
             },
             "assemble": {
                 "title": "Assemble execution",
@@ -475,7 +475,7 @@
     "aboutPage": {
         "eyebrow": "About",
         "title": "Building the infrastructure for human and AI collaboration",
-        "subtitle": "We help teams execute faster by combining autonomous agents with trusted human specialists.",
+        "subtitle": "We help teams execute faster by combining AI recruiters with trusted human specialists.",
         "valuesTitle": "Our operating principles",
         "valuesLabel": "About values",
         "values": {
@@ -485,7 +485,7 @@
             },
             "clarity": {
                 "title": "Operational clarity",
-                "text": "Agents, operators, and stakeholders share one source of truth from brief to output."
+                "text": "AI recruiters, operators, and stakeholders share one source of truth from brief to output."
             },
             "reliability": {
                 "title": "Reliable outcomes",
@@ -524,7 +524,7 @@
     "useCasesPage": {
         "eyebrow": "Use Cases",
         "title": "Real operational scenarios, not generic demos",
-        "subtitle": "See how teams deploy AI agents with human execution to improve speed, quality, and predictability.",
+        "subtitle": "See how teams deploy AI recruiters with human talent to improve speed, quality, and predictability.",
         "listTitle": "Business workflows",
         "listLabel": "Use case list",
         "beforeLabel": "Before",
@@ -535,7 +535,7 @@
                 "tag": "CX",
                 "context": "Scale support with language-specific operators coordinated by one AI queue manager.",
                 "before": "Uneven SLA and manual assignment.",
-                "after": "Balanced routing with agent-assisted triage and QA loops.",
+                "after": "Balanced routing with AI recruiter-assisted triage and QA loops.",
                 "metric1": "-38% resolution time",
                 "metric2": "+22% CSAT"
             },
@@ -571,7 +571,7 @@
     "integrationsPage": {
         "eyebrow": "Integrations",
         "title": "Connect your stack without custom plumbing",
-        "subtitle": "Native integrations let agents trigger, update, and synchronize work across your existing systems.",
+        "subtitle": "Native integrations let AI recruiters trigger, update, and synchronize work across your existing systems.",
         "categoriesTitle": "Integration categories",
         "categoriesLabel": "Integration categories",
         "categories": {
@@ -649,7 +649,7 @@
             },
             "audit": {
                 "title": "Auditability",
-                "text": "Action logs across users, agents, and integrations for traceability."
+                "text": "Action logs across users, AI recruiters, and integrations for traceability."
             }
         },
         "complianceTitle": "Compliance posture",
@@ -659,7 +659,7 @@
     "resourcesPage": {
         "eyebrow": "Resources",
         "title": "Operational knowledge for scaling teams",
-        "subtitle": "Get practical material to launch, standardize, and optimize your agent-powered workflows.",
+        "subtitle": "Get practical material to launch, standardize, and optimize your AI recruiter-powered workflows.",
         "libraryTitle": "Resource library",
         "libraryLabel": "Resource library",
         "library": {
@@ -722,5 +722,17 @@
                 "role": "Head of Operations, Fintech"
             }
         }
+    },
+    "errors": {
+        "promptTooLong": "Prompt is too long. Please limit to 500 characters.",
+        "promptEmpty": "Please enter a prompt.",
+        "dangerousContent": "Potentially dangerous content detected. Please revise your prompt.",
+        "invalidCharacters": "Invalid characters detected. Please use only letters, numbers, and common punctuation.",
+        "apiError": "Unable to reach the AI recruiter. Please check your connection and try again.",
+        "rateLimit": "Too many requests. Please wait 15 minutes before trying again.",
+        "corsError": "Access denied. Please check your connection settings.",
+        "validationError": "Invalid input detected. Please check your message.",
+        "serverError": "Server error. Please try again later.",
+        "generic": "An error occurred. Please try again."
     }
 }

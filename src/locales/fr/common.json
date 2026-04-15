@@ -36,16 +36,16 @@
         "secondaryCta": "Voir comment ça marche",
         "ourAis": "Nos spécialistes",
         "textareaPlaceholder": "Décrivez votre projet : le rôle, les compétences nécessaires, la date de début et les livrables attendus...",
-        "assistantBadge": "Assistant recrutement",
+        "assistantBadge": "Recruteur IA",
         "statusReady": "Prêt à matcher",
         "statusGenerating": "Recherche des bons profils...",
-        "roleAssistant": "Assistant",
+        "roleAssistant": "Recruteur IA",
         "roleUser": "Vous",
         "suggestionsLabel": "Demandes suggérées",
         "sendPrompt": "Trouver un talent",
         "promptNote": "Mode démo : la réponse est simulée pour présenter l'expérience de recrutement.",
-        "apiError": "Impossible de contacter l'assistant — vérifiez votre connexion ou votre clé API puis réessayez.",
-        "initialAssistantMessage": "Dites-moi ce que vous devez accomplir. J'identifie les bons profils humains, la structure d'équipe et le planning pour que vous puissiez avancer rapidement.",
+        "apiError": "Impossible de contacter le recruteur IA — vérifiez votre connexion ou votre clé API puis réessayez.",
+        "initialAssistantMessage": "Dites-moi ce que vous devez accomplir. Je match les bons spécialistes humains, la structure d'équipe et le planning pour que vous puissiez avancer rapidement.",
         "fallbackResponse": "Parfait. Je peux identifier les profils humains adaptés à ce rôle, établir un plan d'intégration et proposer des SLA de livraison.",
         "promptSuggestions": [
             "Trouver 2 spécialistes support bilingues pour un lancement dans 10 jours",
@@ -67,15 +67,15 @@
         "learnMore": "En savoir plus",
         "step1": {
             "title": "Connectez vos outils",
-            "description": "Branchez vos applications et services préférés en quelques secondes. Notre agent s'intègre parfaitement à votre flux de travail existant."
+            "description": "Branchez vos applications et services préférés en quelques secondes. Notre recruteur IA s'intègre parfaitement à votre flux de travail existant."
         },
         "step2": {
             "title": "Définissez vos objectifs",
-            "description": "Dites à l'IA ce que vous souhaitez accomplir. Le langage naturel suffit — aucune expertise en prompting nécessaire."
+            "description": "Dites au recruteur IA ce que vous souhaitez accomplir. Le langage naturel suffit — aucune expertise en prompting nécessaire."
         },
         "step3": {
-            "title": "Laissez l'IA travailler",
-            "description": "Asseyez-vous pendant que l'agent exécute les tâches, surveille la progression et livre les résultats automatiquement."
+            "title": "Laissez le recruteur IA travailler",
+            "description": "Asseyez-vous pendant que le recruteur IA exécute les tâches, surveille la progression et livre les résultats automatiquement."
         }
     },
     "powered": {
@@ -85,15 +85,15 @@
     },
     "examples": {
         "eyebrow": "Workflows réels",
-        "title": "Des exemples d'agents IA qui recrutent des talents humains",
+        "title": "Des exemples de recruteurs IA qui matchent des talents humains",
         "subtitle": "Inspiré des sections démo produit comme sur le site de Tailwind : chaque panneau montre un brief, l'équipe humaine recrutée et le résultat livré.",
-        "stackLabel": "Exemples de workflows d'IA qui recrutent",
-        "outputLabel": "Livré par l'agent",
+        "stackLabel": "Exemples de workflows de recruteurs IA",
+        "outputLabel": "Livré par le recruteur IA",
         "item1": {
             "eyebrow": "Sprint de recrutement",
             "title": "Monter une équipe support bilingue pour un lancement produit",
             "prompt": "Trouve trois opérateurs support français et anglais pour une fenêtre de lancement de deux semaines, briefe-les sur la FAQ produit et prépare les shifts.",
-            "result": "L'agent présélectionne des opérateurs qualifiés, construit une FAQ partagée et assigne un plan de couverture avant le jour du lancement.",
+            "result": "Le recruteur IA présélectionne des opérateurs qualifiés, construit une FAQ partagée et assigne un plan de couverture avant le jour du lancement.",
             "metric1": "3 recrutements en 48h",
             "metric2": "FAQ prête"
         },
@@ -101,7 +101,7 @@
             "eyebrow": "Creative ops",
             "title": "Trouver un motion designer et un monteur pour une campagne",
             "prompt": "Recrute un motion designer et un monteur vidéo short-form pour transformer notre footage produit en assets de lancement pour TikTok, X et LinkedIn.",
-            "result": "L'agent coordonne l'approche des candidats, partage le brief et renvoie un duo créatif prêt à produire avec estimation du planning.",
+            "result": "Le recruteur IA coordonne l'approche des candidats, partage le brief et renvoie un duo créatif prêt à produire avec estimation du planning.",
             "metric1": "2 spécialistes trouvés",
             "metric2": "Planning cadré"
         },
@@ -109,7 +109,7 @@
             "eyebrow": "Exécution",
             "title": "Créer une cellule de recherche temporaire pour les ventes enterprise",
             "prompt": "Recrute des chercheurs pour enrichir 150 comptes cibles, vérifier les décideurs et livrer des notes de compte avant le sprint outbound de la semaine prochaine.",
-            "result": "L'agent forme une petite équipe de recherche humaine, répartit les comptes et consolide l'intelligence produite dans un seul workspace outbound.",
+            "result": "Le recruteur IA forme une petite équipe de recherche humaine, répartit les comptes et consolide l'intelligence produite dans un seul workspace outbound.",
             "metric1": "150 comptes enrichis",
             "metric2": "Équipe coordonnée"
         }
@@ -117,7 +117,7 @@
     "pricing": {
         "eyebrow": "Tarifs",
         "title": "Des plans pensés pour les indépendants et les équipes complètes",
-        "subtitle": "Commencez avec une configuration légère puis passez à des opérations multi-agents à mesure que vos workflows grandissent.",
+        "subtitle": "Commencez avec une configuration légère puis passez à des opérations multi-recruiteurs IA à mesure que vos workflows grandissent.",
         "listLabel": "Plans tarifaires",
         "popular": "Le plus populaire",
         "perMonth": "mois",
@@ -127,7 +127,7 @@
             "price": "19 €",
             "cta": "Commencer Starter",
             "featuresLabel": "Fonctionnalités du plan Starter",
-            "feature1": "1 espace de travail d'agent IA",
+            "feature1": "1 espace de travail de recruteur IA",
             "feature2": "50 tâches assistées / mois",
             "feature3": "Support par e-mail",
             "feature4": "Templates communautaires"
@@ -138,7 +138,7 @@
             "price": "49 €",
             "cta": "Passer au Pro",
             "featuresLabel": "Fonctionnalités du plan Pro",
-            "feature1": "5 espaces de travail d'agent IA",
+            "feature1": "5 espaces de travail de recruteur IA",
             "feature2": "500 tâches assistées / mois",
             "feature3": "Support prioritaire",
             "feature4": "Tableau de bord analytique"
@@ -149,7 +149,7 @@
             "price": "129 €",
             "cta": "Choisir Team",
             "featuresLabel": "Fonctionnalités du plan Team",
-            "feature1": "Espaces de travail d'agent IA illimités",
+            "feature1": "Espaces de travail de recruteur IA illimités",
             "feature2": "Tâches assistées illimitées",
             "feature3": "Permissions d'équipe partagées",
             "feature4": "Customer success manager dédié"
@@ -158,10 +158,10 @@
     "faq": {
         "eyebrow": "FAQ",
         "title": "Questions fréquentes",
-        "subtitle": "Tout ce que les équipes demandent généralement avant de lancer des workflows pilotés par agents.",
+        "subtitle": "Tout ce que les équipes demandent généralement avant de lancer des workflows pilotés par recruteurs IA.",
         "listLabel": "Liste des questions fréquentes",
         "item1": {
-            "question": "En combien de temps peut-on lancer notre premier workflow d'agent IA ?",
+            "question": "En combien de temps peut-on lancer notre premier workflow de recruteur IA ?",
             "answer": "La plupart des équipes publient un premier workflow en moins d'une journée en réutilisant des templates et leurs outils existants."
         },
         "item2": {
@@ -198,7 +198,7 @@
     },
     "featuresPage": {
         "eyebrow": "Fonctionnalités",
-        "title": "Un système complet pour orchestrer agents IA et exécution humaine",
+        "title": "Un système complet pour orchestrer recruteurs IA et talents humains",
         "subtitle": "Concevez vos workflows, assignez les bons profils et suivez les livraisons depuis un seul espace collaboratif.",
         "primaryCta": "Commencer",
         "secondaryCta": "Demander une démo",
@@ -235,11 +235,11 @@
         "workflow": {
             "brief": {
                 "title": "Définissez votre objectif",
-                "text": "Précisez résultats, contraintes et délais une seule fois. L'agent transforme cela en plan exécutable."
+                "text": "Précisez résultats, contraintes et délais une seule fois. Le recruteur IA transforme cela en plan exécutable."
             },
             "assemble": {
                 "title": "Assemblez l'exécution",
-                "text": "Le système alloue agents IA et spécialistes humains à chaque étape avec des responsabilités claires."
+                "text": "Le système alloue recruteurs IA et spécialistes humains à chaque étape avec des responsabilités claires."
             },
             "deliver": {
                 "title": "Livrez et optimisez",
@@ -474,7 +474,7 @@
     "aboutPage": {
         "eyebrow": "À propos",
         "title": "Construire l'infrastructure de collaboration entre humains et IA",
-        "subtitle": "Nous aidons les équipes à exécuter plus vite en combinant agents autonomes et spécialistes humains.",
+        "subtitle": "Nous aidons les équipes à exécuter plus vite en combinant recruteurs IA et spécialistes humains.",
         "valuesTitle": "Nos principes opérationnels",
         "valuesLabel": "Valeurs de la page à propos",
         "values": {
@@ -484,7 +484,7 @@
             },
             "clarity": {
                 "title": "Clarté opérationnelle",
-                "text": "Agents, opérateurs et décideurs partagent une source unique de vérité du brief au résultat."
+                "text": "Recruteurs IA, opérateurs et décideurs partagent une source unique de vérité du brief au résultat."
             },
             "reliability": {
                 "title": "Résultats fiables",
@@ -523,7 +523,7 @@
     "useCasesPage": {
         "eyebrow": "Cas d'usage",
         "title": "Des scénarios opérationnels réels, pas des démos génériques",
-        "subtitle": "Découvrez comment les équipes déploient des agents IA avec exécution humaine pour gagner en vitesse et en qualité.",
+        "subtitle": "Découvrez comment les équipes déploient des recruteurs IA avec des talents humains pour gagner en vitesse et en qualité.",
         "listTitle": "Workflows métiers",
         "listLabel": "Liste des cas d'usage",
         "beforeLabel": "Avant",
@@ -532,9 +532,9 @@
             "support": {
                 "title": "Support multilingue",
                 "tag": "CX",
-                "context": "Faites évoluer le support avec des opérateurs linguistiques coordonnés par un agent IA.",
+                "context": "Faites évoluer le support avec des opérateurs linguistiques coordonnés par un recruteur IA.",
                 "before": "SLA irrégulier et affectation manuelle.",
-                "after": "Routage équilibré avec tri assisté et boucles qualité.",
+                "after": "Routage équilibré avec tri assisté par recruteur IA et boucles qualité.",
                 "metric1": "-38% temps de résolution",
                 "metric2": "+22% CSAT"
             },
@@ -570,7 +570,7 @@
     "integrationsPage": {
         "eyebrow": "Intégrations",
         "title": "Connectez votre stack sans plomberie custom",
-        "subtitle": "Les intégrations natives permettent aux agents de déclencher, mettre à jour et synchroniser le travail dans vos systèmes.",
+        "subtitle": "Les intégrations natives permettent aux recruteurs IA de déclencher, mettre à jour et synchroniser le travail dans vos systèmes.",
         "categoriesTitle": "Catégories d'intégrations",
         "categoriesLabel": "Catégories intégrations",
         "categories": {
@@ -648,7 +648,7 @@
             },
             "audit": {
                 "title": "Auditabilité",
-                "text": "Journalisation des actions utilisateurs, agents et intégrations pour la traçabilité."
+                "text": "Journalisation des actions utilisateurs, recruteurs IA et intégrations pour la traçabilité."
             }
         },
         "complianceTitle": "Posture conformité",
@@ -658,7 +658,7 @@
     "resourcesPage": {
         "eyebrow": "Ressources",
         "title": "La base de connaissance des équipes qui passent à l'échelle",
-        "subtitle": "Accédez à des ressources pratiques pour lancer, standardiser et optimiser vos workflows pilotés par agents.",
+        "subtitle": "Accédez à des ressources pratiques pour lancer, standardiser et optimiser vos workflows pilotés par recruteurs IA.",
         "libraryTitle": "Bibliothèque de ressources",
         "libraryLabel": "Bibliothèque ressources",
         "library": {
@@ -721,5 +721,17 @@
                 "role": "Head of Operations, Fintech"
             }
         }
+    },
+    "errors": {
+        "promptTooLong": "Le prompt est trop long. Veuillez limiter à 500 caractères.",
+        "promptEmpty": "Veuillez saisir un prompt.",
+        "dangerousContent": "Contenu potentiellement dangereux détecté. Veuillez réviser votre prompt.",
+        "invalidCharacters": "Caractères invalides détectés. Veuillez utiliser uniquement des lettres, chiffres et ponctuation courante.",
+        "apiError": "Impossible de contacter le recruteur IA. Veuillez vérifier votre connexion et réessayer.",
+        "rateLimit": "Trop de requêtes. Veuillez attendre 15 minutes avant de réessayer.",
+        "corsError": "Accès refusé. Veuillez vérifier vos paramètres de connexion.",
+        "validationError": "Entrée invalide détectée. Veuillez vérifier votre message.",
+        "serverError": "Erreur serveur. Veuillez réessayer plus tard.",
+        "generic": "Une erreur est survenue. Veuillez réessayer."
     }
 }

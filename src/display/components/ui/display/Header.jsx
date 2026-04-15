@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+// eslint-disable-next-line no-unused-vars
 import { motion, AnimatePresence } from 'motion/react'
 import LanguageSwitcher from '../LanguageSwitcher'
 import DisplayMode from '../DisplayMode'

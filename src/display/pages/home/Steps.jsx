@@ -1,5 +1,6 @@
 import React from 'react'
 import { useTranslation } from 'react-i18next'
+import { Link } from 'react-router-dom'
 import Card from '../../components/ui/element/Card'
 import Button from '../../components/utils/ui/Button'
 
@@ -53,7 +54,12 @@ const Steps = () => {
                     ))}
                 </ol>
                 <div className="steps__button">
-                    <Button variant="primary" size="lg">
+                    <Button
+                        variant="primary"
+                        size="lg"
+                        as={Link}
+                        to="/features"
+                    >
                         {t('steps.learnMore')}
                     </Button>
                 </div>
