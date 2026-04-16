@@ -12,10 +12,21 @@ env:
   NODE_VERSION: '20'
   NPM_VERSION: '10'
 
+# Add permissions to avoid "Resource not accessible by integration" errors
+permissions:
+  contents: read
+  security-events: write
+  actions: read
+  checks: write
+
 jobs:
   security-scan:
     name: Security Scan
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
     
     steps:
       - name: Checkout code
@@ -30,7 +41,7 @@ jobs:
           output: 'trivy-results.sarif'
       
       - name: Upload Trivy scan results to GitHub Security tab
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         if: always()
         with:
           sarif_file: 'trivy-results.sarif'
