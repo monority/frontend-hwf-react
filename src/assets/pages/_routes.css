@@ -1,49 +1,49 @@
 #features-page-hero,
 #pricing-page-hero,
 #contact-page-hero {
-    margin-top: 16rem;
+  margin-top: 16rem;
 }
 
 .features-page__hero-container,
 .pricing-page__hero-container,
 .contact-page__hero-container {
-    max-width: 64rem;
-    text-align: center;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: calc(var(--space-unit) * 2.5);
+  max-width: 64rem;
+  text-align: center;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-unit) * 2.5);
 }
 
 .features-page__eyebrow,
 .pricing-page__eyebrow,
 .contact-page__eyebrow {
-    color: var(--accent);
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 .features-page__title,
 .pricing-page__title,
 .contact-page__title {
-    font-size: clamp(2.8rem, 5vw, 5rem);
-    line-height: 1.1;
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  line-height: 1.1;
 }
 
 .features-page__subtitle,
 .pricing-page__subtitle,
 .contact-page__subtitle {
-    color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
-    line-height: 1.72;
+  color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
+  line-height: 1.72;
 }
 
 .features-page__section-title,
 .pricing-page__section-title,
 .contact-page__section-title {
-    font-size: clamp(1.7rem, 3vw, 2.5rem);
-    line-height: 1.2;
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  line-height: 1.2;
 }
 
 #features-grid,
@@ -53,13 +53,13 @@
 #contact-page-channels,
 #contact-page-meeting,
 #contact-page-form {
-    margin-top: 12rem;
+  margin-top: 12rem;
 }
 
 .features-page__actions {
-    display: flex;
-    justify-content: center;
-    gap: calc(var(--space-unit) * 2);
+  display: flex;
+  justify-content: center;
+  gap: calc(var(--space-unit) * 2);
 }
 
 .features-page__grid-container,
@@ -69,390 +69,406 @@
 .contact-page__channels-container,
 .contact-page__meeting-container,
 .contact-page__form-container {
-    display: flex;
-    flex-direction: column;
-    gap: calc(var(--space-unit) * 4);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-unit) * 4);
 }
 
 .features-page__grid,
 .pricing-page__plans,
 .contact-page__channels {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: calc(var(--space-unit) * 3);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(var(--space-unit) * 3);
 }
 
 .features-page__card,
 .pricing-page__card,
 .contact-page__channel-card {
-    padding: calc(var(--space-unit) * 4);
-    border-radius: calc(var(--radius-unit) * 6);
-    border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
-    background:
-        radial-gradient(circle at top right, color-mix(in oklch, var(--accent) 12%, transparent), transparent 40%),
-        linear-gradient(165deg,
-            color-mix(in oklch, var(--primary) 92%, black) 0%,
-            color-mix(in oklch, var(--primary) 98%, black) 100%);
+  padding: calc(var(--space-unit) * 4);
+  border-radius: calc(var(--radius-unit) * 6);
+  border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
+  background:
+    radial-gradient(
+      circle at top right,
+      color-mix(in oklch, var(--accent) 12%, transparent),
+      transparent 40%
+    ),
+    linear-gradient(
+      165deg,
+      color-mix(in oklch, var(--primary) 92%, black) 0%,
+      color-mix(in oklch, var(--primary) 98%, black) 100%
+    );
 }
 
 .features-page__card-title,
 .pricing-page__plan-name,
 .contact-page__channel-title {
-    margin-bottom: calc(var(--space-unit) * 1.6);
-    font-size: 1.2rem;
+  margin-bottom: calc(var(--space-unit) * 1.6);
+  font-size: 1.2rem;
 }
 
 .features-page__card-text,
 .pricing-page__plan-text,
 .contact-page__channel-text,
 .contact-page__channel-meta {
-    color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
-    line-height: 1.7;
+  color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
+  line-height: 1.7;
 }
 
 .contact-page__channel-meta {
-    margin-top: calc(var(--space-unit) * 1.5);
-    color: color-mix(in oklch, var(--highlight) 56%, var(--primary));
+  margin-top: calc(var(--space-unit) * 1.5);
+  color: color-mix(in oklch, var(--highlight) 56%, var(--primary));
 }
 
 .contact-page__meeting-text {
-    color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
+  color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
 }
 
 .contact-page__meeting-slots {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: calc(var(--space-unit) * 2);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(var(--space-unit) * 2);
 }
 
 .contact-page__meeting-slot {
-    padding: calc(var(--space-unit) * 2.6);
-    border-radius: calc(var(--radius-unit) * 5);
-    border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
-    background: color-mix(in oklch, var(--highlight) 3%, var(--primary));
+  padding: calc(var(--space-unit) * 2.6);
+  border-radius: calc(var(--radius-unit) * 5);
+  border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
+  background: color-mix(in oklch, var(--highlight) 3%, var(--primary));
 }
 
 .contact-page__meeting-day {
-    color: color-mix(in oklch, var(--highlight) 88%, var(--primary));
-    font-weight: 600;
-    margin-bottom: calc(var(--space-unit) * 0.9);
+  color: color-mix(in oklch, var(--highlight) 88%, var(--primary));
+  font-weight: 600;
+  margin-bottom: calc(var(--space-unit) * 0.9);
 }
 
 .contact-page__meeting-time {
-    color: color-mix(in oklch, var(--highlight) 66%, var(--primary));
+  color: color-mix(in oklch, var(--highlight) 66%, var(--primary));
 }
 
 .features-page__workflow {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: calc(var(--space-unit) * 3);
-    margin: 0;
-    padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(var(--space-unit) * 3);
+  margin: 0;
+  padding: 0;
 }
 
 .features-page__workflow-item {
-    display: flex;
-    align-items: flex-start;
-    gap: calc(var(--space-unit) * 2);
-    padding: calc(var(--space-unit) * 3.5);
-    border-radius: calc(var(--radius-unit) * 5);
-    border: 1px solid color-mix(in oklch, var(--highlight) 10%, transparent);
-    background: color-mix(in oklch, var(--highlight) 3%, var(--primary));
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--space-unit) * 2);
+  padding: calc(var(--space-unit) * 3.5);
+  border-radius: calc(var(--radius-unit) * 5);
+  border: 1px solid color-mix(in oklch, var(--highlight) 10%, transparent);
+  background: color-mix(in oklch, var(--highlight) 3%, var(--primary));
 }
 
 .features-page__workflow-number {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 2.4rem;
-    height: 2.4rem;
-    border-radius: 999px;
-    color: var(--accent);
-    border: 1px solid color-mix(in oklch, var(--accent) 46%, transparent);
-    background: color-mix(in oklch, var(--accent) 14%, transparent);
-    font-size: 0.74rem;
-    font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 999px;
+  color: var(--accent);
+  border: 1px solid color-mix(in oklch, var(--accent) 46%, transparent);
+  background: color-mix(in oklch, var(--accent) 14%, transparent);
+  font-size: 0.74rem;
+  font-weight: 700;
 }
 
 .features-page__workflow-title {
-    font-size: 1.06rem;
-    margin-bottom: calc(var(--space-unit) * 1.2);
+  font-size: 1.06rem;
+  margin-bottom: calc(var(--space-unit) * 1.2);
 }
 
 .features-page__workflow-text {
-    color: color-mix(in oklch, var(--highlight) 70%, var(--primary));
-    line-height: 1.66;
+  color: color-mix(in oklch, var(--highlight) 70%, var(--primary));
+  line-height: 1.66;
 }
 
 .pricing-page__card {
-    display: flex;
-    flex-direction: column;
-    gap: calc(var(--space-unit) * 2.2);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-unit) * 2.2);
 }
 
 .pricing-page__card--featured {
-    border-color: color-mix(in oklch, var(--accent) 54%, transparent);
-    background:
-        radial-gradient(circle at top right, color-mix(in oklch, var(--accent) 18%, transparent), transparent 42%),
-        linear-gradient(165deg,
-            color-mix(in oklch, var(--accent) 10%, var(--primary)) 0%,
-            color-mix(in oklch, var(--primary) 96%, black) 100%);
+  border-color: color-mix(in oklch, var(--accent) 54%, transparent);
+  background:
+    radial-gradient(
+      circle at top right,
+      color-mix(in oklch, var(--accent) 18%, transparent),
+      transparent 42%
+    ),
+    linear-gradient(
+      165deg,
+      color-mix(in oklch, var(--accent) 10%, var(--primary)) 0%,
+      color-mix(in oklch, var(--primary) 96%, black) 100%
+    );
 }
 
 .pricing-page__badge {
-    align-self: flex-start;
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    border: 1px solid color-mix(in oklch, var(--accent) 52%, transparent);
-    background: color-mix(in oklch, var(--accent) 16%, transparent);
-    color: color-mix(in oklch, var(--highlight) 95%, var(--primary));
-    font-size: 0.72rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+  align-self: flex-start;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklch, var(--accent) 52%, transparent);
+  background: color-mix(in oklch, var(--accent) 16%, transparent);
+  color: color-mix(in oklch, var(--highlight) 95%, var(--primary));
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .pricing-page__price {
-    font-size: 2.2rem;
-    font-weight: 800;
-    line-height: 1;
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1;
 }
 
 .pricing-page__period {
-    margin-left: 0.35rem;
-    color: color-mix(in oklch, var(--highlight) 54%, var(--primary));
-    font-size: 1rem;
-    font-weight: 600;
+  margin-left: 0.35rem;
+  color: color-mix(in oklch, var(--highlight) 54%, var(--primary));
+  font-size: 1rem;
+  font-weight: 600;
 }
 
 .pricing-page__features {
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
 }
 
 .pricing-page__features li {
-    position: relative;
-    padding-left: 1.1rem;
-    color: color-mix(in oklch, var(--highlight) 75%, var(--primary));
+  position: relative;
+  padding-left: 1.1rem;
+  color: color-mix(in oklch, var(--highlight) 75%, var(--primary));
 }
 
 .pricing-page__features li::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0.62rem;
-    width: 0.4rem;
-    height: 0.4rem;
-    border-radius: 50%;
-    background: color-mix(in oklch, var(--accent) 70%, var(--success));
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62rem;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: color-mix(in oklch, var(--accent) 70%, var(--success));
 }
 
 .pricing-page__table-wrap {
-    width: 100%;
-    overflow-x: auto;
+  width: 100%;
+  overflow-x: auto;
 }
 
 .pricing-page__table {
-    width: 100%;
-    min-width: 62rem;
-    border-collapse: collapse;
-    border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
-    border-radius: calc(var(--radius-unit) * 5);
-    overflow: hidden;
-    background: color-mix(in oklch, var(--highlight) 2.5%, var(--primary));
+  width: 100%;
+  min-width: 62rem;
+  border-collapse: collapse;
+  border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
+  border-radius: calc(var(--radius-unit) * 5);
+  overflow: hidden;
+  background: color-mix(in oklch, var(--highlight) 2.5%, var(--primary));
 }
 
 .pricing-page__table th,
 .pricing-page__table td {
-    padding: 1rem;
-    border-bottom: 1px solid color-mix(in oklch, var(--highlight) 8%, transparent);
-    text-align: left;
+  padding: 1rem;
+  border-bottom: 1px solid color-mix(in oklch, var(--highlight) 8%, transparent);
+  text-align: left;
 }
 
 .pricing-page__table thead th {
-    color: color-mix(in oklch, var(--highlight) 92%, var(--primary));
-    font-weight: 700;
+  color: color-mix(in oklch, var(--highlight) 92%, var(--primary));
+  font-weight: 700;
 }
 
 .pricing-page__table tbody td {
-    color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
+  color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
 }
 
 .contact-page__form-container {
-    display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    align-items: start;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
 }
 
 .contact-page__form-intro {
-    max-width: 34rem;
+  max-width: 34rem;
 }
 
 .contact-page__form-subtitle {
-    color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
-    margin-top: calc(var(--space-unit) * 1.8);
-    line-height: 1.7;
+  color: color-mix(in oklch, var(--highlight) 72%, var(--primary));
+  margin-top: calc(var(--space-unit) * 1.8);
+  line-height: 1.7;
 }
 
 .contact-page__form {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: calc(var(--space-unit) * 2.5);
-    padding: calc(var(--space-unit) * 4);
-    border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
-    border-radius: calc(var(--radius-unit) * 6);
-    background:
-        radial-gradient(circle at top right, color-mix(in oklch, var(--accent) 10%, transparent), transparent 42%),
-        linear-gradient(165deg,
-            color-mix(in oklch, var(--primary) 93%, black) 0%,
-            color-mix(in oklch, var(--primary) 98%, black) 100%);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(var(--space-unit) * 2.5);
+  padding: calc(var(--space-unit) * 4);
+  border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
+  border-radius: calc(var(--radius-unit) * 6);
+  background:
+    radial-gradient(
+      circle at top right,
+      color-mix(in oklch, var(--accent) 10%, transparent),
+      transparent 42%
+    ),
+    linear-gradient(
+      165deg,
+      color-mix(in oklch, var(--primary) 93%, black) 0%,
+      color-mix(in oklch, var(--primary) 98%, black) 100%
+    );
 }
 
 .contact-page__field {
-    display: flex;
-    flex-direction: column;
-    gap: 0.55rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
 }
 
 .contact-page__field span {
-    color: color-mix(in oklch, var(--highlight) 86%, var(--primary));
-    font-size: 0.92rem;
-    font-weight: 600;
+  color: color-mix(in oklch, var(--highlight) 86%, var(--primary));
+  font-size: 0.92rem;
+  font-weight: 600;
 }
 
 .contact-page__field input,
 .contact-page__field textarea {
-    width: 100%;
-    border: 1px solid color-mix(in oklch, var(--highlight) 16%, transparent);
-    border-radius: calc(var(--radius-unit) * 4);
-    background: color-mix(in oklch, var(--highlight) 4%, transparent);
-    color: color-mix(in oklch, var(--highlight) 92%, var(--primary));
-    padding: 0.85rem 0.95rem;
-    outline: none;
+  width: 100%;
+  border: 1px solid color-mix(in oklch, var(--highlight) 16%, transparent);
+  border-radius: calc(var(--radius-unit) * 4);
+  background: color-mix(in oklch, var(--highlight) 4%, transparent);
+  color: color-mix(in oklch, var(--highlight) 92%, var(--primary));
+  padding: 0.85rem 0.95rem;
+  outline: none;
 }
 
 .contact-page__field input:focus,
 .contact-page__field textarea:focus {
-    border-color: color-mix(in oklch, var(--accent) 58%, transparent);
-    box-shadow: 0 0 0 3px color-mix(in oklch, var(--accent) 18%, transparent);
+  border-color: color-mix(in oklch, var(--accent) 58%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--accent) 18%, transparent);
 }
 
-.contact-page__field input[aria-invalid="true"],
-.contact-page__field textarea[aria-invalid="true"] {
-    border-color: color-mix(in oklch, var(--danger) 58%, transparent);
-    box-shadow: 0 0 0 3px color-mix(in oklch, var(--danger) 16%, transparent);
+.contact-page__field input[aria-invalid='true'],
+.contact-page__field textarea[aria-invalid='true'] {
+  border-color: color-mix(in oklch, var(--danger) 58%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--danger) 16%, transparent);
 }
 
 .contact-page__plan-hint,
 .contact-page__status {
-    grid-column: 1 / -1;
+  grid-column: 1 / -1;
 }
 
 .contact-page__plan-hint {
-    padding: 0.8rem 0.9rem;
-    border-radius: calc(var(--radius-unit) * 4);
-    border: 1px solid color-mix(in oklch, var(--accent) 34%, transparent);
-    background: color-mix(in oklch, var(--accent) 11%, transparent);
-    color: color-mix(in oklch, var(--highlight) 86%, var(--primary));
+  padding: 0.8rem 0.9rem;
+  border-radius: calc(var(--radius-unit) * 4);
+  border: 1px solid color-mix(in oklch, var(--accent) 34%, transparent);
+  background: color-mix(in oklch, var(--accent) 11%, transparent);
+  color: color-mix(in oklch, var(--highlight) 86%, var(--primary));
 }
 
 .contact-page__error {
-    color: color-mix(in oklch, var(--danger) 82%, var(--highlight));
-    line-height: 1.45;
+  color: color-mix(in oklch, var(--danger) 82%, var(--highlight));
+  line-height: 1.45;
 }
 
 .contact-page__status-text {
-    padding: 0.7rem 0.9rem;
-    border-radius: calc(var(--radius-unit) * 4);
-    font-size: 0.95rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: calc(var(--radius-unit) * 4);
+  font-size: 0.95rem;
 }
 
 .contact-page__status-text--loading {
-    color: color-mix(in oklch, var(--highlight) 86%, var(--primary));
-    background: color-mix(in oklch, var(--accent) 10%, transparent);
-    border: 1px solid color-mix(in oklch, var(--accent) 32%, transparent);
+  color: color-mix(in oklch, var(--highlight) 86%, var(--primary));
+  background: color-mix(in oklch, var(--accent) 10%, transparent);
+  border: 1px solid color-mix(in oklch, var(--accent) 32%, transparent);
 }
 
 .contact-page__status-text--success {
-    color: color-mix(in oklch, var(--success) 66%, var(--highlight));
-    background: color-mix(in oklch, var(--success) 14%, transparent);
-    border: 1px solid color-mix(in oklch, var(--success) 32%, transparent);
+  color: color-mix(in oklch, var(--success) 66%, var(--highlight));
+  background: color-mix(in oklch, var(--success) 14%, transparent);
+  border: 1px solid color-mix(in oklch, var(--success) 32%, transparent);
 }
 
 .contact-page__status-text--error {
-    color: color-mix(in oklch, var(--danger) 82%, var(--highlight));
-    background: color-mix(in oklch, var(--danger) 14%, transparent);
-    border: 1px solid color-mix(in oklch, var(--danger) 34%, transparent);
+  color: color-mix(in oklch, var(--danger) 82%, var(--highlight));
+  background: color-mix(in oklch, var(--danger) 14%, transparent);
+  border: 1px solid color-mix(in oklch, var(--danger) 34%, transparent);
 }
 
 .contact-page__field textarea {
-    resize: vertical;
-    min-height: 8rem;
+  resize: vertical;
+  min-height: 8rem;
 }
 
 .contact-page__field--full,
 .contact-page__submit {
-    grid-column: 1 / -1;
+  grid-column: 1 / -1;
 }
 
 @media (max-width: 1080px) {
+  .features-page__grid,
+  .pricing-page__plans,
+  .contact-page__channels,
+  .features-page__workflow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 
-    .features-page__grid,
-    .pricing-page__plans,
-    .contact-page__channels,
-    .features-page__workflow {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+  .contact-page__form-container {
+    grid-template-columns: 1fr;
+    gap: calc(var(--space-unit) * 3);
+  }
 
-    .contact-page__form-container {
-        grid-template-columns: 1fr;
-        gap: calc(var(--space-unit) * 3);
-    }
-
-    .contact-page__form-intro {
-        max-width: 100%;
-    }
+  .contact-page__form-intro {
+    max-width: 100%;
+  }
 }
 
 @media (max-width: 760px) {
+  #features-page-hero,
+  #pricing-page-hero,
+  #contact-page-hero {
+    margin-top: 10rem;
+  }
 
-    #features-page-hero,
-    #pricing-page-hero,
-    #contact-page-hero {
-        margin-top: 10rem;
-    }
+  #features-grid,
+  #features-workflow,
+  #pricing-page-plans,
+  #pricing-page-compare,
+  #contact-page-channels,
+  #contact-page-meeting,
+  #contact-page-form {
+    margin-top: 8rem;
+  }
 
-    #features-grid,
-    #features-workflow,
-    #pricing-page-plans,
-    #pricing-page-compare,
-    #contact-page-channels,
-    #contact-page-meeting,
-    #contact-page-form {
-        margin-top: 8rem;
-    }
+  .features-page__actions {
+    flex-direction: column;
+  }
 
-    .features-page__actions {
-        flex-direction: column;
-    }
+  .features-page__actions .btn {
+    width: 100%;
+    max-width: 100%;
+  }
 
-    .features-page__actions .btn {
-        width: 100%;
-        max-width: 100%;
-    }
+  .features-page__grid,
+  .pricing-page__plans,
+  .contact-page__channels,
+  .contact-page__meeting-slots,
+  .features-page__workflow,
+  .contact-page__form {
+    grid-template-columns: 1fr;
+  }
 
-    .features-page__grid,
-    .pricing-page__plans,
-    .contact-page__channels,
-    .contact-page__meeting-slots,
-    .features-page__workflow,
-    .contact-page__form {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-page__form {
-        padding: calc(var(--space-unit) * 3);
-    }
+  .contact-page__form {
+    padding: calc(var(--space-unit) * 3);
+  }
 }

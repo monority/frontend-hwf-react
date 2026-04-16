@@ -7,5 +7,5 @@ import { twMerge } from 'tailwind-merge';
  * @returns {string} Merged class names
  */
 export function cn(...inputs) {
-    return twMerge(clsx(inputs));
+  return twMerge(clsx(inputs));
 }

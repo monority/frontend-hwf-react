@@ -1,774 +1,774 @@
 {
-    "global": {
-        "siteName": "Human Workforce Cloud",
-        "siteTagline": "Recrutez les bons spécialistes humains pour chaque projet, en quelques heures",
-        "languageSwitchLabel": "Changer de langue"
-    },
-    "header": {
-        "home": "Accueil",
-        "features": "Fonctionnalites",
-        "pricing": "Tarification",
-        "contact": "Contact",
-        "company": "Entreprise",
-        "companyMenuTitle": "Explorer l'entreprise",
-        "about": "À propos",
-        "useCases": "Cas d'usage",
-        "integrations": "Intégrations",
-        "security": "Sécurité",
-        "resources": "Ressources",
-        "legal": "Légal",
-        "testimonials": "Témoignages",
-        "companyItems": {
-            "about": "Notre mission, nos principes et notre trajectoire.",
-            "useCases": "Des workflows concrets avec résultats mesurables.",
-            "integrations": "Les outils et systèmes connectés à la plateforme.",
-            "security": "Contrôles de sécurité, gouvernance et conformité.",
-            "resources": "Documentation, playbooks et supports de formation.",
-            "legal": "Conditions, confidentialité et documents de politique.",
-            "testimonials": "Preuves et retours des équipes en production."
-        }
-    },
-    "hero": {
-        "title": "Les bons spécialistes humains, recrutés en quelques heures.",
-        "subtitle": "Décrivez votre projet une seule fois. Nous identifions, briefons et intégrons les professionnels humains vérifiés pour que votre équipe avance vite — sans les délais d'un recrutement classique.",
-        "actionsLabel": "Actions du héros",
-        "getStarted": "Trouver des spécialistes",
-        "secondaryCta": "Voir comment ça marche",
-        "ourAis": "Nos spécialistes",
-        "textareaPlaceholder": "Décrivez votre projet : le rôle, les compétences nécessaires, la date de début et les livrables attendus...",
-        "assistantBadge": "Recruteur IA",
-        "statusReady": "Prêt à matcher",
-        "statusGenerating": "Recherche des bons profils...",
-        "roleAssistant": "Recruteur IA",
-        "roleUser": "Vous",
-        "suggestionsLabel": "Demandes suggérées",
-        "sendPrompt": "Trouver un talent",
-        "promptNote": "Mode démo : la réponse est simulée pour présenter l'expérience de recrutement.",
-        "apiError": "Impossible de contacter le recruteur IA — vérifiez votre connexion ou votre clé API puis réessayez.",
-        "initialAssistantMessage": "Dites-moi ce que vous devez accomplir. Je match les bons spécialistes humains, la structure d'équipe et le planning pour que vous puissiez avancer rapidement.",
-        "fallbackResponse": "Parfait. Je peux identifier les profils humains adaptés à ce rôle, établir un plan d'intégration et proposer des SLA de livraison.",
-        "promptSuggestions": [
-            "Trouver 2 spécialistes support bilingues pour un lancement dans 10 jours",
-            "Recruter une squad contenu pour 12 posts LinkedIn + X ce mois-ci",
-            "Sourcer 3 chercheurs SDR pour 150 comptes enterprise"
-        ],
-        "mockResponses": [
-            "Je vais présélectionner 4 spécialistes sales outbound avec une expérience enterprise. Chaque candidat reçoit un brief structuré, une mission test et un checklist d'intégration. Vous aurez une équipe opérationnelle avec ownership des comptes et reporting quotidien sous 5 jours ouvrés.",
-            "Pour la couverture support, je recommande deux spécialistes humains : un pour le créneau de jour, un pour les pics de débordement. Je prépare le brief d'onboarding, la FAQ FR/EN et les parcours d'escalade pour qu'ils soient efficaces dès le premier jour.",
-            "Je peux constituer une équipe créative humaine : un stratège, un copywriter et un éditeur. Ils suivent un calendrier de production hebdo, livrent des lots de contenus pour validation et itèrent selon vos retours avant toute publication.",
-            "Compris. Je vais décomposer cela en profils recherchés, planning de recrutement et plan d'intégration phasé — avec des handoffs clairs et des jalons de livraison mesurables à chaque étape."
-        ]
-    },
-    "heroModern": {
-        "badge": "Édition 2026",
-        "title": {
-            "line1": "Le Futur de la",
-            "line2": "Collaboration Humain-IA",
-            "line3": "Commence Ici"
-        },
-        "subtitle": "Déployez des spécialistes humains vérifiés orchestrés par l'intelligence artificielle. Évoluez vos opérations, assurez la qualité et livrez des résultats plus rapidement que jamais.",
-        "cta": {
-            "primary": "Essai Gratuit",
-            "secondary": "Voir la Démo"
-        },
-        "stats": {
-            "satisfaction": "Satisfaction Client",
-            "deployment": "Déploiement Moyen",
-            "specialists": "Spécialistes Vérifiés",
-            "uptime": "Disponibilité Plateforme"
-        },
-        "features": {
-            "title": "Pourquoi Nous Choisir",
-            "feature1": {
-                "title": "Matching Intelligent",
-                "description": "Des algorithmes IA matchent les tâches avec les spécialistes humains parfaits selon compétences, disponibilité et historique de performance."
-            },
-            "feature2": {
-                "title": "Orchestration en Temps Réel",
-                "description": "Surveillez et ajustez vos workflows en temps réel avec contrôles qualité automatisés et analytique de performance."
-            },
-            "feature3": {
-                "title": "Sécurité Entreprise",
-                "description": "Sécurité bancaire avec chiffrement de bout en bout, contrôles de conformité et traçabilité complète pour chaque opération."
-            }
-        },
-        "trusted": {
-            "label": "Reconnu par les leaders du secteur"
-        }
-    },
-    "steps": {
-        "title": "Boostez votre productivité avec",
-        "titleHighlight": "3 étapes simples",
-        "subtitle": "De l'installation aux résultats en quelques minutes — aucune expertise technique requise.",
-        "listLabel": "Étapes de productivité",
-        "learnMore": "En savoir plus",
-        "step1": {
-            "title": "Connectez vos outils",
-            "description": "Branchez vos applications et services préférés en quelques secondes. Notre recruteur IA s'intègre parfaitement à votre flux de travail existant."
-        },
-        "step2": {
-            "title": "Définissez vos objectifs",
-            "description": "Dites au recruteur IA ce que vous souhaitez accomplir. Le langage naturel suffit — aucune expertise en prompting nécessaire."
-        },
-        "step3": {
-            "title": "Laissez le recruteur IA travailler",
-            "description": "Asseyez-vous pendant que le recruteur IA exécute les tâches, surveille la progression et livre les résultats automatiquement."
-        }
-    },
-    "powered": {
-        "title": "Propulsé par les meilleures entreprises tech",
-        "text": "Une sélection aléatoire de leaders d'entreprise en technologie et IA.",
-        "listLabel": "Partenaires entreprises aléatoires"
-    },
-    "examples": {
-        "eyebrow": "Workflows réels",
-        "title": "Des exemples de recruteurs IA qui matchent des talents humains",
-        "subtitle": "Inspiré des sections démo produit comme sur le site de Tailwind : chaque panneau montre un brief, l'équipe humaine recrutée et le résultat livré.",
-        "stackLabel": "Exemples de workflows de recruteurs IA",
-        "outputLabel": "Livré par le recruteur IA",
-        "item1": {
-            "eyebrow": "Sprint de recrutement",
-            "title": "Monter une équipe support bilingue pour un lancement produit",
-            "prompt": "Trouve trois opérateurs support français et anglais pour une fenêtre de lancement de deux semaines, briefe-les sur la FAQ produit et prépare les shifts.",
-            "result": "Le recruteur IA présélectionne des opérateurs qualifiés, construit une FAQ partagée et assigne un plan de couverture avant le jour du lancement.",
-            "metric1": "3 recrutements en 48h",
-            "metric2": "FAQ prête"
-        },
-        "item2": {
-            "eyebrow": "Creative ops",
-            "title": "Trouver un motion designer et un monteur pour une campagne",
-            "prompt": "Recrute un motion designer et un monteur vidéo short-form pour transformer notre footage produit en assets de lancement pour TikTok, X et LinkedIn.",
-            "result": "Le recruteur IA coordonne l'approche des candidats, partage le brief et renvoie un duo créatif prêt à produire avec estimation du planning.",
-            "metric1": "2 spécialistes trouvés",
-            "metric2": "Planning cadré"
-        },
-        "item3": {
-            "eyebrow": "Exécution",
-            "title": "Créer une cellule de recherche temporaire pour les ventes enterprise",
-            "prompt": "Recrute des chercheurs pour enrichir 150 comptes cibles, vérifier les décideurs et livrer des notes de compte avant le sprint outbound de la semaine prochaine.",
-            "result": "Le recruteur IA forme une petite équipe de recherche humaine, répartit les comptes et consolide l'intelligence produite dans un seul workspace outbound.",
-            "metric1": "150 comptes enrichis",
-            "metric2": "Équipe coordonnée"
-        }
-    },
-    "pricing": {
-        "eyebrow": "Tarifs",
-        "title": "Des plans pensés pour les indépendants et les équipes complètes",
-        "subtitle": "Commencez avec une configuration légère puis passez à des opérations multi-recruiteurs IA à mesure que vos workflows grandissent.",
-        "listLabel": "Plans tarifaires",
-        "popular": "Le plus populaire",
-        "perMonth": "mois",
-        "starter": {
-            "name": "Starter",
-            "description": "Pour les fondateurs et freelances qui automatisent les tâches quotidiennes.",
-            "price": "19 €",
-            "cta": "Commencer Starter",
-            "featuresLabel": "Fonctionnalités du plan Starter",
-            "feature1": "1 espace de travail de recruteur IA",
-            "feature2": "50 tâches assistées / mois",
-            "feature3": "Support par e-mail",
-            "feature4": "Templates communautaires"
-        },
-        "pro": {
-            "name": "Pro",
-            "description": "Pour les équipes en croissance qui veulent plus d'automatisation et de rapidité.",
-            "price": "49 €",
-            "cta": "Passer au Pro",
-            "featuresLabel": "Fonctionnalités du plan Pro",
-            "feature1": "5 espaces de travail de recruteur IA",
-            "feature2": "500 tâches assistées / mois",
-            "feature3": "Support prioritaire",
-            "feature4": "Tableau de bord analytique"
-        },
-        "team": {
-            "name": "Team",
-            "description": "Pour les équipes ops, sales et produit qui coordonnent plusieurs départements.",
-            "price": "129 €",
-            "cta": "Choisir Team",
-            "featuresLabel": "Fonctionnalités du plan Team",
-            "feature1": "Espaces de travail de recruteur IA illimités",
-            "feature2": "Tâches assistées illimitées",
-            "feature3": "Permissions d'équipe partagées",
-            "feature4": "Customer success manager dédié"
-        }
-    },
-    "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions fréquentes",
-        "subtitle": "Tout ce que les équipes demandent généralement avant de lancer des workflows pilotés par recruteurs IA.",
-        "listLabel": "Liste des questions fréquentes",
-        "item1": {
-            "question": "En combien de temps peut-on lancer notre premier workflow de recruteur IA ?",
-            "answer": "La plupart des équipes publient un premier workflow en moins d'une journée en réutilisant des templates et leurs outils existants."
-        },
-        "item2": {
-            "question": "Peut-on garder des validations humaines dans le processus ?",
-            "answer": "Oui. Vous pouvez ajouter des points de validation manuelle pour que les tâches sensibles soient revues avant exécution."
-        },
-        "item3": {
-            "question": "Les plans incluent-ils la collaboration entre plusieurs membres ?",
-            "answer": "Les plans Pro et Team prennent en charge les espaces partagés, les permissions et l'historique d'activité pour une coordination sûre."
-        },
-        "item4": {
-            "question": "Que se passe-t-il si nous avons besoin d'un onboarding personnalisé ?",
-            "answer": "Les clients Team bénéficient d'un onboarding guidé et d'un success manager dédié pour adapter les workflows à leurs processus."
-        }
-    },
-    "footer": {
-        "columnsLabel": "Colonnes du pied de page",
-        "rights": "{{year}} Human Workforce Cloud. Tous droits réservés.",
-        "product": {
-            "title": "Produit",
-            "roadmap": "Feuille de route"
-        },
-        "company": {
-            "title": "Entreprise",
-            "about": "À propos",
-            "careers": "Carrières"
-        },
-        "resources": {
-            "title": "Ressources",
-            "docs": "Documentation",
-            "status": "Statut système",
-            "community": "Communauté"
-        }
-    },
-    "featuresPage": {
-        "eyebrow": "Fonctionnalités",
-        "title": "Un système complet pour orchestrer recruteurs IA et talents humains",
-        "subtitle": "Concevez vos workflows, assignez les bons profils et suivez les livraisons depuis un seul espace collaboratif.",
-        "primaryCta": "Commencer",
-        "secondaryCta": "Demander une démo",
-        "gridTitle": "Capacités clés",
-        "gridLabel": "Liste des fonctionnalités",
-        "items": {
-            "orchestration": {
-                "title": "Orchestration des workflows",
-                "text": "Modélisez des processus multi-étapes avec validations, embranchements et planification pour une exécution fiable."
-            },
-            "matching": {
-                "title": "Matching des talents humains",
-                "text": "Associez automatiquement chaque tâche aux bons spécialistes selon leurs compétences, disponibilité et performance."
-            },
-            "quality": {
-                "title": "Garde-fous qualité",
-                "text": "Ajoutez des points de contrôle, des règles de conformité et des chemins de secours avant livraison."
-            },
-            "analytics": {
-                "title": "Analytique opérationnelle",
-                "text": "Suivez le débit, les délais, la qualité et le coût par tâche sur l'ensemble des workflows actifs."
-            },
-            "automation": {
-                "title": "Automatisation des outils",
-                "text": "Connectez votre stack pour déclencher des actions dans le CRM, la doc, le support et la communication."
-            },
-            "security": {
-                "title": "Sécurité et permissions",
-                "text": "Contrôlez les accès par rôle, segmentez les données par espace et conservez un historique complet."
-            }
-        },
-        "workflowTitle": "Comment les équipes livrent avec la plateforme",
-        "workflowLabel": "Étapes du workflow fonctionnalités",
-        "workflow": {
-            "brief": {
-                "title": "Définissez votre objectif",
-                "text": "Précisez résultats, contraintes et délais une seule fois. Le recruteur IA transforme cela en plan exécutable."
-            },
-            "assemble": {
-                "title": "Assemblez l'exécution",
-                "text": "Le système alloue recruteurs IA et spécialistes humains à chaque étape avec des responsabilités claires."
-            },
-            "deliver": {
-                "title": "Livrez et optimisez",
-                "text": "Suivez l'avancement en temps réel et améliorez les prochaines exécutions grâce aux données de performance."
-            }
-        }
-    },
-    "pricingPage": {
-        "eyebrow": "Tarification",
-        "title": "Une tarification détaillée pensée pour la croissance",
-        "subtitle": "Choisissez le plan adapté à votre volume actuel puis évoluez sans reconstruire vos workflows.",
-        "plansTitle": "Tous les plans incluent l'automatisation de base",
-        "plansLabel": "Plans tarifaires détaillés",
-        "popular": "Le plus populaire",
-        "perMonth": "mois",
-        "compareTitle": "Comparatif des plans",
-        "compareLabel": "Tableau comparatif des tarifs",
-        "tableFeature": "Fonctionnalité",
-        "starter": {
-            "name": "Starter",
-            "description": "Pour les profils solo qui lancent leurs premiers workflows.",
-            "price": "19 €",
-            "cta": "Choisir Starter",
-            "featuresLabel": "Fonctionnalités détaillées Starter",
-            "feature1": "1 espace de travail",
-            "feature2": "50 tâches assistées / mois",
-            "feature3": "Templates de base",
-            "feature4": "Support e-mail",
-            "feature5": "3 membres"
-        },
-        "pro": {
-            "name": "Pro",
-            "description": "Pour les équipes qui veulent accélérer l'exécution.",
-            "price": "49 €",
-            "cta": "Choisir Pro",
-            "featuresLabel": "Fonctionnalités détaillées Pro",
-            "feature1": "5 espaces de travail",
-            "feature2": "500 tâches assistées / mois",
-            "feature3": "Règles d'automatisation avancées",
-            "feature4": "Support prioritaire",
-            "feature5": "15 membres"
-        },
-        "team": {
-            "name": "Team",
-            "description": "Pour les organisations multi-équipes qui opèrent à grande échelle.",
-            "price": "129 €",
-            "cta": "Choisir Team",
-            "featuresLabel": "Fonctionnalités détaillées Team",
-            "feature1": "Espaces illimités",
-            "feature2": "Tâches assistées illimitées",
-            "feature3": "Gouvernance et journaux d'audit",
-            "feature4": "Success manager dédié",
-            "feature5": "Membres illimités"
-        },
-        "comparison": {
-            "workspaces": {
-                "label": "Espaces de travail",
-                "starter": "1",
-                "pro": "5",
-                "team": "Illimité"
-            },
-            "tasks": {
-                "label": "Tâches assistées / mois",
-                "starter": "50",
-                "pro": "500",
-                "team": "Illimité"
-            },
-            "support": {
-                "label": "Niveau de support",
-                "starter": "E-mail",
-                "pro": "Prioritaire",
-                "team": "Dédié"
-            },
-            "governance": {
-                "label": "Gouvernance",
-                "starter": "Basique",
-                "pro": "Standard",
-                "team": "Avancée"
-            },
-            "analytics": {
-                "label": "Analytique",
-                "starter": "Vue d'ensemble",
-                "pro": "Dashboard détaillé",
-                "team": "Rapports personnalisés"
-            },
-            "onboarding": {
-                "label": "Onboarding",
-                "starter": "Autonome",
-                "pro": "Accompagné",
-                "team": "Premium"
-            }
-        }
-    },
-    "contactPage": {
-        "eyebrow": "Contact",
-        "title": "Construisons votre modèle opérationnel idéal",
-        "subtitle": "Échangez avec les équipes produit, support ou partenariats et obtenez une réponse en moins d'un jour ouvré.",
-        "channelsTitle": "Choisissez le bon canal",
-        "channelsLabel": "Canaux de contact",
-        "channels": {
-            "sales": {
-                "title": "Ventes",
-                "text": "Discutez des tarifs, du périmètre d'implémentation et du planning de déploiement avec notre équipe revenue.",
-                "meta": "Temps de réponse : moins de 4 heures"
-            },
-            "support": {
-                "title": "Support",
-                "text": "Obtenez de l'aide pour les workflows actifs, les blocages et les questions de configuration.",
-                "meta": "Temps de réponse : moins de 2 heures"
-            },
-            "partners": {
-                "title": "Partenariats",
-                "text": "Explorez les intégrations, la co-vente et les programmes partenaires de services.",
-                "meta": "Temps de réponse : moins d'un jour ouvré"
-            }
-        },
-        "formTitle": "Envoyer un message",
-        "formSubtitle": "Partagez votre contexte et nous routons votre demande vers la bonne équipe immédiatement.",
-        "form": {
-            "name": "Nom complet",
-            "namePlaceholder": "Jeanne Dupont",
-            "email": "E-mail professionnel",
-            "emailPlaceholder": "jeanne@entreprise.com",
-            "company": "Entreprise",
-            "companyPlaceholder": "Entreprise SAS",
-            "message": "Message",
-            "messagePlaceholder": "Décrivez ce que vous voulez construire et votre échéance.",
-            "submit": "Envoyer",
-            "selectedPlan": "Plan sélectionné : {{plan}}",
-            "prefillMessage": "Je suis intéressé par le plan {{plan}}. Merci de me contacter avec les détails d'implémentation.",
-            "prefillDemoMessage": "Je souhaite réserver une démonstration produit. Merci de partager le prochain créneau disponible.",
-            "prefillDemoTrackMessage": "Je souhaite une démo orientée sur les workflows {{track}}.",
-            "prefillStartMessage": "Je veux démarrer rapidement. Merci de proposer le meilleur plan de déploiement pour mon équipe.",
-            "prefillHelpMessage": "J'ai besoin d'aide pour définir le bon setup workflow pour mon cas d'usage.",
-            "errors": {
-                "nameRequired": "Veuillez saisir votre nom complet.",
-                "nameShort": "Le nom doit contenir au moins 2 caractères.",
-                "emailRequired": "Veuillez saisir votre e-mail professionnel.",
-                "emailInvalid": "Veuillez saisir une adresse e-mail valide.",
-                "companyShort": "Le nom de l'entreprise doit contenir au moins 2 caractères.",
-                "messageRequired": "Veuillez saisir votre message.",
-                "messageShort": "Le message doit contenir au moins 12 caractères."
-            },
-            "status": {
-                "loading": "Envoi du message...",
-                "success": "Message envoyé avec succès. Notre équipe vous recontactera rapidement.",
-                "error": "Envoi impossible pour le moment. Veuillez réessayer dans un instant."
-            }
-        },
-        "meeting": {
-            "title": "Réserver un appel stratégique",
-            "subtitle": "Choisissez un créneau et nous passons en revue vos workflows, votre équipe et le planning de déploiement.",
-            "listLabel": "Créneaux disponibles",
-            "slot1": {
-                "day": "Mardi",
-                "time": "09:30 - 10:00 CET"
-            },
-            "slot2": {
-                "day": "Mercredi",
-                "time": "14:00 - 14:30 CET"
-            },
-            "slot3": {
-                "day": "Vendredi",
-                "time": "11:30 - 12:00 CET"
-            }
-        }
-    },
-    "demoPage": {
-        "eyebrow": "Démo",
-        "title": "Réservez une démonstration guidée du produit",
-        "subtitle": "Choisissez le parcours adapté à votre équipe, nous personnalisons la démo selon vos workflows.",
-        "tracksTitle": "Sélectionnez votre parcours de démo",
-        "tracksLabel": "Liste des parcours de démo",
-        "trackCta": "Demander cette démo",
-        "tracks": {
-            "operations": {
-                "title": "Démo opérations",
-                "text": "Orchestration de workflows, circuits de validation et suivi SLA pour les équipes ops."
-            },
-            "sales": {
-                "title": "Démo revenue",
-                "text": "Recherche leads, enrichissement comptes et exécution outbound pour les équipes sales."
-            },
-            "support": {
-                "title": "Démo support",
-                "text": "Tri des tickets, routage multilingue et boucles QA pour le support client."
-            }
-        }
-    },
-    "contactSuccessPage": {
-        "eyebrow": "Succès",
-        "title": "Votre demande a été envoyée",
-        "subtitle": "Notre équipe a bien reçu vos informations et vous recontactera rapidement avec les prochaines étapes.",
-        "source": "Source de la demande : {{source}}",
-        "primaryCta": "Retour à l'accueil",
-        "secondaryCta": "Choisir un créneau"
-    },
-    "thankYouPage": {
-        "eyebrow": "Merci",
-        "title": "Dernière étape : choisissez votre créneau",
-        "subtitle": "Sélectionnez un créneau disponible et notre équipe confirmera votre session par e-mail.",
-        "source": "Source du lead : {{source}}",
-        "calendarTitle": "Créneaux disponibles cette semaine",
-        "calendarLabel": "Créneaux calendrier",
-        "slotCta": "Sélectionner",
-        "slot1": {
-            "day": "Lundi",
-            "time": "10:00 - 10:30 CET"
-        },
-        "slot2": {
-            "day": "Mardi",
-            "time": "15:00 - 15:30 CET"
-        },
-        "slot3": {
-            "day": "Jeudi",
-            "time": "09:00 - 09:30 CET"
-        },
-        "slot4": {
-            "day": "Vendredi",
-            "time": "13:30 - 14:00 CET"
-        },
-        "primaryCta": "Retour accueil",
-        "secondaryCta": "Lire les ressources"
-    },
-    "notFound": {
-        "eyebrow": "Erreur 404",
-        "title": "Cette page n'existe pas",
-        "subtitle": "La page a peut-être été déplacée ou l'URL est incorrecte. Vous pouvez revenir à l'accueil ou nous contacter.",
-        "primaryCta": "Aller à l'accueil",
-        "secondaryCta": "Contacter le support"
-    },
-    "aboutPage": {
-        "eyebrow": "À propos",
-        "title": "Construire l'infrastructure de collaboration entre humains et IA",
-        "subtitle": "Nous aidons les équipes à exécuter plus vite en combinant recruteurs IA et spécialistes humains.",
-        "valuesTitle": "Nos principes opérationnels",
-        "valuesLabel": "Valeurs de la page à propos",
-        "values": {
-            "ownership": {
-                "title": "Responsabilité de bout en bout",
-                "text": "Chaque workflow a un propriétaire clair, des objectifs mesurables et une livraison responsable."
-            },
-            "clarity": {
-                "title": "Clarté opérationnelle",
-                "text": "Recruteurs IA, opérateurs et décideurs partagent une source unique de vérité du brief au résultat."
-            },
-            "reliability": {
-                "title": "Résultats fiables",
-                "text": "Les contrôles qualité et les boucles de revue sont intégrés par défaut à chaque processus."
-            }
-        },
-        "timelineTitle": "Chronologie",
-        "timelineLabel": "Chronologie entreprise",
-        "timeline": {
-            "2022": "Concept initial du produit et premier pilote avec des équipes d'opérations distribuées.",
-            "2023": "Lancement en production de l'orchestration de workflows et du matching de talents humains.",
-            "2024": "Extension de la gouvernance multi-espaces et de l'analytique sur des comptes enterprise.",
-            "2025": "Déploiement global avec sécurité, conformité et écosystème partenaires."
-        },
-        "metricsTitle": "Indicateurs clés",
-        "metricsLabel": "Indicateurs clés à propos",
-        "metrics": {
-            "clients": {
-                "value": "320+",
-                "label": "Équipes clientes actives"
-            },
-            "tasks": {
-                "value": "1,8M",
-                "label": "Tâches coordonnées"
-            },
-            "countries": {
-                "value": "28",
-                "label": "Pays couverts"
-            },
-            "uptime": {
-                "value": "99,95%",
-                "label": "Disponibilité plateforme"
-            }
-        }
-    },
-    "useCasesPage": {
-        "eyebrow": "Cas d'usage",
-        "title": "Des scénarios opérationnels réels, pas des démos génériques",
-        "subtitle": "Découvrez comment les équipes déploient des recruteurs IA avec des talents humains pour gagner en vitesse et en qualité.",
-        "listTitle": "Workflows métiers",
-        "listLabel": "Liste des cas d'usage",
-        "beforeLabel": "Avant",
-        "afterLabel": "Après",
-        "items": {
-            "support": {
-                "title": "Support multilingue",
-                "tag": "CX",
-                "context": "Faites évoluer le support avec des opérateurs linguistiques coordonnés par un recruteur IA.",
-                "before": "SLA irrégulier et affectation manuelle.",
-                "after": "Routage équilibré avec tri assisté par recruteur IA et boucles qualité.",
-                "metric1": "-38% temps de résolution",
-                "metric2": "+22% CSAT"
-            },
-            "sales": {
-                "title": "Recherche commerciale et ciblage",
-                "tag": "Revenue",
-                "context": "Automatisez l'enrichissement des comptes et les briefs avant chaque sprint outbound.",
-                "before": "Données fragmentées et qualité de recherche inégale.",
-                "after": "Briefs standardisés générés chaque jour.",
-                "metric1": "3x plus de comptes traités",
-                "metric2": "+18% taux de rendez-vous"
-            },
-            "ops": {
-                "title": "Exécution back-office",
-                "tag": "Opérations",
-                "context": "Coordonnez les tâches administratives répétitives avec validations.",
-                "before": "Handoffs manuels et exceptions tardives.",
-                "after": "Routage automatisé avec revue humaine sur les étapes sensibles.",
-                "metric1": "-41% cycle time",
-                "metric2": "0 incident critique"
-            },
-            "marketing": {
-                "title": "Pipeline de production campagne",
-                "tag": "Marketing",
-                "context": "Assemblez des spécialistes créatifs et pilotez les campagnes du brief à la livraison.",
-                "before": "Outils dispersés et deadlines floues.",
-                "after": "Exécution sur un tableau unique avec SLA mesurables.",
-                "metric1": "2,4x volume produit",
-                "metric2": "-27% coût de production"
-            }
-        }
-    },
-    "integrationsPage": {
-        "eyebrow": "Intégrations",
-        "title": "Connectez votre stack sans plomberie custom",
-        "subtitle": "Les intégrations natives permettent aux recruteurs IA de déclencher, mettre à jour et synchroniser le travail dans vos systèmes.",
-        "categoriesTitle": "Catégories d'intégrations",
-        "categoriesLabel": "Catégories intégrations",
-        "categories": {
-            "crm": {
-                "title": "CRM",
-                "text": "Cycle de vie leads, mise à jour comptes et orchestration pipeline."
-            },
-            "support": {
-                "title": "Support",
-                "text": "Routage des tickets, QA, escalades et opérations de réponse."
-            },
-            "workspace": {
-                "title": "Workspace",
-                "text": "Docs, chat, tableaux projets et collaboration équipe."
-            },
-            "data": {
-                "title": "Data",
-                "text": "Entrepôts, outils BI et reporting opérationnel."
-            }
-        },
-        "statusTitle": "Disponibilité des intégrations",
-        "statusLabel": "Tableau statut intégrations",
-        "table": {
-            "integration": "Intégration",
-            "category": "Catégorie",
-            "status": "Statut"
-        },
-        "tableRows": {
-            "hubspot": {
-                "name": "HubSpot",
-                "category": "CRM",
-                "status": "Natif"
-            },
-            "salesforce": {
-                "name": "Salesforce",
-                "category": "CRM",
-                "status": "Natif"
-            },
-            "zendesk": {
-                "name": "Zendesk",
-                "category": "Support",
-                "status": "Natif"
-            },
-            "notion": {
-                "name": "Notion",
-                "category": "Workspace",
-                "status": "Beta"
-            },
-            "slack": {
-                "name": "Slack",
-                "category": "Workspace",
-                "status": "Natif"
-            },
-            "snowflake": {
-                "name": "Snowflake",
-                "category": "Data",
-                "status": "Roadmap"
-            }
-        }
-    },
-    "securityPage": {
-        "eyebrow": "Sécurité",
-        "title": "Sécurité et conformité dès la conception",
-        "subtitle": "Protégez les opérations sensibles avec des contrôles stricts, des flux chiffrés et des journaux auditables.",
-        "pillarsTitle": "Piliers sécurité",
-        "pillarsLabel": "Liste des piliers sécurité",
-        "pillars": {
-            "encryption": {
-                "title": "Chiffrement",
-                "text": "Données chiffrées en transit et au repos avec politiques de clés maîtrisées."
-            },
-            "access": {
-                "title": "Contrôle d'accès",
-                "text": "Permissions par rôle et segmentation des espaces pour le moindre privilège."
-            },
-            "audit": {
-                "title": "Auditabilité",
-                "text": "Journalisation des actions utilisateurs, recruteurs IA et intégrations pour la traçabilité."
-            }
-        },
-        "complianceTitle": "Posture conformité",
-        "complianceLabel": "Badges conformité",
-        "complianceText": "Notre architecture répond aux exigences enterprise avec des contrôles documentés et des garanties juridiques."
-    },
-    "resourcesPage": {
-        "eyebrow": "Ressources",
-        "title": "La base de connaissance des équipes qui passent à l'échelle",
-        "subtitle": "Accédez à des ressources pratiques pour lancer, standardiser et optimiser vos workflows pilotés par recruteurs IA.",
-        "libraryTitle": "Bibliothèque de ressources",
-        "libraryLabel": "Bibliothèque ressources",
-        "library": {
-            "docs": {
-                "title": "Documentation",
-                "text": "Références techniques, API et checklists d'implémentation."
-            },
-            "playbooks": {
-                "title": "Playbooks",
-                "text": "Templates éprouvés pour support, sales et opérations."
-            },
-            "academy": {
-                "title": "Academy",
-                "text": "Modules guidés pour opérateurs, managers et administrateurs."
-            }
-        }
-    },
-    "legalPage": {
-        "eyebrow": "Légal",
-        "title": "Centre légal et politique",
-        "subtitle": "Consultez les conditions, engagements de confidentialité et documents de conformité avant onboarding.",
-        "docsTitle": "Documents juridiques principaux",
-        "docsLabel": "Liste des documents légaux",
-        "docs": {
-            "terms": {
-                "title": "Conditions d'utilisation",
-                "text": "Cadre commercial, usage acceptable et périmètre de service."
-            },
-            "privacy": {
-                "title": "Politique de confidentialité",
-                "text": "Collecte, traitement, conservation et protection des données personnelles."
-            },
-            "cookies": {
-                "title": "Politique cookies",
-                "text": "Catégories de cookies, contrôle utilisateur et gestion du consentement."
-            }
-        },
-        "updated": "Dernière mise à jour : mars 2026"
-    },
-    "testimonialsPage": {
-        "eyebrow": "Témoignages",
-        "title": "Des preuves issues d'équipes en production",
-        "subtitle": "Retours clients montrant des impacts mesurables sur le support, le revenu et les opérations internes.",
-        "listTitle": "Voix clients",
-        "listLabel": "Liste témoignages",
-        "items": {
-            "case1": {
-                "quote": "Nous sommes passés de workflows fragmentés à une cadence unique en moins de 30 jours.",
-                "author": "Elena M.",
-                "role": "COO, SaaS scale-up"
-            },
-            "case2": {
-                "quote": "Notre équipe sales reçoit chaque matin des packs comptes prêts à l'emploi.",
-                "author": "Marcus T.",
-                "role": "VP Revenue, plateforme B2B"
-            },
-            "case3": {
-                "quote": "La conformité et la traçabilité ont débloqué les achats chez nos clients enterprise.",
-                "author": "Nadia R.",
-                "role": "Head of Operations, Fintech"
-            }
-        }
-    },
-    "errors": {
-        "promptTooLong": "Le prompt est trop long. Veuillez limiter à 500 caractères.",
-        "promptEmpty": "Veuillez saisir un prompt.",
-        "dangerousContent": "Contenu potentiellement dangereux détecté. Veuillez réviser votre prompt.",
-        "invalidCharacters": "Caractères invalides détectés. Veuillez utiliser uniquement des lettres, chiffres et ponctuation courante.",
-        "apiError": "Impossible de contacter le recruteur IA. Veuillez vérifier votre connexion et réessayer.",
-        "rateLimit": "Trop de requêtes. Veuillez attendre 15 minutes avant de réessayer.",
-        "corsError": "Accès refusé. Veuillez vérifier vos paramètres de connexion.",
-        "validationError": "Entrée invalide détectée. Veuillez vérifier votre message.",
-        "serverError": "Erreur serveur. Veuillez réessayer plus tard.",
-        "generic": "Une erreur est survenue. Veuillez réessayer."
+  "global": {
+    "siteName": "Human Workforce Cloud",
+    "siteTagline": "Recrutez les bons spécialistes humains pour chaque projet, en quelques heures",
+    "languageSwitchLabel": "Changer de langue"
+  },
+  "header": {
+    "home": "Accueil",
+    "features": "Fonctionnalites",
+    "pricing": "Tarification",
+    "contact": "Contact",
+    "company": "Entreprise",
+    "companyMenuTitle": "Explorer l'entreprise",
+    "about": "À propos",
+    "useCases": "Cas d'usage",
+    "integrations": "Intégrations",
+    "security": "Sécurité",
+    "resources": "Ressources",
+    "legal": "Légal",
+    "testimonials": "Témoignages",
+    "companyItems": {
+      "about": "Notre mission, nos principes et notre trajectoire.",
+      "useCases": "Des workflows concrets avec résultats mesurables.",
+      "integrations": "Les outils et systèmes connectés à la plateforme.",
+      "security": "Contrôles de sécurité, gouvernance et conformité.",
+      "resources": "Documentation, playbooks et supports de formation.",
+      "legal": "Conditions, confidentialité et documents de politique.",
+      "testimonials": "Preuves et retours des équipes en production."
     }
+  },
+  "hero": {
+    "title": "Les bons spécialistes humains, recrutés en quelques heures.",
+    "subtitle": "Décrivez votre projet une seule fois. Nous identifions, briefons et intégrons les professionnels humains vérifiés pour que votre équipe avance vite — sans les délais d'un recrutement classique.",
+    "actionsLabel": "Actions du héros",
+    "getStarted": "Trouver des spécialistes",
+    "secondaryCta": "Voir comment ça marche",
+    "ourAis": "Nos spécialistes",
+    "textareaPlaceholder": "Décrivez votre projet : le rôle, les compétences nécessaires, la date de début et les livrables attendus...",
+    "assistantBadge": "Recruteur IA",
+    "statusReady": "Prêt à matcher",
+    "statusGenerating": "Recherche des bons profils...",
+    "roleAssistant": "Recruteur IA",
+    "roleUser": "Vous",
+    "suggestionsLabel": "Demandes suggérées",
+    "sendPrompt": "Trouver un talent",
+    "promptNote": "Mode démo : la réponse est simulée pour présenter l'expérience de recrutement.",
+    "apiError": "Impossible de contacter le recruteur IA — vérifiez votre connexion ou votre clé API puis réessayez.",
+    "initialAssistantMessage": "Dites-moi ce que vous devez accomplir. Je match les bons spécialistes humains, la structure d'équipe et le planning pour que vous puissiez avancer rapidement.",
+    "fallbackResponse": "Parfait. Je peux identifier les profils humains adaptés à ce rôle, établir un plan d'intégration et proposer des SLA de livraison.",
+    "promptSuggestions": [
+      "Trouver 2 spécialistes support bilingues pour un lancement dans 10 jours",
+      "Recruter une squad contenu pour 12 posts LinkedIn + X ce mois-ci",
+      "Sourcer 3 chercheurs SDR pour 150 comptes enterprise"
+    ],
+    "mockResponses": [
+      "Je vais présélectionner 4 spécialistes sales outbound avec une expérience enterprise. Chaque candidat reçoit un brief structuré, une mission test et un checklist d'intégration. Vous aurez une équipe opérationnelle avec ownership des comptes et reporting quotidien sous 5 jours ouvrés.",
+      "Pour la couverture support, je recommande deux spécialistes humains : un pour le créneau de jour, un pour les pics de débordement. Je prépare le brief d'onboarding, la FAQ FR/EN et les parcours d'escalade pour qu'ils soient efficaces dès le premier jour.",
+      "Je peux constituer une équipe créative humaine : un stratège, un copywriter et un éditeur. Ils suivent un calendrier de production hebdo, livrent des lots de contenus pour validation et itèrent selon vos retours avant toute publication.",
+      "Compris. Je vais décomposer cela en profils recherchés, planning de recrutement et plan d'intégration phasé — avec des handoffs clairs et des jalons de livraison mesurables à chaque étape."
+    ]
+  },
+  "heroModern": {
+    "badge": "Édition 2026",
+    "title": {
+      "line1": "Le Futur de la",
+      "line2": "Collaboration Humain-IA",
+      "line3": "Commence Ici"
+    },
+    "subtitle": "Déployez des spécialistes humains vérifiés orchestrés par l'intelligence artificielle. Évoluez vos opérations, assurez la qualité et livrez des résultats plus rapidement que jamais.",
+    "cta": {
+      "primary": "Essai Gratuit",
+      "secondary": "Voir la Démo"
+    },
+    "stats": {
+      "satisfaction": "Satisfaction Client",
+      "deployment": "Déploiement Moyen",
+      "specialists": "Spécialistes Vérifiés",
+      "uptime": "Disponibilité Plateforme"
+    },
+    "features": {
+      "title": "Pourquoi Nous Choisir",
+      "feature1": {
+        "title": "Matching Intelligent",
+        "description": "Des algorithmes IA matchent les tâches avec les spécialistes humains parfaits selon compétences, disponibilité et historique de performance."
+      },
+      "feature2": {
+        "title": "Orchestration en Temps Réel",
+        "description": "Surveillez et ajustez vos workflows en temps réel avec contrôles qualité automatisés et analytique de performance."
+      },
+      "feature3": {
+        "title": "Sécurité Entreprise",
+        "description": "Sécurité bancaire avec chiffrement de bout en bout, contrôles de conformité et traçabilité complète pour chaque opération."
+      }
+    },
+    "trusted": {
+      "label": "Reconnu par les leaders du secteur"
+    }
+  },
+  "steps": {
+    "title": "Boostez votre productivité avec",
+    "titleHighlight": "3 étapes simples",
+    "subtitle": "De l'installation aux résultats en quelques minutes — aucune expertise technique requise.",
+    "listLabel": "Étapes de productivité",
+    "learnMore": "En savoir plus",
+    "step1": {
+      "title": "Connectez vos outils",
+      "description": "Branchez vos applications et services préférés en quelques secondes. Notre recruteur IA s'intègre parfaitement à votre flux de travail existant."
+    },
+    "step2": {
+      "title": "Définissez vos objectifs",
+      "description": "Dites au recruteur IA ce que vous souhaitez accomplir. Le langage naturel suffit — aucune expertise en prompting nécessaire."
+    },
+    "step3": {
+      "title": "Laissez le recruteur IA travailler",
+      "description": "Asseyez-vous pendant que le recruteur IA exécute les tâches, surveille la progression et livre les résultats automatiquement."
+    }
+  },
+  "powered": {
+    "title": "Propulsé par les meilleures entreprises tech",
+    "text": "Une sélection aléatoire de leaders d'entreprise en technologie et IA.",
+    "listLabel": "Partenaires entreprises aléatoires"
+  },
+  "examples": {
+    "eyebrow": "Workflows réels",
+    "title": "Des exemples de recruteurs IA qui matchent des talents humains",
+    "subtitle": "Inspiré des sections démo produit comme sur le site de Tailwind : chaque panneau montre un brief, l'équipe humaine recrutée et le résultat livré.",
+    "stackLabel": "Exemples de workflows de recruteurs IA",
+    "outputLabel": "Livré par le recruteur IA",
+    "item1": {
+      "eyebrow": "Sprint de recrutement",
+      "title": "Monter une équipe support bilingue pour un lancement produit",
+      "prompt": "Trouve trois opérateurs support français et anglais pour une fenêtre de lancement de deux semaines, briefe-les sur la FAQ produit et prépare les shifts.",
+      "result": "Le recruteur IA présélectionne des opérateurs qualifiés, construit une FAQ partagée et assigne un plan de couverture avant le jour du lancement.",
+      "metric1": "3 recrutements en 48h",
+      "metric2": "FAQ prête"
+    },
+    "item2": {
+      "eyebrow": "Creative ops",
+      "title": "Trouver un motion designer et un monteur pour une campagne",
+      "prompt": "Recrute un motion designer et un monteur vidéo short-form pour transformer notre footage produit en assets de lancement pour TikTok, X et LinkedIn.",
+      "result": "Le recruteur IA coordonne l'approche des candidats, partage le brief et renvoie un duo créatif prêt à produire avec estimation du planning.",
+      "metric1": "2 spécialistes trouvés",
+      "metric2": "Planning cadré"
+    },
+    "item3": {
+      "eyebrow": "Exécution",
+      "title": "Créer une cellule de recherche temporaire pour les ventes enterprise",
+      "prompt": "Recrute des chercheurs pour enrichir 150 comptes cibles, vérifier les décideurs et livrer des notes de compte avant le sprint outbound de la semaine prochaine.",
+      "result": "Le recruteur IA forme une petite équipe de recherche humaine, répartit les comptes et consolide l'intelligence produite dans un seul workspace outbound.",
+      "metric1": "150 comptes enrichis",
+      "metric2": "Équipe coordonnée"
+    }
+  },
+  "pricing": {
+    "eyebrow": "Tarifs",
+    "title": "Des plans pensés pour les indépendants et les équipes complètes",
+    "subtitle": "Commencez avec une configuration légère puis passez à des opérations multi-recruiteurs IA à mesure que vos workflows grandissent.",
+    "listLabel": "Plans tarifaires",
+    "popular": "Le plus populaire",
+    "perMonth": "mois",
+    "starter": {
+      "name": "Starter",
+      "description": "Pour les fondateurs et freelances qui automatisent les tâches quotidiennes.",
+      "price": "19 €",
+      "cta": "Commencer Starter",
+      "featuresLabel": "Fonctionnalités du plan Starter",
+      "feature1": "1 espace de travail de recruteur IA",
+      "feature2": "50 tâches assistées / mois",
+      "feature3": "Support par e-mail",
+      "feature4": "Templates communautaires"
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "Pour les équipes en croissance qui veulent plus d'automatisation et de rapidité.",
+      "price": "49 €",
+      "cta": "Passer au Pro",
+      "featuresLabel": "Fonctionnalités du plan Pro",
+      "feature1": "5 espaces de travail de recruteur IA",
+      "feature2": "500 tâches assistées / mois",
+      "feature3": "Support prioritaire",
+      "feature4": "Tableau de bord analytique"
+    },
+    "team": {
+      "name": "Team",
+      "description": "Pour les équipes ops, sales et produit qui coordonnent plusieurs départements.",
+      "price": "129 €",
+      "cta": "Choisir Team",
+      "featuresLabel": "Fonctionnalités du plan Team",
+      "feature1": "Espaces de travail de recruteur IA illimités",
+      "feature2": "Tâches assistées illimitées",
+      "feature3": "Permissions d'équipe partagées",
+      "feature4": "Customer success manager dédié"
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions fréquentes",
+    "subtitle": "Tout ce que les équipes demandent généralement avant de lancer des workflows pilotés par recruteurs IA.",
+    "listLabel": "Liste des questions fréquentes",
+    "item1": {
+      "question": "En combien de temps peut-on lancer notre premier workflow de recruteur IA ?",
+      "answer": "La plupart des équipes publient un premier workflow en moins d'une journée en réutilisant des templates et leurs outils existants."
+    },
+    "item2": {
+      "question": "Peut-on garder des validations humaines dans le processus ?",
+      "answer": "Oui. Vous pouvez ajouter des points de validation manuelle pour que les tâches sensibles soient revues avant exécution."
+    },
+    "item3": {
+      "question": "Les plans incluent-ils la collaboration entre plusieurs membres ?",
+      "answer": "Les plans Pro et Team prennent en charge les espaces partagés, les permissions et l'historique d'activité pour une coordination sûre."
+    },
+    "item4": {
+      "question": "Que se passe-t-il si nous avons besoin d'un onboarding personnalisé ?",
+      "answer": "Les clients Team bénéficient d'un onboarding guidé et d'un success manager dédié pour adapter les workflows à leurs processus."
+    }
+  },
+  "footer": {
+    "columnsLabel": "Colonnes du pied de page",
+    "rights": "{{year}} Human Workforce Cloud. Tous droits réservés.",
+    "product": {
+      "title": "Produit",
+      "roadmap": "Feuille de route"
+    },
+    "company": {
+      "title": "Entreprise",
+      "about": "À propos",
+      "careers": "Carrières"
+    },
+    "resources": {
+      "title": "Ressources",
+      "docs": "Documentation",
+      "status": "Statut système",
+      "community": "Communauté"
+    }
+  },
+  "featuresPage": {
+    "eyebrow": "Fonctionnalités",
+    "title": "Un système complet pour orchestrer recruteurs IA et talents humains",
+    "subtitle": "Concevez vos workflows, assignez les bons profils et suivez les livraisons depuis un seul espace collaboratif.",
+    "primaryCta": "Commencer",
+    "secondaryCta": "Demander une démo",
+    "gridTitle": "Capacités clés",
+    "gridLabel": "Liste des fonctionnalités",
+    "items": {
+      "orchestration": {
+        "title": "Orchestration des workflows",
+        "text": "Modélisez des processus multi-étapes avec validations, embranchements et planification pour une exécution fiable."
+      },
+      "matching": {
+        "title": "Matching des talents humains",
+        "text": "Associez automatiquement chaque tâche aux bons spécialistes selon leurs compétences, disponibilité et performance."
+      },
+      "quality": {
+        "title": "Garde-fous qualité",
+        "text": "Ajoutez des points de contrôle, des règles de conformité et des chemins de secours avant livraison."
+      },
+      "analytics": {
+        "title": "Analytique opérationnelle",
+        "text": "Suivez le débit, les délais, la qualité et le coût par tâche sur l'ensemble des workflows actifs."
+      },
+      "automation": {
+        "title": "Automatisation des outils",
+        "text": "Connectez votre stack pour déclencher des actions dans le CRM, la doc, le support et la communication."
+      },
+      "security": {
+        "title": "Sécurité et permissions",
+        "text": "Contrôlez les accès par rôle, segmentez les données par espace et conservez un historique complet."
+      }
+    },
+    "workflowTitle": "Comment les équipes livrent avec la plateforme",
+    "workflowLabel": "Étapes du workflow fonctionnalités",
+    "workflow": {
+      "brief": {
+        "title": "Définissez votre objectif",
+        "text": "Précisez résultats, contraintes et délais une seule fois. Le recruteur IA transforme cela en plan exécutable."
+      },
+      "assemble": {
+        "title": "Assemblez l'exécution",
+        "text": "Le système alloue recruteurs IA et spécialistes humains à chaque étape avec des responsabilités claires."
+      },
+      "deliver": {
+        "title": "Livrez et optimisez",
+        "text": "Suivez l'avancement en temps réel et améliorez les prochaines exécutions grâce aux données de performance."
+      }
+    }
+  },
+  "pricingPage": {
+    "eyebrow": "Tarification",
+    "title": "Une tarification détaillée pensée pour la croissance",
+    "subtitle": "Choisissez le plan adapté à votre volume actuel puis évoluez sans reconstruire vos workflows.",
+    "plansTitle": "Tous les plans incluent l'automatisation de base",
+    "plansLabel": "Plans tarifaires détaillés",
+    "popular": "Le plus populaire",
+    "perMonth": "mois",
+    "compareTitle": "Comparatif des plans",
+    "compareLabel": "Tableau comparatif des tarifs",
+    "tableFeature": "Fonctionnalité",
+    "starter": {
+      "name": "Starter",
+      "description": "Pour les profils solo qui lancent leurs premiers workflows.",
+      "price": "19 €",
+      "cta": "Choisir Starter",
+      "featuresLabel": "Fonctionnalités détaillées Starter",
+      "feature1": "1 espace de travail",
+      "feature2": "50 tâches assistées / mois",
+      "feature3": "Templates de base",
+      "feature4": "Support e-mail",
+      "feature5": "3 membres"
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "Pour les équipes qui veulent accélérer l'exécution.",
+      "price": "49 €",
+      "cta": "Choisir Pro",
+      "featuresLabel": "Fonctionnalités détaillées Pro",
+      "feature1": "5 espaces de travail",
+      "feature2": "500 tâches assistées / mois",
+      "feature3": "Règles d'automatisation avancées",
+      "feature4": "Support prioritaire",
+      "feature5": "15 membres"
+    },
+    "team": {
+      "name": "Team",
+      "description": "Pour les organisations multi-équipes qui opèrent à grande échelle.",
+      "price": "129 €",
+      "cta": "Choisir Team",
+      "featuresLabel": "Fonctionnalités détaillées Team",
+      "feature1": "Espaces illimités",
+      "feature2": "Tâches assistées illimitées",
+      "feature3": "Gouvernance et journaux d'audit",
+      "feature4": "Success manager dédié",
+      "feature5": "Membres illimités"
+    },
+    "comparison": {
+      "workspaces": {
+        "label": "Espaces de travail",
+        "starter": "1",
+        "pro": "5",
+        "team": "Illimité"
+      },
+      "tasks": {
+        "label": "Tâches assistées / mois",
+        "starter": "50",
+        "pro": "500",
+        "team": "Illimité"
+      },
+      "support": {
+        "label": "Niveau de support",
+        "starter": "E-mail",
+        "pro": "Prioritaire",
+        "team": "Dédié"
+      },
+      "governance": {
+        "label": "Gouvernance",
+        "starter": "Basique",
+        "pro": "Standard",
+        "team": "Avancée"
+      },
+      "analytics": {
+        "label": "Analytique",
+        "starter": "Vue d'ensemble",
+        "pro": "Dashboard détaillé",
+        "team": "Rapports personnalisés"
+      },
+      "onboarding": {
+        "label": "Onboarding",
+        "starter": "Autonome",
+        "pro": "Accompagné",
+        "team": "Premium"
+      }
+    }
+  },
+  "contactPage": {
+    "eyebrow": "Contact",
+    "title": "Construisons votre modèle opérationnel idéal",
+    "subtitle": "Échangez avec les équipes produit, support ou partenariats et obtenez une réponse en moins d'un jour ouvré.",
+    "channelsTitle": "Choisissez le bon canal",
+    "channelsLabel": "Canaux de contact",
+    "channels": {
+      "sales": {
+        "title": "Ventes",
+        "text": "Discutez des tarifs, du périmètre d'implémentation et du planning de déploiement avec notre équipe revenue.",
+        "meta": "Temps de réponse : moins de 4 heures"
+      },
+      "support": {
+        "title": "Support",
+        "text": "Obtenez de l'aide pour les workflows actifs, les blocages et les questions de configuration.",
+        "meta": "Temps de réponse : moins de 2 heures"
+      },
+      "partners": {
+        "title": "Partenariats",
+        "text": "Explorez les intégrations, la co-vente et les programmes partenaires de services.",
+        "meta": "Temps de réponse : moins d'un jour ouvré"
+      }
+    },
+    "formTitle": "Envoyer un message",
+    "formSubtitle": "Partagez votre contexte et nous routons votre demande vers la bonne équipe immédiatement.",
+    "form": {
+      "name": "Nom complet",
+      "namePlaceholder": "Jeanne Dupont",
+      "email": "E-mail professionnel",
+      "emailPlaceholder": "jeanne@entreprise.com",
+      "company": "Entreprise",
+      "companyPlaceholder": "Entreprise SAS",
+      "message": "Message",
+      "messagePlaceholder": "Décrivez ce que vous voulez construire et votre échéance.",
+      "submit": "Envoyer",
+      "selectedPlan": "Plan sélectionné : {{plan}}",
+      "prefillMessage": "Je suis intéressé par le plan {{plan}}. Merci de me contacter avec les détails d'implémentation.",
+      "prefillDemoMessage": "Je souhaite réserver une démonstration produit. Merci de partager le prochain créneau disponible.",
+      "prefillDemoTrackMessage": "Je souhaite une démo orientée sur les workflows {{track}}.",
+      "prefillStartMessage": "Je veux démarrer rapidement. Merci de proposer le meilleur plan de déploiement pour mon équipe.",
+      "prefillHelpMessage": "J'ai besoin d'aide pour définir le bon setup workflow pour mon cas d'usage.",
+      "errors": {
+        "nameRequired": "Veuillez saisir votre nom complet.",
+        "nameShort": "Le nom doit contenir au moins 2 caractères.",
+        "emailRequired": "Veuillez saisir votre e-mail professionnel.",
+        "emailInvalid": "Veuillez saisir une adresse e-mail valide.",
+        "companyShort": "Le nom de l'entreprise doit contenir au moins 2 caractères.",
+        "messageRequired": "Veuillez saisir votre message.",
+        "messageShort": "Le message doit contenir au moins 12 caractères."
+      },
+      "status": {
+        "loading": "Envoi du message...",
+        "success": "Message envoyé avec succès. Notre équipe vous recontactera rapidement.",
+        "error": "Envoi impossible pour le moment. Veuillez réessayer dans un instant."
+      }
+    },
+    "meeting": {
+      "title": "Réserver un appel stratégique",
+      "subtitle": "Choisissez un créneau et nous passons en revue vos workflows, votre équipe et le planning de déploiement.",
+      "listLabel": "Créneaux disponibles",
+      "slot1": {
+        "day": "Mardi",
+        "time": "09:30 - 10:00 CET"
+      },
+      "slot2": {
+        "day": "Mercredi",
+        "time": "14:00 - 14:30 CET"
+      },
+      "slot3": {
+        "day": "Vendredi",
+        "time": "11:30 - 12:00 CET"
+      }
+    }
+  },
+  "demoPage": {
+    "eyebrow": "Démo",
+    "title": "Réservez une démonstration guidée du produit",
+    "subtitle": "Choisissez le parcours adapté à votre équipe, nous personnalisons la démo selon vos workflows.",
+    "tracksTitle": "Sélectionnez votre parcours de démo",
+    "tracksLabel": "Liste des parcours de démo",
+    "trackCta": "Demander cette démo",
+    "tracks": {
+      "operations": {
+        "title": "Démo opérations",
+        "text": "Orchestration de workflows, circuits de validation et suivi SLA pour les équipes ops."
+      },
+      "sales": {
+        "title": "Démo revenue",
+        "text": "Recherche leads, enrichissement comptes et exécution outbound pour les équipes sales."
+      },
+      "support": {
+        "title": "Démo support",
+        "text": "Tri des tickets, routage multilingue et boucles QA pour le support client."
+      }
+    }
+  },
+  "contactSuccessPage": {
+    "eyebrow": "Succès",
+    "title": "Votre demande a été envoyée",
+    "subtitle": "Notre équipe a bien reçu vos informations et vous recontactera rapidement avec les prochaines étapes.",
+    "source": "Source de la demande : {{source}}",
+    "primaryCta": "Retour à l'accueil",
+    "secondaryCta": "Choisir un créneau"
+  },
+  "thankYouPage": {
+    "eyebrow": "Merci",
+    "title": "Dernière étape : choisissez votre créneau",
+    "subtitle": "Sélectionnez un créneau disponible et notre équipe confirmera votre session par e-mail.",
+    "source": "Source du lead : {{source}}",
+    "calendarTitle": "Créneaux disponibles cette semaine",
+    "calendarLabel": "Créneaux calendrier",
+    "slotCta": "Sélectionner",
+    "slot1": {
+      "day": "Lundi",
+      "time": "10:00 - 10:30 CET"
+    },
+    "slot2": {
+      "day": "Mardi",
+      "time": "15:00 - 15:30 CET"
+    },
+    "slot3": {
+      "day": "Jeudi",
+      "time": "09:00 - 09:30 CET"
+    },
+    "slot4": {
+      "day": "Vendredi",
+      "time": "13:30 - 14:00 CET"
+    },
+    "primaryCta": "Retour accueil",
+    "secondaryCta": "Lire les ressources"
+  },
+  "notFound": {
+    "eyebrow": "Erreur 404",
+    "title": "Cette page n'existe pas",
+    "subtitle": "La page a peut-être été déplacée ou l'URL est incorrecte. Vous pouvez revenir à l'accueil ou nous contacter.",
+    "primaryCta": "Aller à l'accueil",
+    "secondaryCta": "Contacter le support"
+  },
+  "aboutPage": {
+    "eyebrow": "À propos",
+    "title": "Construire l'infrastructure de collaboration entre humains et IA",
+    "subtitle": "Nous aidons les équipes à exécuter plus vite en combinant recruteurs IA et spécialistes humains.",
+    "valuesTitle": "Nos principes opérationnels",
+    "valuesLabel": "Valeurs de la page à propos",
+    "values": {
+      "ownership": {
+        "title": "Responsabilité de bout en bout",
+        "text": "Chaque workflow a un propriétaire clair, des objectifs mesurables et une livraison responsable."
+      },
+      "clarity": {
+        "title": "Clarté opérationnelle",
+        "text": "Recruteurs IA, opérateurs et décideurs partagent une source unique de vérité du brief au résultat."
+      },
+      "reliability": {
+        "title": "Résultats fiables",
+        "text": "Les contrôles qualité et les boucles de revue sont intégrés par défaut à chaque processus."
+      }
+    },
+    "timelineTitle": "Chronologie",
+    "timelineLabel": "Chronologie entreprise",
+    "timeline": {
+      "2022": "Concept initial du produit et premier pilote avec des équipes d'opérations distribuées.",
+      "2023": "Lancement en production de l'orchestration de workflows et du matching de talents humains.",
+      "2024": "Extension de la gouvernance multi-espaces et de l'analytique sur des comptes enterprise.",
+      "2025": "Déploiement global avec sécurité, conformité et écosystème partenaires."
+    },
+    "metricsTitle": "Indicateurs clés",
+    "metricsLabel": "Indicateurs clés à propos",
+    "metrics": {
+      "clients": {
+        "value": "320+",
+        "label": "Équipes clientes actives"
+      },
+      "tasks": {
+        "value": "1,8M",
+        "label": "Tâches coordonnées"
+      },
+      "countries": {
+        "value": "28",
+        "label": "Pays couverts"
+      },
+      "uptime": {
+        "value": "99,95%",
+        "label": "Disponibilité plateforme"
+      }
+    }
+  },
+  "useCasesPage": {
+    "eyebrow": "Cas d'usage",
+    "title": "Des scénarios opérationnels réels, pas des démos génériques",
+    "subtitle": "Découvrez comment les équipes déploient des recruteurs IA avec des talents humains pour gagner en vitesse et en qualité.",
+    "listTitle": "Workflows métiers",
+    "listLabel": "Liste des cas d'usage",
+    "beforeLabel": "Avant",
+    "afterLabel": "Après",
+    "items": {
+      "support": {
+        "title": "Support multilingue",
+        "tag": "CX",
+        "context": "Faites évoluer le support avec des opérateurs linguistiques coordonnés par un recruteur IA.",
+        "before": "SLA irrégulier et affectation manuelle.",
+        "after": "Routage équilibré avec tri assisté par recruteur IA et boucles qualité.",
+        "metric1": "-38% temps de résolution",
+        "metric2": "+22% CSAT"
+      },
+      "sales": {
+        "title": "Recherche commerciale et ciblage",
+        "tag": "Revenue",
+        "context": "Automatisez l'enrichissement des comptes et les briefs avant chaque sprint outbound.",
+        "before": "Données fragmentées et qualité de recherche inégale.",
+        "after": "Briefs standardisés générés chaque jour.",
+        "metric1": "3x plus de comptes traités",
+        "metric2": "+18% taux de rendez-vous"
+      },
+      "ops": {
+        "title": "Exécution back-office",
+        "tag": "Opérations",
+        "context": "Coordonnez les tâches administratives répétitives avec validations.",
+        "before": "Handoffs manuels et exceptions tardives.",
+        "after": "Routage automatisé avec revue humaine sur les étapes sensibles.",
+        "metric1": "-41% cycle time",
+        "metric2": "0 incident critique"
+      },
+      "marketing": {
+        "title": "Pipeline de production campagne",
+        "tag": "Marketing",
+        "context": "Assemblez des spécialistes créatifs et pilotez les campagnes du brief à la livraison.",
+        "before": "Outils dispersés et deadlines floues.",
+        "after": "Exécution sur un tableau unique avec SLA mesurables.",
+        "metric1": "2,4x volume produit",
+        "metric2": "-27% coût de production"
+      }
+    }
+  },
+  "integrationsPage": {
+    "eyebrow": "Intégrations",
+    "title": "Connectez votre stack sans plomberie custom",
+    "subtitle": "Les intégrations natives permettent aux recruteurs IA de déclencher, mettre à jour et synchroniser le travail dans vos systèmes.",
+    "categoriesTitle": "Catégories d'intégrations",
+    "categoriesLabel": "Catégories intégrations",
+    "categories": {
+      "crm": {
+        "title": "CRM",
+        "text": "Cycle de vie leads, mise à jour comptes et orchestration pipeline."
+      },
+      "support": {
+        "title": "Support",
+        "text": "Routage des tickets, QA, escalades et opérations de réponse."
+      },
+      "workspace": {
+        "title": "Workspace",
+        "text": "Docs, chat, tableaux projets et collaboration équipe."
+      },
+      "data": {
+        "title": "Data",
+        "text": "Entrepôts, outils BI et reporting opérationnel."
+      }
+    },
+    "statusTitle": "Disponibilité des intégrations",
+    "statusLabel": "Tableau statut intégrations",
+    "table": {
+      "integration": "Intégration",
+      "category": "Catégorie",
+      "status": "Statut"
+    },
+    "tableRows": {
+      "hubspot": {
+        "name": "HubSpot",
+        "category": "CRM",
+        "status": "Natif"
+      },
+      "salesforce": {
+        "name": "Salesforce",
+        "category": "CRM",
+        "status": "Natif"
+      },
+      "zendesk": {
+        "name": "Zendesk",
+        "category": "Support",
+        "status": "Natif"
+      },
+      "notion": {
+        "name": "Notion",
+        "category": "Workspace",
+        "status": "Beta"
+      },
+      "slack": {
+        "name": "Slack",
+        "category": "Workspace",
+        "status": "Natif"
+      },
+      "snowflake": {
+        "name": "Snowflake",
+        "category": "Data",
+        "status": "Roadmap"
+      }
+    }
+  },
+  "securityPage": {
+    "eyebrow": "Sécurité",
+    "title": "Sécurité et conformité dès la conception",
+    "subtitle": "Protégez les opérations sensibles avec des contrôles stricts, des flux chiffrés et des journaux auditables.",
+    "pillarsTitle": "Piliers sécurité",
+    "pillarsLabel": "Liste des piliers sécurité",
+    "pillars": {
+      "encryption": {
+        "title": "Chiffrement",
+        "text": "Données chiffrées en transit et au repos avec politiques de clés maîtrisées."
+      },
+      "access": {
+        "title": "Contrôle d'accès",
+        "text": "Permissions par rôle et segmentation des espaces pour le moindre privilège."
+      },
+      "audit": {
+        "title": "Auditabilité",
+        "text": "Journalisation des actions utilisateurs, recruteurs IA et intégrations pour la traçabilité."
+      }
+    },
+    "complianceTitle": "Posture conformité",
+    "complianceLabel": "Badges conformité",
+    "complianceText": "Notre architecture répond aux exigences enterprise avec des contrôles documentés et des garanties juridiques."
+  },
+  "resourcesPage": {
+    "eyebrow": "Ressources",
+    "title": "La base de connaissance des équipes qui passent à l'échelle",
+    "subtitle": "Accédez à des ressources pratiques pour lancer, standardiser et optimiser vos workflows pilotés par recruteurs IA.",
+    "libraryTitle": "Bibliothèque de ressources",
+    "libraryLabel": "Bibliothèque ressources",
+    "library": {
+      "docs": {
+        "title": "Documentation",
+        "text": "Références techniques, API et checklists d'implémentation."
+      },
+      "playbooks": {
+        "title": "Playbooks",
+        "text": "Templates éprouvés pour support, sales et opérations."
+      },
+      "academy": {
+        "title": "Academy",
+        "text": "Modules guidés pour opérateurs, managers et administrateurs."
+      }
+    }
+  },
+  "legalPage": {
+    "eyebrow": "Légal",
+    "title": "Centre légal et politique",
+    "subtitle": "Consultez les conditions, engagements de confidentialité et documents de conformité avant onboarding.",
+    "docsTitle": "Documents juridiques principaux",
+    "docsLabel": "Liste des documents légaux",
+    "docs": {
+      "terms": {
+        "title": "Conditions d'utilisation",
+        "text": "Cadre commercial, usage acceptable et périmètre de service."
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "text": "Collecte, traitement, conservation et protection des données personnelles."
+      },
+      "cookies": {
+        "title": "Politique cookies",
+        "text": "Catégories de cookies, contrôle utilisateur et gestion du consentement."
+      }
+    },
+    "updated": "Dernière mise à jour : mars 2026"
+  },
+  "testimonialsPage": {
+    "eyebrow": "Témoignages",
+    "title": "Des preuves issues d'équipes en production",
+    "subtitle": "Retours clients montrant des impacts mesurables sur le support, le revenu et les opérations internes.",
+    "listTitle": "Voix clients",
+    "listLabel": "Liste témoignages",
+    "items": {
+      "case1": {
+        "quote": "Nous sommes passés de workflows fragmentés à une cadence unique en moins de 30 jours.",
+        "author": "Elena M.",
+        "role": "COO, SaaS scale-up"
+      },
+      "case2": {
+        "quote": "Notre équipe sales reçoit chaque matin des packs comptes prêts à l'emploi.",
+        "author": "Marcus T.",
+        "role": "VP Revenue, plateforme B2B"
+      },
+      "case3": {
+        "quote": "La conformité et la traçabilité ont débloqué les achats chez nos clients enterprise.",
+        "author": "Nadia R.",
+        "role": "Head of Operations, Fintech"
+      }
+    }
+  },
+  "errors": {
+    "promptTooLong": "Le prompt est trop long. Veuillez limiter à 500 caractères.",
+    "promptEmpty": "Veuillez saisir un prompt.",
+    "dangerousContent": "Contenu potentiellement dangereux détecté. Veuillez réviser votre prompt.",
+    "invalidCharacters": "Caractères invalides détectés. Veuillez utiliser uniquement des lettres, chiffres et ponctuation courante.",
+    "apiError": "Impossible de contacter le recruteur IA. Veuillez vérifier votre connexion et réessayer.",
+    "rateLimit": "Trop de requêtes. Veuillez attendre 15 minutes avant de réessayer.",
+    "corsError": "Accès refusé. Veuillez vérifier vos paramètres de connexion.",
+    "validationError": "Entrée invalide détectée. Veuillez vérifier votre message.",
+    "serverError": "Erreur serveur. Veuillez réessayer plus tard.",
+    "generic": "Une erreur est survenue. Veuillez réessayer."
+  }
 }

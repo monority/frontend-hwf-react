@@ -1,775 +1,775 @@
 {
-    "global": {
-        "siteName": "Human Workforce Cloud",
-        "siteTagline": "Recruit the right human specialists for any project, in hours",
-        "languageSwitchLabel": "Language switch"
+  "global": {
+    "siteName": "Human Workforce Cloud",
+    "siteTagline": "Recruit the right human specialists for any project, in hours",
+    "languageSwitchLabel": "Language switch"
+  },
+  "hero": {
+    "title": "The right human specialists, recruited in hours.",
+    "subtitle": "Describe your project once. We match, brief, and onboard vetted human professionals so your team moves fast — without the overhead of traditional hiring.",
+    "actionsLabel": "Hero actions",
+    "getStarted": "Find Specialists",
+    "secondaryCta": "See How It Works",
+    "ourAis": "Our Specialists",
+    "textareaPlaceholder": "Describe your project: the role, skills needed, start date, and expected deliverables...",
+    "assistantBadge": "AI Recruiter",
+    "statusReady": "Ready to match",
+    "statusGenerating": "Finding the right profiles...",
+    "roleAssistant": "AI Recruiter",
+    "roleUser": "You",
+    "suggestionsLabel": "Suggested requests",
+    "sendPrompt": "Find talent",
+    "promptNote": "Demo mode: response is simulated to preview the recruitment experience.",
+    "apiError": "Unable to reach the AI recruiter — please check your connection or API key and try again.",
+    "initialAssistantMessage": "Tell me what you need to get done. I will match the right human specialists, timeline, and team structure so you can move fast.",
+    "fallbackResponse": "Great brief. I can identify the right human profiles for this role, outline an onboarding plan, and propose delivery SLAs.",
+    "promptSuggestions": [
+      "Find 2 bilingual support specialists for a product launch in 10 days",
+      "Recruit a content squad for 12 LinkedIn + X posts this month",
+      "Source 3 SDR researchers for 150 enterprise accounts"
+    ],
+    "mockResponses": [
+      "I will shortlist 4 outbound sales specialists with enterprise experience. Each candidate gets a structured brief, a trial assignment, and a handover checklist. You will have a ready-to-go squad with account ownership and daily reporting within 5 business days.",
+      "For support coverage, I recommend two human specialists: one for day-shift, one for peak overflow. I will draft the onboarding brief, prepare the FR/EN FAQ, and define escalation paths so they are effective from day one.",
+      "I can assemble a human creative team: one strategist, one copywriter, and one editor. They will follow a weekly production calendar, deliver content batches for review, and iterate based on your feedback before any post goes live.",
+      "Understood. I will break this down into profiles needed, a recruitment timeline, and a phased onboarding plan — with clear handoffs and measurable delivery milestones at each stage."
+    ]
+  },
+  "heroModern": {
+    "badge": "2026 Edition",
+    "title": {
+      "line1": "The Future of",
+      "line2": "Human-AI Collaboration",
+      "line3": "Starts Here"
     },
-    "hero": {
-        "title": "The right human specialists, recruited in hours.",
-        "subtitle": "Describe your project once. We match, brief, and onboard vetted human professionals so your team moves fast — without the overhead of traditional hiring.",
-        "actionsLabel": "Hero actions",
-        "getStarted": "Find Specialists",
-        "secondaryCta": "See How It Works",
-        "ourAis": "Our Specialists",
-        "textareaPlaceholder": "Describe your project: the role, skills needed, start date, and expected deliverables...",
-        "assistantBadge": "AI Recruiter",
-        "statusReady": "Ready to match",
-        "statusGenerating": "Finding the right profiles...",
-        "roleAssistant": "AI Recruiter",
-        "roleUser": "You",
-        "suggestionsLabel": "Suggested requests",
-        "sendPrompt": "Find talent",
-        "promptNote": "Demo mode: response is simulated to preview the recruitment experience.",
-        "apiError": "Unable to reach the AI recruiter — please check your connection or API key and try again.",
-        "initialAssistantMessage": "Tell me what you need to get done. I will match the right human specialists, timeline, and team structure so you can move fast.",
-        "fallbackResponse": "Great brief. I can identify the right human profiles for this role, outline an onboarding plan, and propose delivery SLAs.",
-        "promptSuggestions": [
-            "Find 2 bilingual support specialists for a product launch in 10 days",
-            "Recruit a content squad for 12 LinkedIn + X posts this month",
-            "Source 3 SDR researchers for 150 enterprise accounts"
-        ],
-        "mockResponses": [
-            "I will shortlist 4 outbound sales specialists with enterprise experience. Each candidate gets a structured brief, a trial assignment, and a handover checklist. You will have a ready-to-go squad with account ownership and daily reporting within 5 business days.",
-            "For support coverage, I recommend two human specialists: one for day-shift, one for peak overflow. I will draft the onboarding brief, prepare the FR/EN FAQ, and define escalation paths so they are effective from day one.",
-            "I can assemble a human creative team: one strategist, one copywriter, and one editor. They will follow a weekly production calendar, deliver content batches for review, and iterate based on your feedback before any post goes live.",
-            "Understood. I will break this down into profiles needed, a recruitment timeline, and a phased onboarding plan — with clear handoffs and measurable delivery milestones at each stage."
-        ]
+    "subtitle": "Deploy vetted human specialists powered by intelligent orchestration. Scale operations, ensure quality, and deliver results faster than ever before.",
+    "cta": {
+      "primary": "Start Free Trial",
+      "secondary": "Watch Demo"
     },
-    "heroModern": {
-        "badge": "2026 Edition",
-        "title": {
-            "line1": "The Future of",
-            "line2": "Human-AI Collaboration",
-            "line3": "Starts Here"
-        },
-        "subtitle": "Deploy vetted human specialists powered by intelligent orchestration. Scale operations, ensure quality, and deliver results faster than ever before.",
-        "cta": {
-            "primary": "Start Free Trial",
-            "secondary": "Watch Demo"
-        },
-        "stats": {
-            "satisfaction": "Client Satisfaction",
-            "deployment": "Average Deployment",
-            "specialists": "Vetted Specialists",
-            "uptime": "Platform Uptime"
-        },
-        "features": {
-            "title": "Why Choose Us",
-            "feature1": {
-                "title": "Intelligent Matching",
-                "description": "AI-powered algorithms match tasks with the perfect human specialists based on skills, availability, and performance history."
-            },
-            "feature2": {
-                "title": "Real-time Orchestration",
-                "description": "Monitor and adjust workflows in real-time with automated quality checks and performance analytics."
-            },
-            "feature3": {
-                "title": "Enterprise Security",
-                "description": "Bank-grade security with end-to-end encryption, compliance controls, and audit trails for every operation."
-            }
-        },
-        "trusted": {
-            "label": "Trusted by industry leaders"
-        }
+    "stats": {
+      "satisfaction": "Client Satisfaction",
+      "deployment": "Average Deployment",
+      "specialists": "Vetted Specialists",
+      "uptime": "Platform Uptime"
     },
-    "header": {
-        "home": "Home",
-        "features": "Features",
-        "pricing": "Pricing",
-        "contact": "Contact",
-        "company": "Company",
-        "companyMenuTitle": "Explore company",
-        "about": "About",
-        "useCases": "Use cases",
-        "integrations": "Integrations",
-        "security": "Security",
-        "resources": "Resources",
-        "legal": "Legal",
-        "testimonials": "Testimonials",
-        "companyItems": {
-            "about": "Our mission, principles, and trajectory.",
-            "useCases": "Concrete workflows with measurable outcomes.",
-            "integrations": "Tools and systems connected to the platform.",
-            "security": "Security controls, governance, and compliance.",
-            "resources": "Documentation, playbooks, and training material.",
-            "legal": "Terms, privacy, and policy documents.",
-            "testimonials": "Proof and feedback from operating teams."
-        }
+    "features": {
+      "title": "Why Choose Us",
+      "feature1": {
+        "title": "Intelligent Matching",
+        "description": "AI-powered algorithms match tasks with the perfect human specialists based on skills, availability, and performance history."
+      },
+      "feature2": {
+        "title": "Real-time Orchestration",
+        "description": "Monitor and adjust workflows in real-time with automated quality checks and performance analytics."
+      },
+      "feature3": {
+        "title": "Enterprise Security",
+        "description": "Bank-grade security with end-to-end encryption, compliance controls, and audit trails for every operation."
+      }
     },
-    "steps": {
-        "title": "Boost your productivity with",
-        "titleHighlight": "3 easy steps",
-        "subtitle": "From setup to results in minutes — no technical knowledge needed.",
-        "listLabel": "Productivity steps",
-        "learnMore": "Learn More",
-        "step1": {
-            "title": "Connect your tools",
-            "description": "Plug in your favourite apps and services in seconds. Our AI recruiter seamlessly integrates with your existing workflow."
-        },
-        "step2": {
-            "title": "Define your goals",
-            "description": "Tell the AI recruiter what you want to accomplish. Plain language is enough — no prompting expertise required."
-        },
-        "step3": {
-            "title": "Let the AI recruiter work",
-            "description": "Sit back while the AI recruiter executes tasks, monitors progress, and delivers results automatically."
-        }
-    },
-    "powered": {
-        "title": "Powered by top tech enterprises",
-        "text": "A random selection of enterprise leaders in technology and AI.",
-        "listLabel": "Random enterprise partners",
-        "learnMore": "Learn More"
-    },
-    "examples": {
-        "eyebrow": "Real workflows",
-        "title": "Examples of AI recruiters matching human talent",
-        "subtitle": "Inspired by product demo sections like Tailwind's homepage: each panel shows a task brief, the human team assembled, and the outcome delivered.",
-        "stackLabel": "AI recruiter workflow examples",
-        "outputLabel": "Delivered by the AI recruiter",
-        "item1": {
-            "eyebrow": "Hiring sprint",
-            "title": "Assemble a bilingual support squad for a product launch",
-            "prompt": "Find three French and English support operators for a 2-week launch window, brief them on product FAQs, and prepare shift coverage.",
-            "result": "The AI recruiter shortlists vetted operators, builds a shared FAQ, and assigns a coverage plan before launch day.",
-            "metric1": "3 hires in 48h",
-            "metric2": "FAQ ready"
-        },
-        "item2": {
-            "eyebrow": "Creative ops",
-            "title": "Source a motion designer and editor for a campaign drop",
-            "prompt": "Hire a motion designer plus a short-form video editor to turn our product footage into launch assets for TikTok, X, and LinkedIn.",
-            "result": "The AI recruiter coordinates candidate outreach, shares the brief, and returns a production-ready creative pair with timeline estimates.",
-            "metric1": "2 specialists matched",
-            "metric2": "Timeline scoped"
-        },
-        "item3": {
-            "eyebrow": "Execution",
-            "title": "Build a temporary research bench for enterprise sales",
-            "prompt": "Recruit researchers to enrich 150 target accounts, verify decision-makers, and deliver account notes before next week's outbound sprint.",
-            "result": "The AI recruiter forms a small human research bench, distributes accounts, and consolidates the finished intelligence into one outbound workspace.",
-            "metric1": "150 accounts enriched",
-            "metric2": "Bench coordinated"
-        }
-    },
-    "pricing": {
-        "eyebrow": "Pricing",
-        "title": "Plans built for solo builders and full operating teams",
-        "subtitle": "Start with a lightweight setup and scale to multi-AI recruiter operations as your workflows grow.",
-        "listLabel": "Pricing plans",
-        "popular": "Most Popular",
-        "perMonth": "month",
-        "starter": {
-            "name": "Starter",
-            "description": "For founders and freelancers automating daily admin and content tasks.",
-            "price": "$19",
-            "cta": "Start Starter",
-            "featuresLabel": "Starter plan features",
-            "feature1": "1 AI recruiter workspace",
-            "feature2": "50 assisted tasks / month",
-            "feature3": "Email support",
-            "feature4": "Community templates"
-        },
-        "pro": {
-            "name": "Pro",
-            "description": "For growing teams that need stronger automation and faster delivery cycles.",
-            "price": "$49",
-            "cta": "Upgrade to Pro",
-            "featuresLabel": "Pro plan features",
-            "feature1": "5 AI recruiter workspaces",
-            "feature2": "500 assisted tasks / month",
-            "feature3": "Priority support",
-            "feature4": "Workflow analytics dashboard"
-        },
-        "team": {
-            "name": "Team",
-            "description": "For operations, sales, and product teams coordinating work across departments.",
-            "price": "$129",
-            "cta": "Choose Team",
-            "featuresLabel": "Team plan features",
-            "feature1": "Unlimited AI recruiter workspaces",
-            "feature2": "Unlimited assisted tasks",
-            "feature3": "Shared team permissions",
-            "feature4": "Dedicated success manager"
-        }
-    },
-    "faq": {
-        "eyebrow": "FAQ",
-        "title": "Frequently asked questions",
-        "subtitle": "Everything teams usually ask before launching AI recruiter-led workflows.",
-        "listLabel": "Frequently asked questions list",
-        "item1": {
-            "question": "How fast can we launch our first AI recruiter workflow?",
-            "answer": "Most teams publish their first workflow in less than one day by reusing templates and connecting existing tools."
-        },
-        "item2": {
-            "question": "Can we keep humans in the loop for approvals?",
-            "answer": "Yes. You can add manual approval checkpoints so sensitive tasks are reviewed by a person before execution."
-        },
-        "item3": {
-            "question": "Do plans include collaboration for multiple teammates?",
-            "answer": "Pro and Team plans support shared workspaces, permissions, and activity history so teams can coordinate safely."
-        },
-        "item4": {
-            "question": "What happens if we need custom onboarding?",
-            "answer": "Team customers get guided onboarding and a dedicated success manager to adapt workflows to their processes."
-        }
-    },
-    "footer": {
-        "columnsLabel": "Footer columns",
-        "rights": "{{year}} Human Workforce Cloud. All rights reserved.",
-        "product": {
-            "title": "Product",
-            "roadmap": "Roadmap"
-        },
-        "company": {
-            "title": "Company",
-            "about": "About",
-            "careers": "Careers"
-        },
-        "resources": {
-            "title": "Resources",
-            "docs": "Documentation",
-            "status": "System status",
-            "community": "Community"
-        }
-    },
-    "featuresPage": {
-        "eyebrow": "Features",
-        "title": "A complete operating system for AI recruiters and human talent",
-        "subtitle": "Design workflows, assign the right people, and monitor delivery from one collaborative control center.",
-        "primaryCta": "Start Building",
-        "secondaryCta": "Book a Demo",
-        "gridTitle": "Core capabilities",
-        "gridLabel": "Features list",
-        "items": {
-            "orchestration": {
-                "title": "Workflow orchestration",
-                "text": "Model multi-step processes with approvals, branching, and scheduling so AI recruiters can execute reliably at scale."
-            },
-            "matching": {
-                "title": "Human talent matching",
-                "text": "Automatically match each task with vetted specialists based on skills, availability, and past performance."
-            },
-            "quality": {
-                "title": "Quality guardrails",
-                "text": "Add review checkpoints, compliance rules, and fallback paths before results are delivered to clients."
-            },
-            "analytics": {
-                "title": "Operational analytics",
-                "text": "Track throughput, turnaround, quality scores, and cost per task across all active workflows."
-            },
-            "automation": {
-                "title": "Tool automation",
-                "text": "Connect your stack to trigger actions in CRM, docs, support tools, and communication apps."
-            },
-            "security": {
-                "title": "Security and permissions",
-                "text": "Control access by role, segment data by workspace, and keep a full activity history for audits."
-            }
-        },
-        "workflowTitle": "How teams ship with the platform",
-        "workflowLabel": "Feature workflow steps",
-        "workflow": {
-            "brief": {
-                "title": "Brief your objective",
-                "text": "Define outcomes, constraints, and deadlines once. The AI recruiter turns this into an executable plan."
-            },
-            "assemble": {
-                "title": "Assemble execution",
-                "text": "The system allocates AI and human specialists to each stage with clear responsibilities."
-            },
-            "deliver": {
-                "title": "Deliver and optimize",
-                "text": "Monitor progress in real time and improve future runs using performance data and feedback loops."
-            }
-        }
-    },
-    "pricingPage": {
-        "eyebrow": "Pricing",
-        "title": "Detailed pricing built for growth",
-        "subtitle": "Choose the plan that fits your current volume, then upgrade without rebuilding your workflows.",
-        "plansTitle": "All plans include core automation",
-        "plansLabel": "Detailed pricing plans",
-        "popular": "Most Popular",
-        "perMonth": "month",
-        "compareTitle": "Plan comparison",
-        "compareLabel": "Pricing comparison table",
-        "tableFeature": "Feature",
-        "starter": {
-            "name": "Starter",
-            "description": "For solo operators launching initial workflows.",
-            "price": "$19",
-            "cta": "Choose Starter",
-            "featuresLabel": "Starter detailed features",
-            "feature1": "1 workspace",
-            "feature2": "50 assisted tasks / month",
-            "feature3": "Basic task templates",
-            "feature4": "Email support",
-            "feature5": "3 team members"
-        },
-        "pro": {
-            "name": "Pro",
-            "description": "For teams that need stronger execution velocity.",
-            "price": "$49",
-            "cta": "Choose Pro",
-            "featuresLabel": "Pro detailed features",
-            "feature1": "5 workspaces",
-            "feature2": "500 assisted tasks / month",
-            "feature3": "Advanced automation rules",
-            "feature4": "Priority support",
-            "feature5": "15 team members"
-        },
-        "team": {
-            "name": "Team",
-            "description": "For cross-functional organizations running at scale.",
-            "price": "$129",
-            "cta": "Choose Team",
-            "featuresLabel": "Team detailed features",
-            "feature1": "Unlimited workspaces",
-            "feature2": "Unlimited assisted tasks",
-            "feature3": "Governance and audit logs",
-            "feature4": "Dedicated success manager",
-            "feature5": "Unlimited members"
-        },
-        "comparison": {
-            "workspaces": {
-                "label": "Workspaces",
-                "starter": "1",
-                "pro": "5",
-                "team": "Unlimited"
-            },
-            "tasks": {
-                "label": "Assisted tasks / month",
-                "starter": "50",
-                "pro": "500",
-                "team": "Unlimited"
-            },
-            "support": {
-                "label": "Support level",
-                "starter": "Email",
-                "pro": "Priority",
-                "team": "Dedicated"
-            },
-            "governance": {
-                "label": "Governance controls",
-                "starter": "Basic",
-                "pro": "Standard",
-                "team": "Advanced"
-            },
-            "analytics": {
-                "label": "Analytics",
-                "starter": "Overview",
-                "pro": "Detailed dashboard",
-                "team": "Custom reports"
-            },
-            "onboarding": {
-                "label": "Onboarding",
-                "starter": "Self-serve",
-                "pro": "Guided setup",
-                "team": "White-glove"
-            }
-        }
-    },
-    "contactPage": {
-        "eyebrow": "Contact",
-        "title": "Let us design your ideal operating model",
-        "subtitle": "Talk to product, support, or partnerships and get the right team involved in less than one business day.",
-        "channelsTitle": "Choose the right channel",
-        "channelsLabel": "Contact channels",
-        "channels": {
-            "sales": {
-                "title": "Sales",
-                "text": "Discuss pricing, implementation scope, and deployment timelines with our revenue team.",
-                "meta": "Reply time: under 4 hours"
-            },
-            "support": {
-                "title": "Support",
-                "text": "Get help for active workflows, blockers, and configuration questions from specialists.",
-                "meta": "Reply time: under 2 hours"
-            },
-            "partners": {
-                "title": "Partnerships",
-                "text": "Explore integrations, co-selling opportunities, and service partner programs.",
-                "meta": "Reply time: under 1 business day"
-            }
-        },
-        "formTitle": "Send a message",
-        "formSubtitle": "Share your context and we will route your request to the right team immediately.",
-        "form": {
-            "name": "Full name",
-            "namePlaceholder": "Jane Cooper",
-            "email": "Work email",
-            "emailPlaceholder": "jane@company.com",
-            "company": "Company",
-            "companyPlaceholder": "Company Inc.",
-            "message": "Message",
-            "messagePlaceholder": "Tell us what you want to build and your timeline.",
-            "submit": "Send message",
-            "selectedPlan": "Selected plan: {{plan}}",
-            "prefillMessage": "I am interested in the {{plan}} plan. Please contact me with implementation details.",
-            "prefillDemoMessage": "I would like to book a product demo. Please share the next available slot.",
-            "prefillDemoTrackMessage": "I would like a demo focused on {{track}} workflows.",
-            "prefillStartMessage": "I want to start quickly. Please propose the best rollout plan for my team.",
-            "prefillHelpMessage": "I need help finding the right workflow setup for my use case.",
-            "errors": {
-                "nameRequired": "Please enter your full name.",
-                "nameShort": "Name must contain at least 2 characters.",
-                "emailRequired": "Please enter your work email.",
-                "emailInvalid": "Please enter a valid email address.",
-                "companyShort": "Company must contain at least 2 characters.",
-                "messageRequired": "Please enter your message.",
-                "messageShort": "Message must contain at least 12 characters."
-            },
-            "status": {
-                "loading": "Sending your message...",
-                "success": "Message sent successfully. Our team will contact you shortly.",
-                "error": "Unable to send right now. Please try again in a moment."
-            }
-        },
-        "meeting": {
-            "title": "Book a strategy call",
-            "subtitle": "Pick a slot and we will walk through your workflows, team setup, and rollout timeline.",
-            "listLabel": "Available meeting slots",
-            "slot1": {
-                "day": "Tuesday",
-                "time": "09:30 - 10:00 CET"
-            },
-            "slot2": {
-                "day": "Wednesday",
-                "time": "14:00 - 14:30 CET"
-            },
-            "slot3": {
-                "day": "Friday",
-                "time": "11:30 - 12:00 CET"
-            }
-        }
-    },
-    "demoPage": {
-        "eyebrow": "Demo",
-        "title": "Book a guided product walkthrough",
-        "subtitle": "Choose the track that matches your team, and we will tailor the walkthrough to your workflows.",
-        "tracksTitle": "Select your demo track",
-        "tracksLabel": "Demo track list",
-        "trackCta": "Request this demo",
-        "tracks": {
-            "operations": {
-                "title": "Operations demo",
-                "text": "Workflow orchestration, approval chains, and SLA tracking for operations leaders."
-            },
-            "sales": {
-                "title": "Revenue demo",
-                "text": "Lead research, account enrichment, and outbound execution for sales teams."
-            },
-            "support": {
-                "title": "Support demo",
-                "text": "Ticket triage, multilingual routing, and QA loops for customer support."
-            }
-        }
-    },
-    "contactSuccessPage": {
-        "eyebrow": "Success",
-        "title": "Your request has been sent",
-        "subtitle": "Our team has received your details and will get back to you with the next steps shortly.",
-        "source": "Request source: {{source}}",
-        "primaryCta": "Back to home",
-        "secondaryCta": "Choose a time slot"
-    },
-    "thankYouPage": {
-        "eyebrow": "Thank you",
-        "title": "Final step: pick your preferred time",
-        "subtitle": "Select one of the available slots and our team will confirm your session by email.",
-        "source": "Lead source: {{source}}",
-        "calendarTitle": "Available slots this week",
-        "calendarLabel": "Calendar slots",
-        "slotCta": "Select slot",
-        "slot1": {
-            "day": "Monday",
-            "time": "10:00 - 10:30 CET"
-        },
-        "slot2": {
-            "day": "Tuesday",
-            "time": "15:00 - 15:30 CET"
-        },
-        "slot3": {
-            "day": "Thursday",
-            "time": "09:00 - 09:30 CET"
-        },
-        "slot4": {
-            "day": "Friday",
-            "time": "13:30 - 14:00 CET"
-        },
-        "primaryCta": "Return home",
-        "secondaryCta": "Read resources"
-    },
-    "notFound": {
-        "eyebrow": "Error 404",
-        "title": "This page does not exist",
-        "subtitle": "The page may have moved or the URL might be incorrect. You can go back home or contact us.",
-        "primaryCta": "Go to homepage",
-        "secondaryCta": "Contact support"
-    },
-    "aboutPage": {
-        "eyebrow": "About",
-        "title": "Building the infrastructure for human and AI collaboration",
-        "subtitle": "We help teams execute faster by combining AI recruiters with trusted human specialists.",
-        "valuesTitle": "Our operating principles",
-        "valuesLabel": "About values",
-        "values": {
-            "ownership": {
-                "title": "End-to-end ownership",
-                "text": "Every workflow has a clear owner, measurable objectives, and accountable delivery."
-            },
-            "clarity": {
-                "title": "Operational clarity",
-                "text": "AI recruiters, operators, and stakeholders share one source of truth from brief to output."
-            },
-            "reliability": {
-                "title": "Reliable outcomes",
-                "text": "Quality controls and review loops are built into every process by default."
-            }
-        },
-        "timelineTitle": "Company timeline",
-        "timelineLabel": "About timeline",
-        "timeline": {
-            "2022": "Initial product concept and first pilot with distributed operations teams.",
-            "2023": "Launched workflow orchestration and human talent matching in production.",
-            "2024": "Expanded multi-workspace governance and analytics across enterprise accounts.",
-            "2025": "Scaled globally with security, compliance, and partner ecosystem capabilities."
-        },
-        "metricsTitle": "Key metrics",
-        "metricsLabel": "About key metrics",
-        "metrics": {
-            "clients": {
-                "value": "320+",
-                "label": "Active client teams"
-            },
-            "tasks": {
-                "value": "1.8M",
-                "label": "Tasks coordinated"
-            },
-            "countries": {
-                "value": "28",
-                "label": "Countries served"
-            },
-            "uptime": {
-                "value": "99.95%",
-                "label": "Platform uptime"
-            }
-        }
-    },
-    "useCasesPage": {
-        "eyebrow": "Use Cases",
-        "title": "Real operational scenarios, not generic demos",
-        "subtitle": "See how teams deploy AI recruiters with human talent to improve speed, quality, and predictability.",
-        "listTitle": "Business workflows",
-        "listLabel": "Use case list",
-        "beforeLabel": "Before",
-        "afterLabel": "After",
-        "items": {
-            "support": {
-                "title": "Multilingual support operations",
-                "tag": "CX",
-                "context": "Scale support with language-specific operators coordinated by one AI queue manager.",
-                "before": "Uneven SLA and manual assignment.",
-                "after": "Balanced routing with AI recruiter-assisted triage and QA loops.",
-                "metric1": "-38% resolution time",
-                "metric2": "+22% CSAT"
-            },
-            "sales": {
-                "title": "Outbound research and targeting",
-                "tag": "Revenue",
-                "context": "Automate account enrichment and briefing before each outbound sprint.",
-                "before": "Fragmented data and inconsistent research quality.",
-                "after": "Standardized account briefs generated daily.",
-                "metric1": "3x account throughput",
-                "metric2": "+18% meeting rate"
-            },
-            "ops": {
-                "title": "Back-office process execution",
-                "tag": "Operations",
-                "context": "Coordinate repetitive administrative work with approval checkpoints.",
-                "before": "Manual handoffs and delayed exceptions.",
-                "after": "Automated routing with human review on sensitive steps.",
-                "metric1": "-41% cycle time",
-                "metric2": "0 critical misses"
-            },
-            "marketing": {
-                "title": "Campaign production pipeline",
-                "tag": "Marketing",
-                "context": "Assemble creative specialists and run campaign workflows from brief to delivery.",
-                "before": "Scattered tools and unclear deadlines.",
-                "after": "Single board execution with measurable SLAs.",
-                "metric1": "2.4x output volume",
-                "metric2": "-27% production cost"
-            }
-        }
-    },
-    "integrationsPage": {
-        "eyebrow": "Integrations",
-        "title": "Connect your stack without custom plumbing",
-        "subtitle": "Native integrations let AI recruiters trigger, update, and synchronize work across your existing systems.",
-        "categoriesTitle": "Integration categories",
-        "categoriesLabel": "Integration categories",
-        "categories": {
-            "crm": {
-                "title": "CRM",
-                "text": "Lead lifecycle, account updates, and pipeline orchestration."
-            },
-            "support": {
-                "title": "Support",
-                "text": "Ticket routing, QA, escalation, and response operations."
-            },
-            "workspace": {
-                "title": "Workspace",
-                "text": "Docs, chat, project boards, and team collaboration."
-            },
-            "data": {
-                "title": "Data",
-                "text": "Warehouses, BI tooling, and operational reporting."
-            }
-        },
-        "statusTitle": "Integration availability",
-        "statusLabel": "Integration status table",
-        "table": {
-            "integration": "Integration",
-            "category": "Category",
-            "status": "Status"
-        },
-        "tableRows": {
-            "hubspot": {
-                "name": "HubSpot",
-                "category": "CRM",
-                "status": "Native"
-            },
-            "salesforce": {
-                "name": "Salesforce",
-                "category": "CRM",
-                "status": "Native"
-            },
-            "zendesk": {
-                "name": "Zendesk",
-                "category": "Support",
-                "status": "Native"
-            },
-            "notion": {
-                "name": "Notion",
-                "category": "Workspace",
-                "status": "Beta"
-            },
-            "slack": {
-                "name": "Slack",
-                "category": "Workspace",
-                "status": "Native"
-            },
-            "snowflake": {
-                "name": "Snowflake",
-                "category": "Data",
-                "status": "Roadmap"
-            }
-        }
-    },
-    "securityPage": {
-        "eyebrow": "Security",
-        "title": "Security and compliance by design",
-        "subtitle": "Protect sensitive operations with strict controls, encrypted data flows, and auditable activity logs.",
-        "pillarsTitle": "Security pillars",
-        "pillarsLabel": "Security pillars",
-        "pillars": {
-            "encryption": {
-                "title": "Encryption",
-                "text": "Data encrypted in transit and at rest with managed key policies."
-            },
-            "access": {
-                "title": "Access control",
-                "text": "Role-based permissions and workspace segmentation for least-privilege access."
-            },
-            "audit": {
-                "title": "Auditability",
-                "text": "Action logs across users, AI recruiters, and integrations for traceability."
-            }
-        },
-        "complianceTitle": "Compliance posture",
-        "complianceLabel": "Compliance badges",
-        "complianceText": "Our architecture supports enterprise procurement requirements with documented controls and legal safeguards."
-    },
-    "resourcesPage": {
-        "eyebrow": "Resources",
-        "title": "Operational knowledge for scaling teams",
-        "subtitle": "Get practical material to launch, standardize, and optimize your AI recruiter-powered workflows.",
-        "libraryTitle": "Resource library",
-        "libraryLabel": "Resource library",
-        "library": {
-            "docs": {
-                "title": "Documentation",
-                "text": "Technical references, API docs, and implementation checklists."
-            },
-            "playbooks": {
-                "title": "Playbooks",
-                "text": "Proven workflow templates for support, sales, and operations teams."
-            },
-            "academy": {
-                "title": "Academy",
-                "text": "Guided training modules for operators, managers, and admins."
-            }
-        }
-    },
-    "legalPage": {
-        "eyebrow": "Legal",
-        "title": "Legal and policy center",
-        "subtitle": "Review terms, privacy commitments, and compliance documents before onboarding your team.",
-        "docsTitle": "Core legal documents",
-        "docsLabel": "Legal document list",
-        "docs": {
-            "terms": {
-                "title": "Terms of Service",
-                "text": "Commercial framework, acceptable use, and service boundaries."
-            },
-            "privacy": {
-                "title": "Privacy Policy",
-                "text": "How we collect, process, retain, and protect personal data."
-            },
-            "cookies": {
-                "title": "Cookie Policy",
-                "text": "Cookie categories, controls, and consent management details."
-            }
-        },
-        "updated": "Last updated: March 2026"
-    },
-    "testimonialsPage": {
-        "eyebrow": "Testimonials",
-        "title": "Proof from teams running real operations",
-        "subtitle": "Customer stories showing measurable impact across support, revenue, and internal operations.",
-        "listTitle": "Customer voices",
-        "listLabel": "Testimonials list",
-        "items": {
-            "case1": {
-                "quote": "We moved from fragmented workflows to one operational cadence in less than 30 days.",
-                "author": "Elena M.",
-                "role": "COO, SaaS scale-up"
-            },
-            "case2": {
-                "quote": "Our sales team now receives research-ready account packs every morning.",
-                "author": "Marcus T.",
-                "role": "VP Revenue, B2B platform"
-            },
-            "case3": {
-                "quote": "The compliance and audit trail unlocked procurement with enterprise clients.",
-                "author": "Nadia R.",
-                "role": "Head of Operations, Fintech"
-            }
-        }
-    },
-    "errors": {
-        "promptTooLong": "Prompt is too long. Please limit to 500 characters.",
-        "promptEmpty": "Please enter a prompt.",
-        "dangerousContent": "Potentially dangerous content detected. Please revise your prompt.",
-        "invalidCharacters": "Invalid characters detected. Please use only letters, numbers, and common punctuation.",
-        "apiError": "Unable to reach the AI recruiter. Please check your connection and try again.",
-        "rateLimit": "Too many requests. Please wait 15 minutes before trying again.",
-        "corsError": "Access denied. Please check your connection settings.",
-        "validationError": "Invalid input detected. Please check your message.",
-        "serverError": "Server error. Please try again later.",
-        "generic": "An error occurred. Please try again."
+    "trusted": {
+      "label": "Trusted by industry leaders"
     }
+  },
+  "header": {
+    "home": "Home",
+    "features": "Features",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "company": "Company",
+    "companyMenuTitle": "Explore company",
+    "about": "About",
+    "useCases": "Use cases",
+    "integrations": "Integrations",
+    "security": "Security",
+    "resources": "Resources",
+    "legal": "Legal",
+    "testimonials": "Testimonials",
+    "companyItems": {
+      "about": "Our mission, principles, and trajectory.",
+      "useCases": "Concrete workflows with measurable outcomes.",
+      "integrations": "Tools and systems connected to the platform.",
+      "security": "Security controls, governance, and compliance.",
+      "resources": "Documentation, playbooks, and training material.",
+      "legal": "Terms, privacy, and policy documents.",
+      "testimonials": "Proof and feedback from operating teams."
+    }
+  },
+  "steps": {
+    "title": "Boost your productivity with",
+    "titleHighlight": "3 easy steps",
+    "subtitle": "From setup to results in minutes — no technical knowledge needed.",
+    "listLabel": "Productivity steps",
+    "learnMore": "Learn More",
+    "step1": {
+      "title": "Connect your tools",
+      "description": "Plug in your favourite apps and services in seconds. Our AI recruiter seamlessly integrates with your existing workflow."
+    },
+    "step2": {
+      "title": "Define your goals",
+      "description": "Tell the AI recruiter what you want to accomplish. Plain language is enough — no prompting expertise required."
+    },
+    "step3": {
+      "title": "Let the AI recruiter work",
+      "description": "Sit back while the AI recruiter executes tasks, monitors progress, and delivers results automatically."
+    }
+  },
+  "powered": {
+    "title": "Powered by top tech enterprises",
+    "text": "A random selection of enterprise leaders in technology and AI.",
+    "listLabel": "Random enterprise partners",
+    "learnMore": "Learn More"
+  },
+  "examples": {
+    "eyebrow": "Real workflows",
+    "title": "Examples of AI recruiters matching human talent",
+    "subtitle": "Inspired by product demo sections like Tailwind's homepage: each panel shows a task brief, the human team assembled, and the outcome delivered.",
+    "stackLabel": "AI recruiter workflow examples",
+    "outputLabel": "Delivered by the AI recruiter",
+    "item1": {
+      "eyebrow": "Hiring sprint",
+      "title": "Assemble a bilingual support squad for a product launch",
+      "prompt": "Find three French and English support operators for a 2-week launch window, brief them on product FAQs, and prepare shift coverage.",
+      "result": "The AI recruiter shortlists vetted operators, builds a shared FAQ, and assigns a coverage plan before launch day.",
+      "metric1": "3 hires in 48h",
+      "metric2": "FAQ ready"
+    },
+    "item2": {
+      "eyebrow": "Creative ops",
+      "title": "Source a motion designer and editor for a campaign drop",
+      "prompt": "Hire a motion designer plus a short-form video editor to turn our product footage into launch assets for TikTok, X, and LinkedIn.",
+      "result": "The AI recruiter coordinates candidate outreach, shares the brief, and returns a production-ready creative pair with timeline estimates.",
+      "metric1": "2 specialists matched",
+      "metric2": "Timeline scoped"
+    },
+    "item3": {
+      "eyebrow": "Execution",
+      "title": "Build a temporary research bench for enterprise sales",
+      "prompt": "Recruit researchers to enrich 150 target accounts, verify decision-makers, and deliver account notes before next week's outbound sprint.",
+      "result": "The AI recruiter forms a small human research bench, distributes accounts, and consolidates the finished intelligence into one outbound workspace.",
+      "metric1": "150 accounts enriched",
+      "metric2": "Bench coordinated"
+    }
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Plans built for solo builders and full operating teams",
+    "subtitle": "Start with a lightweight setup and scale to multi-AI recruiter operations as your workflows grow.",
+    "listLabel": "Pricing plans",
+    "popular": "Most Popular",
+    "perMonth": "month",
+    "starter": {
+      "name": "Starter",
+      "description": "For founders and freelancers automating daily admin and content tasks.",
+      "price": "$19",
+      "cta": "Start Starter",
+      "featuresLabel": "Starter plan features",
+      "feature1": "1 AI recruiter workspace",
+      "feature2": "50 assisted tasks / month",
+      "feature3": "Email support",
+      "feature4": "Community templates"
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "For growing teams that need stronger automation and faster delivery cycles.",
+      "price": "$49",
+      "cta": "Upgrade to Pro",
+      "featuresLabel": "Pro plan features",
+      "feature1": "5 AI recruiter workspaces",
+      "feature2": "500 assisted tasks / month",
+      "feature3": "Priority support",
+      "feature4": "Workflow analytics dashboard"
+    },
+    "team": {
+      "name": "Team",
+      "description": "For operations, sales, and product teams coordinating work across departments.",
+      "price": "$129",
+      "cta": "Choose Team",
+      "featuresLabel": "Team plan features",
+      "feature1": "Unlimited AI recruiter workspaces",
+      "feature2": "Unlimited assisted tasks",
+      "feature3": "Shared team permissions",
+      "feature4": "Dedicated success manager"
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "subtitle": "Everything teams usually ask before launching AI recruiter-led workflows.",
+    "listLabel": "Frequently asked questions list",
+    "item1": {
+      "question": "How fast can we launch our first AI recruiter workflow?",
+      "answer": "Most teams publish their first workflow in less than one day by reusing templates and connecting existing tools."
+    },
+    "item2": {
+      "question": "Can we keep humans in the loop for approvals?",
+      "answer": "Yes. You can add manual approval checkpoints so sensitive tasks are reviewed by a person before execution."
+    },
+    "item3": {
+      "question": "Do plans include collaboration for multiple teammates?",
+      "answer": "Pro and Team plans support shared workspaces, permissions, and activity history so teams can coordinate safely."
+    },
+    "item4": {
+      "question": "What happens if we need custom onboarding?",
+      "answer": "Team customers get guided onboarding and a dedicated success manager to adapt workflows to their processes."
+    }
+  },
+  "footer": {
+    "columnsLabel": "Footer columns",
+    "rights": "{{year}} Human Workforce Cloud. All rights reserved.",
+    "product": {
+      "title": "Product",
+      "roadmap": "Roadmap"
+    },
+    "company": {
+      "title": "Company",
+      "about": "About",
+      "careers": "Careers"
+    },
+    "resources": {
+      "title": "Resources",
+      "docs": "Documentation",
+      "status": "System status",
+      "community": "Community"
+    }
+  },
+  "featuresPage": {
+    "eyebrow": "Features",
+    "title": "A complete operating system for AI recruiters and human talent",
+    "subtitle": "Design workflows, assign the right people, and monitor delivery from one collaborative control center.",
+    "primaryCta": "Start Building",
+    "secondaryCta": "Book a Demo",
+    "gridTitle": "Core capabilities",
+    "gridLabel": "Features list",
+    "items": {
+      "orchestration": {
+        "title": "Workflow orchestration",
+        "text": "Model multi-step processes with approvals, branching, and scheduling so AI recruiters can execute reliably at scale."
+      },
+      "matching": {
+        "title": "Human talent matching",
+        "text": "Automatically match each task with vetted specialists based on skills, availability, and past performance."
+      },
+      "quality": {
+        "title": "Quality guardrails",
+        "text": "Add review checkpoints, compliance rules, and fallback paths before results are delivered to clients."
+      },
+      "analytics": {
+        "title": "Operational analytics",
+        "text": "Track throughput, turnaround, quality scores, and cost per task across all active workflows."
+      },
+      "automation": {
+        "title": "Tool automation",
+        "text": "Connect your stack to trigger actions in CRM, docs, support tools, and communication apps."
+      },
+      "security": {
+        "title": "Security and permissions",
+        "text": "Control access by role, segment data by workspace, and keep a full activity history for audits."
+      }
+    },
+    "workflowTitle": "How teams ship with the platform",
+    "workflowLabel": "Feature workflow steps",
+    "workflow": {
+      "brief": {
+        "title": "Brief your objective",
+        "text": "Define outcomes, constraints, and deadlines once. The AI recruiter turns this into an executable plan."
+      },
+      "assemble": {
+        "title": "Assemble execution",
+        "text": "The system allocates AI and human specialists to each stage with clear responsibilities."
+      },
+      "deliver": {
+        "title": "Deliver and optimize",
+        "text": "Monitor progress in real time and improve future runs using performance data and feedback loops."
+      }
+    }
+  },
+  "pricingPage": {
+    "eyebrow": "Pricing",
+    "title": "Detailed pricing built for growth",
+    "subtitle": "Choose the plan that fits your current volume, then upgrade without rebuilding your workflows.",
+    "plansTitle": "All plans include core automation",
+    "plansLabel": "Detailed pricing plans",
+    "popular": "Most Popular",
+    "perMonth": "month",
+    "compareTitle": "Plan comparison",
+    "compareLabel": "Pricing comparison table",
+    "tableFeature": "Feature",
+    "starter": {
+      "name": "Starter",
+      "description": "For solo operators launching initial workflows.",
+      "price": "$19",
+      "cta": "Choose Starter",
+      "featuresLabel": "Starter detailed features",
+      "feature1": "1 workspace",
+      "feature2": "50 assisted tasks / month",
+      "feature3": "Basic task templates",
+      "feature4": "Email support",
+      "feature5": "3 team members"
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "For teams that need stronger execution velocity.",
+      "price": "$49",
+      "cta": "Choose Pro",
+      "featuresLabel": "Pro detailed features",
+      "feature1": "5 workspaces",
+      "feature2": "500 assisted tasks / month",
+      "feature3": "Advanced automation rules",
+      "feature4": "Priority support",
+      "feature5": "15 team members"
+    },
+    "team": {
+      "name": "Team",
+      "description": "For cross-functional organizations running at scale.",
+      "price": "$129",
+      "cta": "Choose Team",
+      "featuresLabel": "Team detailed features",
+      "feature1": "Unlimited workspaces",
+      "feature2": "Unlimited assisted tasks",
+      "feature3": "Governance and audit logs",
+      "feature4": "Dedicated success manager",
+      "feature5": "Unlimited members"
+    },
+    "comparison": {
+      "workspaces": {
+        "label": "Workspaces",
+        "starter": "1",
+        "pro": "5",
+        "team": "Unlimited"
+      },
+      "tasks": {
+        "label": "Assisted tasks / month",
+        "starter": "50",
+        "pro": "500",
+        "team": "Unlimited"
+      },
+      "support": {
+        "label": "Support level",
+        "starter": "Email",
+        "pro": "Priority",
+        "team": "Dedicated"
+      },
+      "governance": {
+        "label": "Governance controls",
+        "starter": "Basic",
+        "pro": "Standard",
+        "team": "Advanced"
+      },
+      "analytics": {
+        "label": "Analytics",
+        "starter": "Overview",
+        "pro": "Detailed dashboard",
+        "team": "Custom reports"
+      },
+      "onboarding": {
+        "label": "Onboarding",
+        "starter": "Self-serve",
+        "pro": "Guided setup",
+        "team": "White-glove"
+      }
+    }
+  },
+  "contactPage": {
+    "eyebrow": "Contact",
+    "title": "Let us design your ideal operating model",
+    "subtitle": "Talk to product, support, or partnerships and get the right team involved in less than one business day.",
+    "channelsTitle": "Choose the right channel",
+    "channelsLabel": "Contact channels",
+    "channels": {
+      "sales": {
+        "title": "Sales",
+        "text": "Discuss pricing, implementation scope, and deployment timelines with our revenue team.",
+        "meta": "Reply time: under 4 hours"
+      },
+      "support": {
+        "title": "Support",
+        "text": "Get help for active workflows, blockers, and configuration questions from specialists.",
+        "meta": "Reply time: under 2 hours"
+      },
+      "partners": {
+        "title": "Partnerships",
+        "text": "Explore integrations, co-selling opportunities, and service partner programs.",
+        "meta": "Reply time: under 1 business day"
+      }
+    },
+    "formTitle": "Send a message",
+    "formSubtitle": "Share your context and we will route your request to the right team immediately.",
+    "form": {
+      "name": "Full name",
+      "namePlaceholder": "Jane Cooper",
+      "email": "Work email",
+      "emailPlaceholder": "jane@company.com",
+      "company": "Company",
+      "companyPlaceholder": "Company Inc.",
+      "message": "Message",
+      "messagePlaceholder": "Tell us what you want to build and your timeline.",
+      "submit": "Send message",
+      "selectedPlan": "Selected plan: {{plan}}",
+      "prefillMessage": "I am interested in the {{plan}} plan. Please contact me with implementation details.",
+      "prefillDemoMessage": "I would like to book a product demo. Please share the next available slot.",
+      "prefillDemoTrackMessage": "I would like a demo focused on {{track}} workflows.",
+      "prefillStartMessage": "I want to start quickly. Please propose the best rollout plan for my team.",
+      "prefillHelpMessage": "I need help finding the right workflow setup for my use case.",
+      "errors": {
+        "nameRequired": "Please enter your full name.",
+        "nameShort": "Name must contain at least 2 characters.",
+        "emailRequired": "Please enter your work email.",
+        "emailInvalid": "Please enter a valid email address.",
+        "companyShort": "Company must contain at least 2 characters.",
+        "messageRequired": "Please enter your message.",
+        "messageShort": "Message must contain at least 12 characters."
+      },
+      "status": {
+        "loading": "Sending your message...",
+        "success": "Message sent successfully. Our team will contact you shortly.",
+        "error": "Unable to send right now. Please try again in a moment."
+      }
+    },
+    "meeting": {
+      "title": "Book a strategy call",
+      "subtitle": "Pick a slot and we will walk through your workflows, team setup, and rollout timeline.",
+      "listLabel": "Available meeting slots",
+      "slot1": {
+        "day": "Tuesday",
+        "time": "09:30 - 10:00 CET"
+      },
+      "slot2": {
+        "day": "Wednesday",
+        "time": "14:00 - 14:30 CET"
+      },
+      "slot3": {
+        "day": "Friday",
+        "time": "11:30 - 12:00 CET"
+      }
+    }
+  },
+  "demoPage": {
+    "eyebrow": "Demo",
+    "title": "Book a guided product walkthrough",
+    "subtitle": "Choose the track that matches your team, and we will tailor the walkthrough to your workflows.",
+    "tracksTitle": "Select your demo track",
+    "tracksLabel": "Demo track list",
+    "trackCta": "Request this demo",
+    "tracks": {
+      "operations": {
+        "title": "Operations demo",
+        "text": "Workflow orchestration, approval chains, and SLA tracking for operations leaders."
+      },
+      "sales": {
+        "title": "Revenue demo",
+        "text": "Lead research, account enrichment, and outbound execution for sales teams."
+      },
+      "support": {
+        "title": "Support demo",
+        "text": "Ticket triage, multilingual routing, and QA loops for customer support."
+      }
+    }
+  },
+  "contactSuccessPage": {
+    "eyebrow": "Success",
+    "title": "Your request has been sent",
+    "subtitle": "Our team has received your details and will get back to you with the next steps shortly.",
+    "source": "Request source: {{source}}",
+    "primaryCta": "Back to home",
+    "secondaryCta": "Choose a time slot"
+  },
+  "thankYouPage": {
+    "eyebrow": "Thank you",
+    "title": "Final step: pick your preferred time",
+    "subtitle": "Select one of the available slots and our team will confirm your session by email.",
+    "source": "Lead source: {{source}}",
+    "calendarTitle": "Available slots this week",
+    "calendarLabel": "Calendar slots",
+    "slotCta": "Select slot",
+    "slot1": {
+      "day": "Monday",
+      "time": "10:00 - 10:30 CET"
+    },
+    "slot2": {
+      "day": "Tuesday",
+      "time": "15:00 - 15:30 CET"
+    },
+    "slot3": {
+      "day": "Thursday",
+      "time": "09:00 - 09:30 CET"
+    },
+    "slot4": {
+      "day": "Friday",
+      "time": "13:30 - 14:00 CET"
+    },
+    "primaryCta": "Return home",
+    "secondaryCta": "Read resources"
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page does not exist",
+    "subtitle": "The page may have moved or the URL might be incorrect. You can go back home or contact us.",
+    "primaryCta": "Go to homepage",
+    "secondaryCta": "Contact support"
+  },
+  "aboutPage": {
+    "eyebrow": "About",
+    "title": "Building the infrastructure for human and AI collaboration",
+    "subtitle": "We help teams execute faster by combining AI recruiters with trusted human specialists.",
+    "valuesTitle": "Our operating principles",
+    "valuesLabel": "About values",
+    "values": {
+      "ownership": {
+        "title": "End-to-end ownership",
+        "text": "Every workflow has a clear owner, measurable objectives, and accountable delivery."
+      },
+      "clarity": {
+        "title": "Operational clarity",
+        "text": "AI recruiters, operators, and stakeholders share one source of truth from brief to output."
+      },
+      "reliability": {
+        "title": "Reliable outcomes",
+        "text": "Quality controls and review loops are built into every process by default."
+      }
+    },
+    "timelineTitle": "Company timeline",
+    "timelineLabel": "About timeline",
+    "timeline": {
+      "2022": "Initial product concept and first pilot with distributed operations teams.",
+      "2023": "Launched workflow orchestration and human talent matching in production.",
+      "2024": "Expanded multi-workspace governance and analytics across enterprise accounts.",
+      "2025": "Scaled globally with security, compliance, and partner ecosystem capabilities."
+    },
+    "metricsTitle": "Key metrics",
+    "metricsLabel": "About key metrics",
+    "metrics": {
+      "clients": {
+        "value": "320+",
+        "label": "Active client teams"
+      },
+      "tasks": {
+        "value": "1.8M",
+        "label": "Tasks coordinated"
+      },
+      "countries": {
+        "value": "28",
+        "label": "Countries served"
+      },
+      "uptime": {
+        "value": "99.95%",
+        "label": "Platform uptime"
+      }
+    }
+  },
+  "useCasesPage": {
+    "eyebrow": "Use Cases",
+    "title": "Real operational scenarios, not generic demos",
+    "subtitle": "See how teams deploy AI recruiters with human talent to improve speed, quality, and predictability.",
+    "listTitle": "Business workflows",
+    "listLabel": "Use case list",
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "items": {
+      "support": {
+        "title": "Multilingual support operations",
+        "tag": "CX",
+        "context": "Scale support with language-specific operators coordinated by one AI queue manager.",
+        "before": "Uneven SLA and manual assignment.",
+        "after": "Balanced routing with AI recruiter-assisted triage and QA loops.",
+        "metric1": "-38% resolution time",
+        "metric2": "+22% CSAT"
+      },
+      "sales": {
+        "title": "Outbound research and targeting",
+        "tag": "Revenue",
+        "context": "Automate account enrichment and briefing before each outbound sprint.",
+        "before": "Fragmented data and inconsistent research quality.",
+        "after": "Standardized account briefs generated daily.",
+        "metric1": "3x account throughput",
+        "metric2": "+18% meeting rate"
+      },
+      "ops": {
+        "title": "Back-office process execution",
+        "tag": "Operations",
+        "context": "Coordinate repetitive administrative work with approval checkpoints.",
+        "before": "Manual handoffs and delayed exceptions.",
+        "after": "Automated routing with human review on sensitive steps.",
+        "metric1": "-41% cycle time",
+        "metric2": "0 critical misses"
+      },
+      "marketing": {
+        "title": "Campaign production pipeline",
+        "tag": "Marketing",
+        "context": "Assemble creative specialists and run campaign workflows from brief to delivery.",
+        "before": "Scattered tools and unclear deadlines.",
+        "after": "Single board execution with measurable SLAs.",
+        "metric1": "2.4x output volume",
+        "metric2": "-27% production cost"
+      }
+    }
+  },
+  "integrationsPage": {
+    "eyebrow": "Integrations",
+    "title": "Connect your stack without custom plumbing",
+    "subtitle": "Native integrations let AI recruiters trigger, update, and synchronize work across your existing systems.",
+    "categoriesTitle": "Integration categories",
+    "categoriesLabel": "Integration categories",
+    "categories": {
+      "crm": {
+        "title": "CRM",
+        "text": "Lead lifecycle, account updates, and pipeline orchestration."
+      },
+      "support": {
+        "title": "Support",
+        "text": "Ticket routing, QA, escalation, and response operations."
+      },
+      "workspace": {
+        "title": "Workspace",
+        "text": "Docs, chat, project boards, and team collaboration."
+      },
+      "data": {
+        "title": "Data",
+        "text": "Warehouses, BI tooling, and operational reporting."
+      }
+    },
+    "statusTitle": "Integration availability",
+    "statusLabel": "Integration status table",
+    "table": {
+      "integration": "Integration",
+      "category": "Category",
+      "status": "Status"
+    },
+    "tableRows": {
+      "hubspot": {
+        "name": "HubSpot",
+        "category": "CRM",
+        "status": "Native"
+      },
+      "salesforce": {
+        "name": "Salesforce",
+        "category": "CRM",
+        "status": "Native"
+      },
+      "zendesk": {
+        "name": "Zendesk",
+        "category": "Support",
+        "status": "Native"
+      },
+      "notion": {
+        "name": "Notion",
+        "category": "Workspace",
+        "status": "Beta"
+      },
+      "slack": {
+        "name": "Slack",
+        "category": "Workspace",
+        "status": "Native"
+      },
+      "snowflake": {
+        "name": "Snowflake",
+        "category": "Data",
+        "status": "Roadmap"
+      }
+    }
+  },
+  "securityPage": {
+    "eyebrow": "Security",
+    "title": "Security and compliance by design",
+    "subtitle": "Protect sensitive operations with strict controls, encrypted data flows, and auditable activity logs.",
+    "pillarsTitle": "Security pillars",
+    "pillarsLabel": "Security pillars",
+    "pillars": {
+      "encryption": {
+        "title": "Encryption",
+        "text": "Data encrypted in transit and at rest with managed key policies."
+      },
+      "access": {
+        "title": "Access control",
+        "text": "Role-based permissions and workspace segmentation for least-privilege access."
+      },
+      "audit": {
+        "title": "Auditability",
+        "text": "Action logs across users, AI recruiters, and integrations for traceability."
+      }
+    },
+    "complianceTitle": "Compliance posture",
+    "complianceLabel": "Compliance badges",
+    "complianceText": "Our architecture supports enterprise procurement requirements with documented controls and legal safeguards."
+  },
+  "resourcesPage": {
+    "eyebrow": "Resources",
+    "title": "Operational knowledge for scaling teams",
+    "subtitle": "Get practical material to launch, standardize, and optimize your AI recruiter-powered workflows.",
+    "libraryTitle": "Resource library",
+    "libraryLabel": "Resource library",
+    "library": {
+      "docs": {
+        "title": "Documentation",
+        "text": "Technical references, API docs, and implementation checklists."
+      },
+      "playbooks": {
+        "title": "Playbooks",
+        "text": "Proven workflow templates for support, sales, and operations teams."
+      },
+      "academy": {
+        "title": "Academy",
+        "text": "Guided training modules for operators, managers, and admins."
+      }
+    }
+  },
+  "legalPage": {
+    "eyebrow": "Legal",
+    "title": "Legal and policy center",
+    "subtitle": "Review terms, privacy commitments, and compliance documents before onboarding your team.",
+    "docsTitle": "Core legal documents",
+    "docsLabel": "Legal document list",
+    "docs": {
+      "terms": {
+        "title": "Terms of Service",
+        "text": "Commercial framework, acceptable use, and service boundaries."
+      },
+      "privacy": {
+        "title": "Privacy Policy",
+        "text": "How we collect, process, retain, and protect personal data."
+      },
+      "cookies": {
+        "title": "Cookie Policy",
+        "text": "Cookie categories, controls, and consent management details."
+      }
+    },
+    "updated": "Last updated: March 2026"
+  },
+  "testimonialsPage": {
+    "eyebrow": "Testimonials",
+    "title": "Proof from teams running real operations",
+    "subtitle": "Customer stories showing measurable impact across support, revenue, and internal operations.",
+    "listTitle": "Customer voices",
+    "listLabel": "Testimonials list",
+    "items": {
+      "case1": {
+        "quote": "We moved from fragmented workflows to one operational cadence in less than 30 days.",
+        "author": "Elena M.",
+        "role": "COO, SaaS scale-up"
+      },
+      "case2": {
+        "quote": "Our sales team now receives research-ready account packs every morning.",
+        "author": "Marcus T.",
+        "role": "VP Revenue, B2B platform"
+      },
+      "case3": {
+        "quote": "The compliance and audit trail unlocked procurement with enterprise clients.",
+        "author": "Nadia R.",
+        "role": "Head of Operations, Fintech"
+      }
+    }
+  },
+  "errors": {
+    "promptTooLong": "Prompt is too long. Please limit to 500 characters.",
+    "promptEmpty": "Please enter a prompt.",
+    "dangerousContent": "Potentially dangerous content detected. Please revise your prompt.",
+    "invalidCharacters": "Invalid characters detected. Please use only letters, numbers, and common punctuation.",
+    "apiError": "Unable to reach the AI recruiter. Please check your connection and try again.",
+    "rateLimit": "Too many requests. Please wait 15 minutes before trying again.",
+    "corsError": "Access denied. Please check your connection settings.",
+    "validationError": "Invalid input detected. Please check your message.",
+    "serverError": "Server error. Please try again later.",
+    "generic": "An error occurred. Please try again."
+  }
 }
