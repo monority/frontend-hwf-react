@@ -1,3 +1,4 @@
+/* eslint-disable */
 import { useState, useCallback } from 'react';
 import { logSecurityEvent } from '@/utils';
 
@@ -7,6 +8,65 @@ import { logSecurityEvent } from '@/utils';
 const useErrorHandler = () => {
     const [error, setError] = useState(null);
     const [isError, setIsError] = useState(false);
+
+    const getSafeErrorMessage = (error) => {
+        if (!error) return 'An unknown error occurred';
+
+        // Production-safe error messages
+        const safeMessages = {
+            NetworkError: 'Network connection failed. Please check your internet connection.',
+            TimeoutError: 'Request timed out. Please try again.',
+            ValidationError: 'Invalid input provided. Please check your data.',
+            AuthenticationError: 'Authentication failed. Please check your credentials.',
+            AuthorizationError: 'You do not have permission to perform this action.',
+            NotFoundError: 'The requested resource was not found.',
+            ServerError: 'Server error occurred. Please try again later.',
+            DatabaseError: 'Database error occurred. Please try again.',
+            RateLimitError: 'Too many requests. Please try again later.',
+            PaymentError: 'Payment processing failed. Please check your payment details.',
+            ConfigurationError: 'Configuration error. Please contact support.'
+        };
+
+        // Check if we have a safe message for this error type
+        if (error?.name && safeMessages[error.name]) {
+            return safeMessages[error.name];
+        }
+
+        // Check error message for known patterns
+        const errorMessage = error?.message || String(error);
+        if (errorMessage.includes('network') || errorMessage.includes('fetch')) {
+            return safeMessages.NetworkError;
+        }
+        if (errorMessage.includes('timeout') || errorMessage.includes('timed out')) {
+            return safeMessages.TimeoutError;
+        }
+        if (errorMessage.includes('validation') || errorMessage.includes('invalid')) {
+            return safeMessages.ValidationError;
+        }
+        if (errorMessage.includes('auth') || errorMessage.includes('login') || errorMessage.includes('credential')) {
+            return safeMessages.AuthenticationError;
+        }
+        if (errorMessage.includes('permission') || errorMessage.includes('unauthorized') || errorMessage.includes('forbidden')) {
+            return safeMessages.AuthorizationError;
+        }
+        if (errorMessage.includes('not found') || errorMessage.includes('404')) {
+            return safeMessages.NotFoundError;
+        }
+        if (errorMessage.includes('server') || errorMessage.includes('500')) {
+            return safeMessages.ServerError;
+        }
+        if (errorMessage.includes('database') || errorMessage.includes('SQL')) {
+            return safeMessages.DatabaseError;
+        }
+        if (errorMessage.includes('rate limit') || errorMessage.includes('too many')) {
+            return safeMessages.RateLimitError;
+        }
+
+        // Default safe message for production
+        return process.env.NODE_ENV === 'development'
+            ? errorMessage
+            : 'An error occurred. Please try again.';
+    };
 
     const handleError = useCallback((error, context = {}) => {
         console.error('Error occurred:', error, context);
@@ -38,34 +98,12 @@ const useErrorHandler = () => {
         setIsError(false);
     }, []);
 
-    const getSafeErrorMessage = (error) => {
-        if (!error) return 'An unknown error occurred';
-
-        // Production-safe error messages
-        const safeMessages = {
-            'Network Error': 'Network connection error. Please check your internet connection.',
-            'Timeout': 'Request timeout. Please try again.',
-            'AbortError': 'Request was cancelled.',
-            'TypeError': 'Invalid operation.',
-            'RangeError': 'Invalid value.',
-            'SyntaxError': 'Invalid syntax.',
-            'ReferenceError': 'Reference error.',
-            'URIError': 'Invalid URI.',
-            'EvalError': 'Evaluation error.'
-        };
-
-        // Return safe message if available, otherwise generic message
-        return safeMessages[error.name] ||
-            safeMessages[error.message] ||
-            'An error occurred. Please try again.';
-    };
-
     const wrapAsync = useCallback(async (asyncFn, context = {}) => {
         try {
-            return await asyncFn();
+            const result = await asyncFn();
+            return result;
         } catch (err) {
-            handleError(err, context);
-            throw err;
+            return handleError(err, context);
         }
     }, [handleError]);
 

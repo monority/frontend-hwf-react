@@ -43,7 +43,7 @@ export function validateInput(input) {
     }
 
     // Character whitelist validation
-    const allowedChars = /^[a-zA-Z0-9\s\-.,!?'"()@#$%&*+=:;<>\/\\|{}\[\]\n\r\t\u00C0-\u00FF\u0100-\u017F\u0180-\u024F]+$/;
+    const allowedChars = /^[a-zA-Z0-9\s\-.,!?'"()@#$%^&*+=:;<>/\\|{}[\]\n\r\t\u00C0-\u00FF\u0100-\u017F\u0180-\u024F]+$/;
     if (!allowedChars.test(input)) {
         return { isValid: false, error: 'Invalid characters detected' };
     }
@@ -67,9 +67,9 @@ export function sanitizeInput(input) {
         .replace(/on\w+\s*=\s*"[^"]*"/gi, '')
         .replace(/on\w+\s*=\s*'[^']*'/gi, '')
         .replace(/on\w+\s*=\s*[^"'\s>]*/gi, '')
-        .replace(/javascript:/gi, '')
-        .replace(/data:/gi, '')
-        .replace(/vbscript:/gi, '');
+        .replace(/javascript:[^"'\s>]*/gi, '')
+        .replace(/data:[^"'\s>]*/gi, '')
+        .replace(/vbscript:[^"'\s>]*/gi, '');
 
     // Limit length
     if (sanitized.length > 500) {

@@ -28,7 +28,7 @@ const LoadingSpinner = ({
         current: 'text-current'
     };
 
-    const variantClasses = {
+    const _variantClasses = {
         default: '',
         dots: '',
         ring: '',

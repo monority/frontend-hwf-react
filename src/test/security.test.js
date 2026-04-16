@@ -5,7 +5,7 @@ import {
     validateEmail,
     validatePassword,
     generateSecureToken
-} from '@/utils';
+} from '../utils/security.js';
 
 describe('Security Utilities', () => {
     describe('validateInput', () => {

@@ -1,12 +1,12 @@
-# HumanWorkForce - AI Recruiter Platform
+# HumanWorkForce - AI-Powered Recruitment Platform
 
-A modern React application for AI-powered human talent matching with a fast, lightweight interface.
+A modern React application for exploring and presenting AI-driven recruitment solutions with a fast, lightweight interface.
 
 ## Features
 
 - Multi-language support (English/French)
 - Responsive design with dark mode
-- AI recruiter chat for talent matching
+- AI-powered chat for recruitment assistance
 - SEO optimized with dynamic meta tags
 - Code splitting for optimal performance
 - Secure API proxy backend
@@ -39,27 +39,11 @@ npm install
 npm run dev          # Start proxy server on port 3001
 ```
 
-## Security Features
+## Security Notes
 
-### ✅ Security Audit Completed (Score: 9.2/10)
-All critical vulnerabilities have been addressed. See [SECURITY_AUDIT_REPORT.md](./SECURITY_AUDIT_REPORT.md) for details.
-
-### 🔒 Implemented Security Measures:
-- **Content Security Policy (CSP)** - Strict CSP headers prevent XSS attacks
-- **Rate Limiting** - 100 requests per IP per 15 minutes to prevent DoS attacks
-- **Input Validation** - Whitelist validation with dangerous pattern detection
-- **Helmet.js** - Comprehensive security headers (HSTS, X-Frame-Options, etc.)
-- **Secure Error Handling** - No sensitive information exposed in error messages
-- **CORS Protection** - Strict origin validation with dynamic allowlist
-- **Security Logging** - Detailed logging of security events and suspicious activity
-- **security.txt** - Standard vulnerability reporting endpoint
-
-### 🛡️ Security Utilities:
-- Input sanitization and validation
-- Password strength validation
-- Secure random token generation
-- Security event logging
-- Production-safe error messages
+- OpenAI API key is now securely proxied through the backend
+- No client-side key exposure
+- All dependencies audited and vulnerabilities fixed
 
 ## Project Structure
 
@@ -83,7 +67,8 @@ backend/                         Express.js proxy server
 
 ## Current Components
 
-### Base Primitives (`src/display/components/utils/base/`):
+Base primitives in `src/display/components/utils/base/`:
+
 - Button
 - Form
 - Image
@@ -92,23 +77,13 @@ backend/                         Express.js proxy server
 - Search
 - Select
 
-### UI Components (`src/display/components/ui/`):
+UI components in `src/display/components/ui/`:
+
 - Header
 - Footer
 - LanguageSwitcher
 - DisplayMode
 - Card
-
-### Security Components (`src/display/components/utils/ui/`):
-- Alert - Configurable alerts with different severity levels
-- LoadingSpinner - Customizable loading indicators
-- Button - Enhanced button with security features
-- Textarea - Secure text input with validation
-
-### Security Utilities (`src/utils/`):
-- `security.js` - Input validation, sanitization, and security helpers
-- `classNames.js` - Tailwind CSS class merging utility
-- `useErrorHandler.jsx` - Custom hook for secure error handling
 
 ## Current Architecture
 
@@ -139,25 +114,13 @@ This repository is not yet a published component package. Right now it is best u
 
 ## Recommended Next Steps
 
-### Phase 1 - Security & Testing (Completed ✅)
-- ✅ Security audit and vulnerability fixes
-- ✅ Security utilities implementation
-- ✅ Security components (Alert, LoadingSpinner)
-- ✅ Security testing suite
+To turn this into a real library, the next high-value improvements are:
 
-### Phase 2 - Component Library (In Progress)
 1. Create a clear export surface with barrel files so components can be imported consistently.
 2. Standardize component APIs, naming, and styling conventions across base and UI layers.
 3. Add documentation examples for each component, either in markdown pages or a tool like Storybook.
 4. Add tests for rendering, interaction, and accessibility-critical behavior.
 5. Decide whether this repo will remain an app playground or become a distributable package.
-
-### Phase 3 - Advanced Features
-- Implement comprehensive test coverage
-- Add Storybook for component documentation
-- Set up CI/CD with security scanning
-- Add performance monitoring
-- Implement advanced security features (2FA, audit logs)
 
 ## Notes
 

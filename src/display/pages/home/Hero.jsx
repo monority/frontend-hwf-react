@@ -1,8 +1,8 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { hasApiKey, streamChatCompletion } from '@cfg/openai'
-import Button from '@components/utils/ui/Button'
+import { hasApiKey, streamChatCompletion } from '../../../cfg/openai'
+import Button from '../../components/utils/ui/Button'
 
 const Hero = () => {
 	const { t, i18n } = useTranslation()
@@ -24,7 +24,7 @@ const Hero = () => {
 	}, [t])
 
 	const [messages, setMessages] = useState(() => ([
-		{ id: 'recruiter-welcome', role: 'assistant', content: t('hero.initialAssistantMessage') },
+		{ id: 'assistant-welcome', role: 'assistant', content: t('hero.initialAssistantMessage') },
 	]))
 
 	// Reset on language change and cancel any in-flight request.
@@ -36,7 +36,7 @@ const Hero = () => {
 		}
 		// eslint-disable-next-line react-hooks/set-state-in-effect
 		setMessages([
-			{ id: 'recruiter-welcome', role: 'assistant', content: t('hero.initialAssistantMessage') },
+			{ id: 'assistant-welcome', role: 'assistant', content: t('hero.initialAssistantMessage') },
 		])
 
 		setPrompt('')
@@ -62,7 +62,7 @@ const Hero = () => {
 		}
 	}, [messages])
 
-	// -- Mock fallback (used when no API key is set) --------------------------
+	// ── Mock fallback (used when no API key is set) ──────────────────────────
 	const pickMockResponse = useCallback((submittedPrompt) => {
 		if (!mockResponses.length) return t('hero.fallbackResponse')
 		const lp = submittedPrompt.toLowerCase()
@@ -103,7 +103,7 @@ const Hero = () => {
 		}, 45)
 	}, [])
 
-	// -- Finish streaming assistant message -----------------------------------
+	// ── Finish streaming assistant message ───────────────────────────────────
 	const finaliseStream = useCallback(() => {
 		setIsGenerating(false)
 		setMessages((prev) => {
@@ -116,67 +116,11 @@ const Hero = () => {
 		})
 	}, [])
 
-	// -- Validation de s�curit� am�lior�e -------------------------------------
-	const validatePrompt = useCallback((text) => {
-		const trimmed = text.trim();
-
-		// Validation de longueur
-		if (trimmed.length > 500) {
-			return { valid: false, error: t('errors.promptTooLong') };
-		}
-
-		if (trimmed.length === 0) {
-			return { valid: false, error: t('errors.promptEmpty') };
-		}
-
-		// Protection contre l'injection de code
-		const dangerousPatterns = [
-			/<script>/i,
-			/javascript:/i,
-			/onload=/i,
-			/onerror=/i,
-			/eval\(/i,
-			/document\./i,
-			/window\./i,
-			/localStorage\./i,
-			/sessionStorage\./i,
-			/XMLHttpRequest/i,
-			/fetch\(/i
-		];
-
-		for (const pattern of dangerousPatterns) {
-			if (pattern.test(trimmed)) {
-				console.warn('[SECURITY] Potentially dangerous content detected in prompt');
-				return { valid: false, error: t('errors.dangerousContent') };
-			}
-		}
-
-		// Validation des caract�res (whitelist)
-		const allowedChars = /^[a-zA-Z0-9\s\-.,!?'"()@#$%&*+=:;<>\/\\|{}\[\]\n\r\t\u00C0-\u00FF\u0100-\u017F\u0180-\u024F]+$/;
-		if (!allowedChars.test(trimmed)) {
-			return { valid: false, error: t('errors.invalidCharacters') };
-		}
-
-		return { valid: true, error: null };
-	}, [t]);
-
-	// -- Main send handler ----------------------------------------------------
+	// ── Main send handler ────────────────────────────────────────────────────
 	const handleSend = useCallback(async () => {
 		if (isGenerating) return
 		const submittedPrompt = prompt.trim()
 		if (!submittedPrompt) return
-
-		// Validation de s�curit� am�lior�e
-		const validation = validatePrompt(submittedPrompt);
-		if (!validation.valid) {
-			setMessages(prev => [...prev, {
-				id: `error-${Date.now()}`,
-				role: 'system',
-				content: validation.error,
-				isError: true
-			}])
-			return
-		}
 
 		setPrompt('')
 		setIsGenerating(true)
@@ -187,10 +131,10 @@ const Hero = () => {
 		setMessages((prev) => ([
 			...prev,
 			{ id: `user-${Date.now()}`, role: 'user', content: submittedPrompt },
-			{ id: `recruiter-\$\{Date\.now\(\)\}`, role: 'assistant', content: '', isStreaming: true },
+			{ id: `assistant-${Date.now()}`, role: 'assistant', content: '', isStreaming: true },
 		]))
 
-		// -- Real API path -----------------------------------------------------
+		// ── Real API path ─────────────────────────────────────────────────────
 		if (hasApiKey()) {
 			// Build OpenAI message array (last 8 messages for context window)
 			const conversationMessages = [
@@ -218,25 +162,16 @@ const Hero = () => {
 				})
 			} catch (err) {
 				if (err.name === 'AbortError') return
-
-				console.error('API Error:', err)
 				streamMockResponse(pickMockResponse(submittedPrompt))
-
-				// Ajouter un message d'erreur
-				setMessages(prev => [...prev, {
-					id: `error-${Date.now()}`,
-					role: 'system',
-					content: t('errors.apiError'),
-					isError: true
-				}])
+				return
 			}
 		} else {
-			// -- Mock path -----------------------------------------------------
+			// Mock response path
 			streamMockResponse(pickMockResponse(submittedPrompt))
 		}
-	}, [isGenerating, messages, pickMockResponse, streamMockResponse, finaliseStream, t])
+	}, [isGenerating, prompt, messages, finaliseStream, streamMockResponse, pickMockResponse])
 
-	// -- Keyboard handler for textarea ---------------------------------------
+	// ── Handle prompt key down ───────────────────────────────────────────────
 	const handlePromptKeyDown = useCallback((event) => {
 		if (event.key === 'Enter' && !event.shiftKey) {
 			event.preventDefault()

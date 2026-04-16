@@ -3,7 +3,6 @@ import { useTranslation } from 'react-i18next'
 import { Link, useNavigate } from 'react-router-dom'
 import Button from '@components/utils/ui/Button'
 import Card from '@components/ui/element/Card'
-import { motion } from 'framer-motion'
 
 const HeroModern = () => {
     const { t } = useTranslation()
