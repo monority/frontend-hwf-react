@@ -142,7 +142,7 @@ jobs:
         run: npm ci
       
       - name: Run unit tests
-        run: npm test -- --coverage
+        run: npm run test:coverage
       
       - name: Run security tests
         run: npm test -- src/test/security.test.js src/test/integration/security.test.js
