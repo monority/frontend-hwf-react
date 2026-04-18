@@ -38,10 +38,24 @@ jobs:
           node-version: ${{ env.NODE_VERSION }}
           cache: 'npm'
       
+      - name: Debug npm and node versions
+        run: |
+          echo "Node version: $(node --version)"
+          echo "npm version: $(npm --version)"
+          echo "Checking package-lock.json..."
+          ls -la package-lock.json || echo "No package-lock.json in root"
+          echo "Checking backend/package-lock.json..."
+          ls -la backend/package-lock.json || echo "No package-lock.json in backend"
+      
+      - name: Clean npm cache (optional)
+        run: npm cache clean --force
+      
       - name: Install dependencies
         run: |
-          npm ci
-          cd backend && npm ci
+          echo "Installing dependencies in root directory..."
+          npm install --legacy-peer-deps --no-audit
+          echo "Installing dependencies in backend directory..."
+          cd backend && npm install --legacy-peer-deps --no-audit
       
       - name: Run Trivy vulnerability scanner
         uses: aquasecurity/trivy-action@master
@@ -108,7 +122,7 @@ jobs:
           cache: 'npm'
       
       - name: Install dependencies
-        run: npm ci
+        run: npm install --legacy-peer-deps --no-audit
       
       - name: Run ESLint
         run: npm run lint
@@ -139,10 +153,10 @@ jobs:
           cache: 'npm'
       
       - name: Install dependencies
-        run: npm ci
+        run: npm install --legacy-peer-deps --no-audit
       
       - name: Run unit tests
-        run: npm run test:coverage
+        run: npm run test:coveragee
       
       - name: Run security tests
         run: npm test -- src/test/security.test.js src/test/integration/security.test.js
@@ -170,7 +184,7 @@ jobs:
           cache: 'npm'
       
       - name: Install dependencies
-        run: npm ci
+        run: npm install --legacy-peer-deps --no-audit
       
       - name: Build production bundle
         run: npm run build
@@ -188,7 +202,7 @@ jobs:
       - name: Build backend
         run: |
           cd backend
-          npm ci
+          npm install --legacy-peer-deps --no-audit
           npm run build
       
       - name: Upload backend artifacts
@@ -214,7 +228,7 @@ jobs:
           cache: 'npm'
       
       - name: Install dependencies
-        run: npm ci
+        run: npm install --legacy-peer-deps --no-audit
       
       - name: Install Playwright
         run: npx playwright install --with-deps
