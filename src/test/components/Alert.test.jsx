@@ -11,10 +11,16 @@ describe('Alert Component', () => {
 
   it('applies variant classes', () => {
     const variants = ['info', 'success', 'warning', 'error'];
+    const variantToClass = {
+      info: 'bg-blue-50',
+      success: 'bg-green-50',
+      warning: 'bg-yellow-50',
+      error: 'bg-red-50'
+    };
 
     variants.forEach(variant => {
       const { container } = render(<Alert variant={variant}>Test</Alert>);
-      expect(container.firstChild).toHaveClass(`bg-${variant}-50`);
+      expect(container.firstChild).toHaveClass(variantToClass[variant]);
     });
   });
 

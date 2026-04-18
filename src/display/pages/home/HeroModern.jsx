@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate } from 'react-router-dom';
+import { motion } from 'motion/react';
 import Button from '@components/utils/ui/Button';
 import Card from '@components/ui/element/Card';
 

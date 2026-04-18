@@ -10,12 +10,12 @@ describe('Button Component', () => {
 
   it('applies variant classes', () => {
     const { container } = render(<Button variant="primary">Test</Button>);
-    expect(container.firstChild).toHaveClass('button--primary');
+    expect(container.firstChild).toHaveClass('btn-primary');
   });
 
   it('applies size classes', () => {
     const { container } = render(<Button size="lg">Test</Button>);
-    expect(container.firstChild).toHaveClass('button--lg');
+    expect(container.firstChild).toHaveClass('btn-lg');
   });
 
   it('handles click events', () => {
@@ -44,7 +44,7 @@ describe('Button Component', () => {
   });
 
   it('shows loading state', () => {
-    render(<Button loading>Loading</Button>);
+    render(<Button isLoading>Loading</Button>);
     expect(screen.getByRole('button')).toHaveAttribute('aria-busy', 'true');
     expect(screen.getByText('Loading')).toBeInTheDocument();
   });
