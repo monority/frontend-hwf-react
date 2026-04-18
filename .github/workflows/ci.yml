@@ -9,7 +9,7 @@ on:
     - cron: '0 0 * * 0' # Weekly security scan
 
 env:
-  NODE_VERSION: '20'
+  NODE_VERSION: '20.x'
   NPM_VERSION: '10'
 
 # Add permissions to avoid "Resource not accessible by integration" errors
@@ -140,7 +140,7 @@ jobs:
     
     strategy:
       matrix:
-        node-version: [18.x, 20.x]
+        node-version: [20.x]
     
     steps:
       - name: Checkout code
