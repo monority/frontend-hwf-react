@@ -62,7 +62,7 @@ test.describe('Home Page', () => {
         await expect(page.getByRole('button', { name: 'FR', exact: true })).toBeVisible();
     });
 
-    test('chat input validation', async ({ page }) => {
+    test('chat input validation', async ({ page }) => { // eslint-disable-line no-unused-vars
         // This test is disabled because the chat input validation feature
         // doesn't exist on the current homepage
         // const textarea = page.getByRole('textbox');
