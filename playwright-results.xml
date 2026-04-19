@@ -1,0 +1,678 @@
+<testsuites id="" name="" tests="144" failures="7" skipped="0" errors="2" time="134.35174899999998">
+<testsuite name="home.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="chromium" tests="13" failures="0" skipped="0" time="22.067" errors="0">
+<testcase name="Home Page › has correct title" classname="home.spec.js" time="1.487">
+</testcase>
+<testcase name="Home Page › has hero section" classname="home.spec.js" time="1.398">
+</testcase>
+<testcase name="Home Page › has navigation" classname="home.spec.js" time="1.64">
+</testcase>
+<testcase name="Home Page › has steps section" classname="home.spec.js" time="1.902">
+</testcase>
+<testcase name="Home Page › has pricing section" classname="home.spec.js" time="1.426">
+</testcase>
+<testcase name="Home Page › has FAQ section" classname="home.spec.js" time="1.589">
+</testcase>
+<testcase name="Home Page › has footer" classname="home.spec.js" time="1.844">
+</testcase>
+<testcase name="Home Page › language switcher works" classname="home.spec.js" time="1.637">
+</testcase>
+<testcase name="Home Page › chat input validation" classname="home.spec.js" time="1.136">
+</testcase>
+<testcase name="Home Page › navigation links work" classname="home.spec.js" time="2.148">
+</testcase>
+<testcase name="Home Page › responsive design" classname="home.spec.js" time="2.984">
+</testcase>
+<testcase name="Home Page › accessibility" classname="home.spec.js" time="1.666">
+</testcase>
+<testcase name="Home Page › performance metrics" classname="home.spec.js" time="1.21">
+</testcase>
+</testsuite>
+<testsuite name="security.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="chromium" tests="11" failures="0" skipped="0" time="49.133" errors="0">
+<testcase name="Security Tests › CSP headers are present" classname="security.spec.js" time="1.712">
+</testcase>
+<testcase name="Security Tests › XSS protection" classname="security.spec.js" time="9.777">
+</testcase>
+<testcase name="Security Tests › SQL injection protection" classname="security.spec.js" time="5.766">
+</testcase>
+<testcase name="Security Tests › CSRF protection" classname="security.spec.js" time="1.813">
+</testcase>
+<testcase name="Security Tests › Clickjacking protection" classname="security.spec.js" time="1.57">
+</testcase>
+<testcase name="Security Tests › Rate limiting simulation" classname="security.spec.js" time="17.808">
+</testcase>
+<testcase name="Security Tests › Secure cookies" classname="security.spec.js" time="1.84">
+</testcase>
+<testcase name="Security Tests › Information disclosure" classname="security.spec.js" time="3.378">
+</testcase>
+<testcase name="Security Tests › HTTP security headers" classname="security.spec.js" time="1.578">
+</testcase>
+<testcase name="Security Tests › CORS configuration" classname="security.spec.js" time="1.385">
+</testcase>
+<testcase name="Security Tests › Content Security Policy violations" classname="security.spec.js" time="2.506">
+</testcase>
+</testsuite>
+<testsuite name="home.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="firefox" tests="13" failures="0" skipped="0" time="99.849" errors="0">
+<testcase name="Home Page › has correct title" classname="home.spec.js" time="8.175">
+</testcase>
+<testcase name="Home Page › has hero section" classname="home.spec.js" time="7.613">
+</testcase>
+<testcase name="Home Page › has navigation" classname="home.spec.js" time="8.309">
+</testcase>
+<testcase name="Home Page › has steps section" classname="home.spec.js" time="9.004">
+</testcase>
+<testcase name="Home Page › has pricing section" classname="home.spec.js" time="8.319">
+</testcase>
+<testcase name="Home Page › has FAQ section" classname="home.spec.js" time="8.321">
+</testcase>
+<testcase name="Home Page › has footer" classname="home.spec.js" time="7.584">
+</testcase>
+<testcase name="Home Page › language switcher works" classname="home.spec.js" time="6.603">
+</testcase>
+<testcase name="Home Page › chat input validation" classname="home.spec.js" time="6.993">
+</testcase>
+<testcase name="Home Page › navigation links work" classname="home.spec.js" time="7.195">
+</testcase>
+<testcase name="Home Page › responsive design" classname="home.spec.js" time="7.362">
+</testcase>
+<testcase name="Home Page › accessibility" classname="home.spec.js" time="8.224">
+</testcase>
+<testcase name="Home Page › performance metrics" classname="home.spec.js" time="6.147">
+</testcase>
+</testsuite>
+<testsuite name="security.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="firefox" tests="11" failures="3" skipped="0" time="121.567" errors="0">
+<testcase name="Security Tests › CSP headers are present" classname="security.spec.js" time="6.756">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\security-Security-Tests-CSP-headers-are-present-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\security-Security-Tests-CSP-headers-are-present-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\security-Security-Tests-CSP-headers-are-present-firefox\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBeDefined()" type="expect.toBeDefined">
+<![CDATA[  [firefox] › security.spec.js:9:5 › Security Tests › CSP headers are present ──────────────────────
+
+    Error: expect(received).toBeDefined()
+
+    Received: undefined
+
+      12 |
+      13 |         // CSP should be present for security
+    > 14 |         expect(headers['content-security-policy']).toBeDefined();
+         |                                                    ^
+      15 |         expect(headers['x-content-type-options']).toBe('nosniff');
+      16 |         expect(headers['x-frame-options']).toBe('DENY');
+      17 |         expect(headers['referrer-policy']).toBe('strict-origin-when-cross-origin');
+        at C:\Users\ddva\Desktop\hwf-app-react\e2e\security.spec.js:14:52
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\security-Security-Tests-CSP-headers-are-present-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\security-Security-Tests-CSP-headers-are-present-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\security-Security-Tests-CSP-headers-are-present-firefox\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Security Tests › XSS protection" classname="security.spec.js" time="15.986">
+</testcase>
+<testcase name="Security Tests › SQL injection protection" classname="security.spec.js" time="11.921">
+</testcase>
+<testcase name="Security Tests › CSRF protection" classname="security.spec.js" time="8.258">
+</testcase>
+<testcase name="Security Tests › Clickjacking protection" classname="security.spec.js" time="9.242">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\security-Security-Tests-Clickjacking-protection-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\security-Security-Tests-Clickjacking-protection-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\security-Security-Tests-Clickjacking-protection-firefox\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [firefox] › security.spec.js:91:5 › Security Tests › Clickjacking protection ─────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "DENY"
+    Received: undefined
+
+      94 |
+      95 |         // Check for X-Frame-Options
+    > 96 |         expect(headers['x-frame-options']).toBe('DENY');
+         |                                            ^
+      97 |
+      98 |         // Check for frame-ancestors in CSP or X-Frame-Options
+      99 |         // Either X-Frame-Options: DENY or CSP with frame-ancestors 'none' provides protection
+        at C:\Users\ddva\Desktop\hwf-app-react\e2e\security.spec.js:96:44
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\security-Security-Tests-Clickjacking-protection-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\security-Security-Tests-Clickjacking-protection-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\security-Security-Tests-Clickjacking-protection-firefox\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Security Tests › Rate limiting simulation" classname="security.spec.js" time="25.128">
+</testcase>
+<testcase name="Security Tests › Secure cookies" classname="security.spec.js" time="8.769">
+</testcase>
+<testcase name="Security Tests › Information disclosure" classname="security.spec.js" time="12.194">
+</testcase>
+<testcase name="Security Tests › HTTP security headers" classname="security.spec.js" time="7.889">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\security-Security-Tests-HTTP-security-headers-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\security-Security-Tests-HTTP-security-headers-firefox\video.webm]]
+
+[[ATTACHMENT|test-results\security-Security-Tests-HTTP-security-headers-firefox\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [firefox] › security.spec.js:214:5 › Security Tests › HTTP security headers ──────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "nosniff"
+    Received: undefined
+
+      223 |
+      224 |         for (const [header, expectedValue] of Object.entries(requiredHeaders)) {
+    > 225 |             expect(headers[header.toLowerCase()] || headers[header]).toBe(expectedValue);
+          |                                                                      ^
+      226 |         }
+      227 |
+      228 |         // X-XSS-Protection is deprecated but some servers still include it
+        at C:\Users\ddva\Desktop\hwf-app-react\e2e\security.spec.js:225:70
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\security-Security-Tests-HTTP-security-headers-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\security-Security-Tests-HTTP-security-headers-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\security-Security-Tests-HTTP-security-headers-firefox\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Security Tests › CORS configuration" classname="security.spec.js" time="7.092">
+</testcase>
+<testcase name="Security Tests › Content Security Policy violations" classname="security.spec.js" time="8.332">
+</testcase>
+</testsuite>
+<testsuite name="home.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="webkit" tests="13" failures="0" skipped="0" time="41.95" errors="0">
+<testcase name="Home Page › has correct title" classname="home.spec.js" time="2.81">
+</testcase>
+<testcase name="Home Page › has hero section" classname="home.spec.js" time="3.123">
+</testcase>
+<testcase name="Home Page › has navigation" classname="home.spec.js" time="3.031">
+</testcase>
+<testcase name="Home Page › has steps section" classname="home.spec.js" time="3.234">
+</testcase>
+<testcase name="Home Page › has pricing section" classname="home.spec.js" time="3.359">
+</testcase>
+<testcase name="Home Page › has FAQ section" classname="home.spec.js" time="3.094">
+</testcase>
+<testcase name="Home Page › has footer" classname="home.spec.js" time="3.328">
+</testcase>
+<testcase name="Home Page › language switcher works" classname="home.spec.js" time="2.801">
+</testcase>
+<testcase name="Home Page › chat input validation" classname="home.spec.js" time="2.033">
+</testcase>
+<testcase name="Home Page › navigation links work" classname="home.spec.js" time="6.786">
+</testcase>
+<testcase name="Home Page › responsive design" classname="home.spec.js" time="2.786">
+</testcase>
+<testcase name="Home Page › accessibility" classname="home.spec.js" time="2.95">
+</testcase>
+<testcase name="Home Page › performance metrics" classname="home.spec.js" time="2.615">
+</testcase>
+</testsuite>
+<testsuite name="security.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="webkit" tests="11" failures="0" skipped="0" time="75.247" errors="0">
+<testcase name="Security Tests › CSP headers are present" classname="security.spec.js" time="2.73">
+</testcase>
+<testcase name="Security Tests › XSS protection" classname="security.spec.js" time="14.492">
+</testcase>
+<testcase name="Security Tests › SQL injection protection" classname="security.spec.js" time="9.706">
+</testcase>
+<testcase name="Security Tests › CSRF protection" classname="security.spec.js" time="2.73">
+</testcase>
+<testcase name="Security Tests › Clickjacking protection" classname="security.spec.js" time="3.018">
+</testcase>
+<testcase name="Security Tests › Rate limiting simulation" classname="security.spec.js" time="23.884">
+</testcase>
+<testcase name="Security Tests › Secure cookies" classname="security.spec.js" time="2.952">
+</testcase>
+<testcase name="Security Tests › Information disclosure" classname="security.spec.js" time="5.945">
+</testcase>
+<testcase name="Security Tests › HTTP security headers" classname="security.spec.js" time="3.378">
+</testcase>
+<testcase name="Security Tests › CORS configuration" classname="security.spec.js" time="2.421">
+</testcase>
+<testcase name="Security Tests › Content Security Policy violations" classname="security.spec.js" time="3.991">
+</testcase>
+</testsuite>
+<testsuite name="home.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="Mobile Chrome" tests="13" failures="2" skipped="0" time="59.267" errors="1">
+<testcase name="Home Page › has correct title" classname="home.spec.js" time="1.23">
+</testcase>
+<testcase name="Home Page › has hero section" classname="home.spec.js" time="1.209">
+</testcase>
+<testcase name="Home Page › has navigation" classname="home.spec.js" time="6.413">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\home-Home-Page-has-navigation-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\home-Home-Page-has-navigation-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|test-results\home-Home-Page-has-navigation-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [Mobile Chrome] › home.spec.js:17:5 › Home Page › has navigation ─────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('#nav-container').getByRole('link', { name: 'Features' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('#nav-container').getByRole('link', { name: 'Features' })
+
+
+      19 |         await expect(page.getByRole('link', { name: /Human.*Work.*Force/i })).toBeVisible();
+      20 |         // Use more specific selectors to avoid strict mode violations
+    > 21 |         await expect(page.locator('#nav-container').getByRole('link', { name: 'Features' })).toBeVisible();
+         |                                                                                              ^
+      22 |         await expect(page.locator('#nav-container').getByRole('link', { name: 'Pricing' })).toBeVisible();
+      23 |         await expect(page.locator('#nav-container').getByRole('link', { name: 'Contact' })).toBeVisible();
+      24 |     });
+        at C:\Users\ddva\Desktop\hwf-app-react\e2e\home.spec.js:21:94
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-has-navigation-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-has-navigation-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\home-Home-Page-has-navigation-Mobile-Chrome\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Home Page › has steps section" classname="home.spec.js" time="1.252">
+</testcase>
+<testcase name="Home Page › has pricing section" classname="home.spec.js" time="1.627">
+</testcase>
+<testcase name="Home Page › has FAQ section" classname="home.spec.js" time="1.377">
+</testcase>
+<testcase name="Home Page › has footer" classname="home.spec.js" time="1.041">
+</testcase>
+<testcase name="Home Page › language switcher works" classname="home.spec.js" time="6.777">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\home-Home-Page-language-switcher-works-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\home-Home-Page-language-switcher-works-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|test-results\home-Home-Page-language-switcher-works-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [Mobile Chrome] › home.spec.js:56:5 › Home Page › language switcher works ────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('group', { name: /Language switch/i })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('group', { name: /Language switch/i })
+
+
+      56 |     test('language switcher works', async ({ page }) => {
+      57 |         const languageSwitcher = page.getByRole('group', { name: /Language switch/i });
+    > 58 |         await expect(languageSwitcher).toBeVisible();
+         |                                        ^
+      59 |
+      60 |         // Check for language buttons within the switcher using exact text matching
+      61 |         await expect(page.getByRole('button', { name: 'EN', exact: true })).toBeVisible();
+        at C:\Users\ddva\Desktop\hwf-app-react\e2e\home.spec.js:58:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-language-switcher-works-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-language-switcher-works-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\home-Home-Page-language-switcher-works-Mobile-Chrome\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Home Page › chat input validation" classname="home.spec.js" time="1.058">
+</testcase>
+<testcase name="Home Page › navigation links work" classname="home.spec.js" time="33.01">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\home-Home-Page-navigation-links-work-Mobile-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\home-Home-Page-navigation-links-work-Mobile-Chrome\video.webm]]
+
+[[ATTACHMENT|test-results\home-Home-Page-navigation-links-work-Mobile-Chrome\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [Mobile Chrome] › home.spec.js:93:5 › Home Page › navigation links work ──────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('#nav-container').getByRole('link', { name: 'Features' })
+
+
+      93 |     test('navigation links work', async ({ page }) => {
+      94 |         // Test Features link - use specific selector from navigation
+    > 95 |         await page.locator('#nav-container').getByRole('link', { name: 'Features' }).click();
+         |                                                                                      ^
+      96 |         await expect(page).toHaveURL(/.*features/);
+      97 |         await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      98 |
+        at C:\Users\ddva\Desktop\hwf-app-react\e2e\home.spec.js:95:86
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-navigation-links-work-Mobile-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-navigation-links-work-Mobile-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\home-Home-Page-navigation-links-work-Mobile-Chrome\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Home Page › responsive design" classname="home.spec.js" time="2.204">
+</testcase>
+<testcase name="Home Page › accessibility" classname="home.spec.js" time="1.035">
+</testcase>
+<testcase name="Home Page › performance metrics" classname="home.spec.js" time="1.034">
+</testcase>
+</testsuite>
+<testsuite name="security.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="Mobile Chrome" tests="11" failures="0" skipped="0" time="45.411" errors="0">
+<testcase name="Security Tests › CSP headers are present" classname="security.spec.js" time="1.214">
+</testcase>
+<testcase name="Security Tests › XSS protection" classname="security.spec.js" time="9.759">
+</testcase>
+<testcase name="Security Tests › SQL injection protection" classname="security.spec.js" time="5.659">
+</testcase>
+<testcase name="Security Tests › CSRF protection" classname="security.spec.js" time="1.21">
+</testcase>
+<testcase name="Security Tests › Clickjacking protection" classname="security.spec.js" time="1.124">
+</testcase>
+<testcase name="Security Tests › Rate limiting simulation" classname="security.spec.js" time="17.219">
+</testcase>
+<testcase name="Security Tests › Secure cookies" classname="security.spec.js" time="1.307">
+</testcase>
+<testcase name="Security Tests › Information disclosure" classname="security.spec.js" time="3.234">
+</testcase>
+<testcase name="Security Tests › HTTP security headers" classname="security.spec.js" time="1.258">
+</testcase>
+<testcase name="Security Tests › CORS configuration" classname="security.spec.js" time="1.056">
+</testcase>
+<testcase name="Security Tests › Content Security Policy violations" classname="security.spec.js" time="2.371">
+</testcase>
+</testsuite>
+<testsuite name="home.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="Mobile Safari" tests="13" failures="2" skipped="0" time="66.033" errors="1">
+<testcase name="Home Page › has correct title" classname="home.spec.js" time="2.315">
+</testcase>
+<testcase name="Home Page › has hero section" classname="home.spec.js" time="2.157">
+</testcase>
+<testcase name="Home Page › has navigation" classname="home.spec.js" time="7.567">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\home-Home-Page-has-navigation-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\home-Home-Page-has-navigation-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|test-results\home-Home-Page-has-navigation-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [Mobile Safari] › home.spec.js:17:5 › Home Page › has navigation ─────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('#nav-container').getByRole('link', { name: 'Features' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('#nav-container').getByRole('link', { name: 'Features' })
+
+
+      19 |         await expect(page.getByRole('link', { name: /Human.*Work.*Force/i })).toBeVisible();
+      20 |         // Use more specific selectors to avoid strict mode violations
+    > 21 |         await expect(page.locator('#nav-container').getByRole('link', { name: 'Features' })).toBeVisible();
+         |                                                                                              ^
+      22 |         await expect(page.locator('#nav-container').getByRole('link', { name: 'Pricing' })).toBeVisible();
+      23 |         await expect(page.locator('#nav-container').getByRole('link', { name: 'Contact' })).toBeVisible();
+      24 |     });
+        at C:\Users\ddva\Desktop\hwf-app-react\e2e\home.spec.js:21:94
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-has-navigation-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-has-navigation-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\home-Home-Page-has-navigation-Mobile-Safari\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Home Page › has steps section" classname="home.spec.js" time="2.091">
+</testcase>
+<testcase name="Home Page › has pricing section" classname="home.spec.js" time="1.945">
+</testcase>
+<testcase name="Home Page › has FAQ section" classname="home.spec.js" time="2.005">
+</testcase>
+<testcase name="Home Page › has footer" classname="home.spec.js" time="2.138">
+</testcase>
+<testcase name="Home Page › language switcher works" classname="home.spec.js" time="6.783">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\home-Home-Page-language-switcher-works-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\home-Home-Page-language-switcher-works-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|test-results\home-Home-Page-language-switcher-works-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [Mobile Safari] › home.spec.js:56:5 › Home Page › language switcher works ────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('group', { name: /Language switch/i })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('group', { name: /Language switch/i })
+
+
+      56 |     test('language switcher works', async ({ page }) => {
+      57 |         const languageSwitcher = page.getByRole('group', { name: /Language switch/i });
+    > 58 |         await expect(languageSwitcher).toBeVisible();
+         |                                        ^
+      59 |
+      60 |         // Check for language buttons within the switcher using exact text matching
+      61 |         await expect(page.getByRole('button', { name: 'EN', exact: true })).toBeVisible();
+        at C:\Users\ddva\Desktop\hwf-app-react\e2e\home.spec.js:58:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-language-switcher-works-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-language-switcher-works-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\home-Home-Page-language-switcher-works-Mobile-Safari\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Home Page › chat input validation" classname="home.spec.js" time="1.783">
+</testcase>
+<testcase name="Home Page › navigation links work" classname="home.spec.js" time="31.618">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\home-Home-Page-navigation-links-work-Mobile-Safari\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\home-Home-Page-navigation-links-work-Mobile-Safari\video.webm]]
+
+[[ATTACHMENT|test-results\home-Home-Page-navigation-links-work-Mobile-Safari\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [Mobile Safari] › home.spec.js:93:5 › Home Page › navigation links work ──────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('#nav-container').getByRole('link', { name: 'Features' })
+
+
+      93 |     test('navigation links work', async ({ page }) => {
+      94 |         // Test Features link - use specific selector from navigation
+    > 95 |         await page.locator('#nav-container').getByRole('link', { name: 'Features' }).click();
+         |                                                                                      ^
+      96 |         await expect(page).toHaveURL(/.*features/);
+      97 |         await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      98 |
+        at C:\Users\ddva\Desktop\hwf-app-react\e2e\home.spec.js:95:86
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-navigation-links-work-Mobile-Safari\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\home-Home-Page-navigation-links-work-Mobile-Safari\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\home-Home-Page-navigation-links-work-Mobile-Safari\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Home Page › responsive design" classname="home.spec.js" time="2.77">
+</testcase>
+<testcase name="Home Page › accessibility" classname="home.spec.js" time="1.517">
+</testcase>
+<testcase name="Home Page › performance metrics" classname="home.spec.js" time="1.344">
+</testcase>
+</testsuite>
+<testsuite name="security.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="Mobile Safari" tests="11" failures="0" skipped="0" time="61.293" errors="0">
+<testcase name="Security Tests › CSP headers are present" classname="security.spec.js" time="1.832">
+</testcase>
+<testcase name="Security Tests › XSS protection" classname="security.spec.js" time="11.572">
+</testcase>
+<testcase name="Security Tests › SQL injection protection" classname="security.spec.js" time="7.776">
+</testcase>
+<testcase name="Security Tests › CSRF protection" classname="security.spec.js" time="1.749">
+</testcase>
+<testcase name="Security Tests › Clickjacking protection" classname="security.spec.js" time="2.355">
+</testcase>
+<testcase name="Security Tests › Rate limiting simulation" classname="security.spec.js" time="21.801">
+</testcase>
+<testcase name="Security Tests › Secure cookies" classname="security.spec.js" time="2.234">
+</testcase>
+<testcase name="Security Tests › Information disclosure" classname="security.spec.js" time="4.653">
+</testcase>
+<testcase name="Security Tests › HTTP security headers" classname="security.spec.js" time="2.413">
+</testcase>
+<testcase name="Security Tests › CORS configuration" classname="security.spec.js" time="1.682">
+</testcase>
+<testcase name="Security Tests › Content Security Policy violations" classname="security.spec.js" time="3.226">
+</testcase>
+</testsuite>
+<testsuite name="home.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="Microsoft Edge" tests="13" failures="0" skipped="0" time="20.407" errors="0">
+<testcase name="Home Page › has correct title" classname="home.spec.js" time="1.264">
+</testcase>
+<testcase name="Home Page › has hero section" classname="home.spec.js" time="1.357">
+</testcase>
+<testcase name="Home Page › has navigation" classname="home.spec.js" time="1.615">
+</testcase>
+<testcase name="Home Page › has steps section" classname="home.spec.js" time="1.601">
+</testcase>
+<testcase name="Home Page › has pricing section" classname="home.spec.js" time="1.158">
+</testcase>
+<testcase name="Home Page › has FAQ section" classname="home.spec.js" time="1.116">
+</testcase>
+<testcase name="Home Page › has footer" classname="home.spec.js" time="1.481">
+</testcase>
+<testcase name="Home Page › language switcher works" classname="home.spec.js" time="1.188">
+</testcase>
+<testcase name="Home Page › chat input validation" classname="home.spec.js" time="1.304">
+</testcase>
+<testcase name="Home Page › navigation links work" classname="home.spec.js" time="2.285">
+</testcase>
+<testcase name="Home Page › responsive design" classname="home.spec.js" time="3.08">
+</testcase>
+<testcase name="Home Page › accessibility" classname="home.spec.js" time="1.668">
+</testcase>
+<testcase name="Home Page › performance metrics" classname="home.spec.js" time="1.29">
+</testcase>
+</testsuite>
+<testsuite name="security.spec.js" timestamp="2026-04-19T01:28:42.121Z" hostname="Microsoft Edge" tests="11" failures="0" skipped="0" time="48.832" errors="0">
+<testcase name="Security Tests › CSP headers are present" classname="security.spec.js" time="1.417">
+</testcase>
+<testcase name="Security Tests › XSS protection" classname="security.spec.js" time="9.964">
+</testcase>
+<testcase name="Security Tests › SQL injection protection" classname="security.spec.js" time="6.49">
+</testcase>
+<testcase name="Security Tests › CSRF protection" classname="security.spec.js" time="1.437">
+</testcase>
+<testcase name="Security Tests › Clickjacking protection" classname="security.spec.js" time="1.583">
+</testcase>
+<testcase name="Security Tests › Rate limiting simulation" classname="security.spec.js" time="18.087">
+</testcase>
+<testcase name="Security Tests › Secure cookies" classname="security.spec.js" time="1.412">
+</testcase>
+<testcase name="Security Tests › Information disclosure" classname="security.spec.js" time="3.246">
+</testcase>
+<testcase name="Security Tests › HTTP security headers" classname="security.spec.js" time="1.423">
+</testcase>
+<testcase name="Security Tests › CORS configuration" classname="security.spec.js" time="1.247">
+</testcase>
+<testcase name="Security Tests › Content Security Policy violations" classname="security.spec.js" time="2.526">
+</testcase>
+</testsuite>
+</testsuites>
