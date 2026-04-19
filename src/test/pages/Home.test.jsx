@@ -37,12 +37,16 @@ describe('Home Page', () => {
 
   it('renders examples section', () => {
     renderHome();
-    expect(screen.getByText(/Examples of AI recruiters matching human talent/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Examples of AI recruiters matching human talent/i)
+    ).toBeInTheDocument();
   });
 
   it('renders pricing section', () => {
     renderHome();
-    expect(screen.getByText(/Plans built for solo builders and full operating teams/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Plans built for solo builders and full operating teams/i)
+    ).toBeInTheDocument();
   });
 
   it('renders FAQ section', () => {

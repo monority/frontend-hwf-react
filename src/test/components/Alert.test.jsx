@@ -15,7 +15,7 @@ describe('Alert Component', () => {
       info: 'bg-blue-50',
       success: 'bg-green-50',
       warning: 'bg-yellow-50',
-      error: 'bg-red-50'
+      error: 'bg-red-50',
     };
 
     variants.forEach(variant => {
