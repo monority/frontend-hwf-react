@@ -159,7 +159,7 @@ jobs:
         run: npm run test:coverage
       
       - name: Run security tests
-        run: npm test -- src/test/security.test.js src/test/integration/security.test.js
+        run: npm run test:security
       
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v4
@@ -199,16 +199,15 @@ jobs:
           path: dist/
           retention-days: 7
       
-      - name: Build backend
+      - name: Setup backend dependencies
         run: |
           cd backend
           npm install --legacy-peer-deps --no-audit
-          npm run build
       
       - name: Upload backend artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: backend-build
+          name: backend
           path: backend/
           retention-days: 7
 
