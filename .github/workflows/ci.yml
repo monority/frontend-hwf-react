@@ -327,6 +327,7 @@ jobs:
       - name: Notify Slack on success
         uses: 8398a7/action-slack@v3
         if: success()
+        continue-on-error: true
         with:
           status: success
           text: 'Production deployment successful! :rocket:'
