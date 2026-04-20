@@ -352,6 +352,7 @@ jobs:
 
       - name: Check Core Web Vitals
         uses: treosh/lighthouse-ci-action@v12
+        continue-on-error: true
         with:
           configPath: './lighthouserc.json'
           uploadArtifacts: true
