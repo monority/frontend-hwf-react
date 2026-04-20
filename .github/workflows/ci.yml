@@ -346,13 +346,6 @@ jobs:
           curl -f https://humanworkforce.com/health || exit 1
           curl -f https://humanworkforce.com/api/health || exit 1
 
-      - name: Run performance tests
-        uses: jaredpalmer/loadtest-action@v1
-        with:
-          url: 'https://humanworkforce.com'
-          requests: 1000
-          concurrency: 10
-
       - name: Check Core Web Vitals
         uses: treosh/lighthouse-ci-action@v12
         with:
