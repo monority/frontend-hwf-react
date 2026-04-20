@@ -16,18 +16,32 @@ const HEALTH_CHECKS = [
         timeout: 5000
     },
     {
-        name: 'Backend API',
-        url: process.env.BACKEND_URL || 'http://localhost:3001/health',
+        name: 'Production URL',
+        url: 'https://humanworkforce.com',
+        method: 'GET',
+        expectedStatus: 200,
+        timeout: 10000
+    },
+    {
+        name: 'Robots.txt',
+        url: 'https://humanworkforce.com/robots.txt',
         method: 'GET',
         expectedStatus: 200,
         timeout: 5000
     },
     {
-        name: 'Database',
-        url: process.env.DATABASE_URL,
-        method: 'CONNECT',
-        expectedStatus: null, // Custom check for database
-        timeout: 10000
+        name: 'Sitemap.xml',
+        url: 'https://humanworkforce.com/sitemap.xml',
+        method: 'GET',
+        expectedStatus: 200,
+        timeout: 5000
+    },
+    {
+        name: 'Security.txt',
+        url: 'https://humanworkforce.com/.well-known/security.txt',
+        method: 'GET',
+        expectedStatus: 200,
+        timeout: 5000
     }
 ];
 

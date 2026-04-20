@@ -189,8 +189,30 @@ const Hero = () => {
 
   return (
     <section id="hero" aria-labelledby="hero-title">
+      {/* Background elements */}
+      <div className="hero__grid" />
+      <div className="hero__orbs">
+        {[...Array(5)].map((_, i) => (
+          <div
+            key={i}
+            className="hero__orb"
+            style={{
+              '--delay': `${i * 0.5}s`,
+              '--size': `${20 + i * 8}px`,
+              '--opacity': 0.1 + i * 0.05,
+            }}
+          />
+        ))}
+      </div>
+
       <div className="container hero__container">
         <div className="hero__content">
+          {/* Badge */}
+          <div className="hero__badge">
+            <span className="hero__badge-text">{t('hero.assistantBadge')}</span>
+            <div className="hero__badge-pulse" />
+          </div>
+
           <div className="element">
             <h1 id="hero-title" className="hero__title">
               {t('hero.title')}

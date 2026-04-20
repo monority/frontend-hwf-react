@@ -1,73 +1,195 @@
 # HumanWorkForce - AI-Powered Recruitment Platform
 
+![Node Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)
+![React Version](https://img.shields.io/badge/react-19.2.0-blue)
+![License](https://img.shields.io/badge/license-Private-red)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-success)
+
 A modern React application for exploring and presenting AI-driven recruitment solutions with a fast, lightweight interface.
 
 ## Features
 
-- Multi-language support (English/French)
+- Multi-language support (English/French) with hreflang tags
 - Responsive design with dark mode
 - AI-powered chat for recruitment assistance
-- SEO optimized with dynamic meta tags
+- SEO optimized with dynamic meta tags, robots.txt, sitemap.xml
 - Code splitting for optimal performance
-- Secure API proxy backend
+- Security-first approach with CSP, HSTS, and security headers
+- Comprehensive monitoring with Sentry and health checks
 
 ## Tech Stack
 
 - **Frontend**: React 19, Vite 7, React Router 7, i18next, Lenis, Motion, React Helmet Async
-- **Backend**: Node.js, Express.js (proxy for OpenAI API)
-- **Security**: No vulnerabilities (audited)
-- **Performance**: Lazy loading, code splitting, optimized bundles
+- **Security**: CSP, HSTS, security headers, Sentry monitoring
+- **Performance**: Lazy loading, code splitting, optimized bundles, Lighthouse CI
+- **Testing**: Vitest, Playwright (E2E), security tests
+- **CI/CD**: GitHub Actions with security scans, automated testing, Vercel deployment
 
 ## Setup
+
+### Prerequisites
+
+- Node.js >= 20.0.0
+- npm >= 10
 
 ### Frontend
 
 ```bash
 npm install
-npm run dev          # Development server
+npm run dev          # Development server on http://localhost:5173
 npm run build        # Production build
 npm run preview      # Preview production build
-npm run lint         # Lint code
+npm run lint         # Lint code with ESLint
+npm run format       # Format code with Prettier
+npm run type-check   # TypeScript type checking
 ```
 
-### Backend (for AI features)
+### Testing
 
 ```bash
-cd backend
-npm install
-# Add your OpenAI API key to backend/.env
-npm run dev          # Start proxy server on port 3001
+npm run test                 # Run unit tests
+npm run test:coverage        # Run tests with coverage
+npm run test:ui              # Run tests with UI
+npm run test:e2e             # Run E2E tests with Playwright
+npm run test:e2e:ui          # Run E2E tests with UI
+npm run test:security        # Run security tests
 ```
 
-## Security Notes
+### Security & Monitoring
 
-- OpenAI API key is now securely proxied through the backend
-- No client-side key exposure
-- All dependencies audited and vulnerabilities fixed
+```bash
+npm run security:audit       # Run npm audit
+npm run security:scan        # Run Trivy security scan
+npm run monitor:health       # Run health checks
+```
+
+### Analysis
+
+```bash
+npm run analyze              # Analyze bundle size
+```
+
+### CI/CD
+
+```bash
+npm run ci:full              # Run full CI pipeline locally
+```
+
+## Environment Variables
+
+Create a `.env` file in the root directory:
+
+```env
+VITE_OPENAI_API_KEY=sk-...              # OpenAI API key (optional)
+VITE_USE_MOCK_AI=true                   # Use mocked AI responses
+SENTRY_DSN=https://...                   # Sentry DSN for error tracking
+```
+
+**Security Note**: The OpenAI API key is currently configured client-side for development. For production, implement a backend proxy to avoid exposing the key.
+
+## Security
+
+### Security Headers
+
+The application implements comprehensive security headers:
+
+- **Content-Security-Policy**: Restricts sources for scripts, styles, images
+- **Strict-Transport-Security**: Enforces HTTPS (max-age 31536000)
+- **X-Content-Type-Options**: Prevents MIME sniffing
+- **X-Frame-Options**: Prevents clickjacking
+- **Referrer-Policy**: Controls referrer information
+- **Permissions-Policy**: Restricts browser features
+
+### Security Practices
+
+- Regular dependency audits with npm audit
+- Automated vulnerability scanning with Trivy
+- OWASP Dependency Check in CI/CD
+- Sentry error tracking with sensitive data filtering
+- Security.txt disclosure policy at `/.well-known/security.txt`
+
+### Monitoring
+
+- **Sentry**: Error tracking and performance monitoring
+  - Browser tracing and replay
+  - Sensitive data filtering
+  - Custom error filtering
+- **Health Checks**: Automated monitoring of critical endpoints
+  - Frontend availability
+  - SEO files (robots.txt, sitemap.xml)
+  - Security files (security.txt)
+
+## SEO
+
+### SEO Features
+
+- **Meta Tags**: Complete Open Graph and Twitter Card support
+- **Structured Data**: Schema.org markup for WebSite and Organization
+- **Hreflang**: Multi-language support with proper hreflang tags
+- **Sitemap**: Dynamic sitemap.xml with all pages
+- **Robots.txt**: Configured for proper crawling
+- **Canonical URLs**: Prevents duplicate content issues
+
+### Performance
+
+- **Lighthouse CI**: Automated performance testing
+  - Performance score target: 90%
+  - Accessibility score target: 95%
+  - Best Practices score target: 95%
+  - SEO score target: 95%
+- **Core Web Vitals**: FCP < 2s, LCP < 2.5s, CLS < 0.1
+- **Code Splitting**: Optimized bundle loading
+- **Asset Caching**: Long-term caching for static assets
 
 ## Project Structure
 
 ```
 src/
-	assets/                         global styles and assets
-	cfg/                            app configuration, hooks, API utilities
-	data/                           data and auth modules
-	display/
-		components/
-			ui/
-				display/                  layout components
-				element/                  visual elements
-			utils/                      utility components
-		pages/                        application pages
-	locales/                        i18n translations
-backend/                         Express.js proxy server
-```
-	locales/                        translation files
+├── assets/                    # Global styles and assets
+│   ├── components/            # Shared components
+│   ├── pages/                 # Page-specific assets
+│   ├── _reset.css            # CSS reset
+│   └── main.css              # Main styles
+├── cfg/                       # App configuration
+│   ├── openai.js             # OpenAI API configuration
+│   └── useLenis.jsx          # Lenis smooth scroll hook
+├── components/                # React components
+│   ├── ErrorBoundary.jsx     # Error boundary component
+│   └── ErrorBoundary.css     # Error boundary styles
+├── data/                      # Data and auth modules
+│   └── auth/                 # Authentication logic
+├── display/                   # Display components
+│   ├── components/
+│   │   ├── ui/              # UI components
+│   │   │   ├── display/     # Layout components
+│   │   │   └── element/     # Visual elements
+│   │   └── utils/          # Utility components
+│   │       └── base/        # Base primitives
+│   └── pages/               # Application pages
+├── locales/                   # i18n translations
+│   ├── en/                  # English translations
+│   └── fr/                  # French translations
+├── App.jsx                    # Main App component
+├── Main.jsx                   # Application entry point
+├── Root.jsx                   # Root component with providers
+└── i18n.jsx                   # i18next configuration
+
+scripts/                       # Utility scripts
+└── health-check.js           # Health check monitoring
+
+public/                        # Static assets
+├── .well-known/
+│   └── security.txt          # Security disclosure policy
+├── robots.txt                 # SEO robots configuration
+├── sitemap.xml               # SEO sitemap
+├── favicon.ico               # Favicon
+├── site.webmanifest          # PWA manifest
+└── ...                       # Other static assets
 ```
 
 ## Current Components
 
-Base primitives in `src/display/components/utils/base/`:
+### Base Primitives (`src/display/components/utils/base/`)
 
 - Button
 - Form
@@ -77,7 +199,7 @@ Base primitives in `src/display/components/utils/base/`:
 - Search
 - Select
 
-UI components in `src/display/components/ui/`:
+### UI Components (`src/display/components/ui/`)
 
 - Header
 - Footer
@@ -85,43 +207,77 @@ UI components in `src/display/components/ui/`:
 - DisplayMode
 - Card
 
-## Current Architecture
+## Architecture
 
 The project is organized in layers:
 
-- base primitives for common UI behavior
-- display components that compose primitives into more complete interface pieces
-- page-level examples for checking component integration in a real layout
+1. **Base primitives**: Common UI behavior and styling
+2. **Display components**: Compose primitives into complete interface pieces
+3. **Page-level components**: Real layout integration examples
 
-This is useful early on because it lets you validate styling, accessibility, translations, and composition before extracting a formal package.
+This layered approach validates styling, accessibility, translations, and composition before extracting formal packages.
 
 ## Internationalization
 
-Language support is already wired through i18next with English and French locales:
+Language support via i18next with English and French:
 
 - `src/locales/en/common.json`
 - `src/locales/fr/common.json`
 
-The `LanguageSwitcher` component updates the active language and persists the selection in local storage.
+The `LanguageSwitcher` component:
+- Updates active language
+- Persists selection in local storage
+- Supports hreflang for SEO
+
+## Deployment
+
+### Vercel
+
+The project is configured for Vercel deployment:
+
+- Automatic deployments on push to main
+- Preview deployments for pull requests
+- Security headers configured in vercel.json
+- SPA routing with rewrites to index.html
+
+### Environment Variables (Vercel)
+
+Set these in Vercel project settings:
+
+- `VITE_OPENAI_API_KEY`
+- `VITE_USE_MOCK_AI`
+- `SENTRY_DSN`
+
+## CI/CD Pipeline
+
+GitHub Actions workflow includes:
+
+1. **Security Scan**: Trivy, npm audit, OWASP Dependency Check
+2. **Lint & Format**: ESLint, TypeScript, Prettier
+3. **Testing**: Unit tests, security tests, E2E tests
+4. **Build**: Production build with bundle analysis
+5. **Deployment**: Vercel preview/production
+6. **Monitoring**: Health checks, Lighthouse CI
 
 ## Current Status
 
-This repository is not yet a published component package. Right now it is best understood as:
+This repository is a component development environment and UI playground. It serves as:
 
-- a component development environment
-- a UI playground for testing composition
-- a starting point for a future design system or internal component library
+- A component development environment
+- A UI playground for testing composition
+- A starting point for a future design system or internal component library
 
 ## Recommended Next Steps
 
-To turn this into a real library, the next high-value improvements are:
+To evolve into a production-ready library:
 
-1. Create a clear export surface with barrel files so components can be imported consistently.
-2. Standardize component APIs, naming, and styling conventions across base and UI layers.
-3. Add documentation examples for each component, either in markdown pages or a tool like Storybook.
-4. Add tests for rendering, interaction, and accessibility-critical behavior.
-5. Decide whether this repo will remain an app playground or become a distributable package.
+1. **Export Surface**: Create barrel files for consistent imports
+2. **Standardization**: Unify component APIs, naming, and styling
+3. **Documentation**: Add examples via Storybook or markdown
+4. **Testing**: Increase test coverage for critical behaviors
+5. **Decision**: Choose between app playground or distributable package
+6. **Backend**: Implement backend proxy for OpenAI API (optional)
 
-## Notes
+## License
 
-The existing home page and routing setup can continue to serve as a showcase area while the component library matures. That is a practical setup during early development because it keeps implementation and visual validation in the same repo.
+Private project - HumanWorkForce

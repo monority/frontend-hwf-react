@@ -25,6 +25,7 @@ export default defineConfig({
   },
   build: {
     target: 'es2020',
+    sourcemap: false,
     rollupOptions: {
       output: {
         manualChunks: {
@@ -33,6 +34,9 @@ export default defineConfig({
           'vendor-motion': ['motion', 'lenis'],
           'vendor-helmet': ['react-helmet-async'],
         },
+        chunkFileNames: 'assets/js/[name]-[hash].js',
+        entryFileNames: 'assets/js/[name]-[hash].js',
+        assetFileNames: 'assets/[ext]/[name]-[hash].[ext]',
       },
     },
     minify: 'terser',
@@ -40,12 +44,31 @@ export default defineConfig({
       compress: {
         drop_console: true,
         drop_debugger: true,
-        pure_funcs: ['console.info', 'console.debug', 'console.warn']
-      }
+        pure_funcs: ['console.info', 'console.debug', 'console.warn'],
+        dead_code: true,
+        conditionals: true,
+        evaluate: true,
+        booleans: true,
+        loops: true,
+        unused: true,
+        hoist_funs: true,
+        keep_fargs: false,
+        hoist_vars: false,
+        if_return: true,
+        join_vars: true,
+        side_effects: true,
+      },
+      mangle: {
+        safari10: true,
+      },
+      format: {
+        comments: false,
+      },
     },
     cssMinify: true,
     reportCompressedSize: false,
-    chunkSizeWarningLimit: 1000
+    chunkSizeWarningLimit: 1000,
+    maxParallelFileOps: 8,
   },
   server: {
     headers: {
@@ -54,7 +77,8 @@ export default defineConfig({
       'Referrer-Policy': 'strict-origin-when-cross-origin',
       'X-XSS-Protection': '1; mode=block',
       'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
-      'Content-Security-Policy': "default-src 'self'; script-src 'self' 'unsafe-inline' https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' http://localhost:3001 https://api.openai.com; frame-src 'none'; object-src 'none'"
+      'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload',
+      'Content-Security-Policy': "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://api.openai.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
     }
   }
 })

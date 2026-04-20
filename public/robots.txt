@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Update with your production domain if needed
-Sitemap: https://humanworkforce.app/sitemap.xml
+Sitemap: https://humanworkforce.com/sitemap.xml

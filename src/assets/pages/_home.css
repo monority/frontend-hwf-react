@@ -1,15 +1,72 @@
 #hero {
   position: relative;
   overflow: hidden;
+  margin-top: 8rem;
 
-  .hero__topo {
+  .hero__grid {
     position: absolute;
     inset: 0;
-    width: 100%;
-    height: 100%;
-    color: var(--accent);
+    background-image:
+      linear-gradient(
+        to right,
+        color-mix(in oklch, var(--highlight) 5%, transparent) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        to bottom,
+        color-mix(in oklch, var(--highlight) 5%, transparent) 1px,
+        transparent 1px
+      );
+    background-size: 40px 40px;
+    mask-image: radial-gradient(circle at center, black 30%, transparent 70%);
+    opacity: 0.1;
     pointer-events: none;
-    user-select: none;
+  }
+
+  .hero__orbs {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .hero__orb {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(
+      circle,
+      color-mix(in oklch, var(--accent) 30%, transparent) 0%,
+      transparent 70%
+    );
+    animation: heroOrbFloat 20s infinite ease-in-out;
+    animation-delay: var(--delay);
+    width: var(--size);
+    height: var(--size);
+    opacity: var(--opacity);
+
+    &:nth-child(1) {
+      top: 20%;
+      left: 10%;
+    }
+
+    &:nth-child(2) {
+      top: 40%;
+      right: 15%;
+    }
+
+    &:nth-child(3) {
+      bottom: 30%;
+      left: 20%;
+    }
+
+    &:nth-child(4) {
+      top: 60%;
+      right: 25%;
+    }
+
+    &:nth-child(5) {
+      bottom: 20%;
+      right: 10%;
+    }
   }
 
   .hero__container {
@@ -20,6 +77,37 @@
     justify-content: center;
     flex-direction: column;
     gap: calc(var(--space-unit) * 12);
+  }
+
+  .hero__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--space-unit) * 2);
+    padding: calc(var(--space-unit) * 1.2) calc(var(--space-unit) * 2.5);
+    border-radius: 999px;
+    border: 1px solid color-mix(in oklch, var(--accent) 30%, transparent);
+    background: color-mix(in oklch, var(--accent) 10%, transparent);
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: calc(var(--space-unit) * 2);
+
+    .hero__badge-text {
+      color: color-mix(in oklch, var(--accent) 90%, var(--highlight));
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .hero__badge-pulse {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: color-mix(in oklch, var(--accent) 20%, transparent);
+      animation: heroPulse 2s infinite;
+      z-index: -1;
+    }
   }
 
   .hero__content {
@@ -37,11 +125,30 @@
 
   .hero__prompt {
     width: min(100%, 58rem);
-    padding: clamp(1rem, 3vw, 1.35rem);
-    border: 1px solid color-mix(in oklch, var(--highlight) 10%, transparent);
-    border-radius: calc(var(--radius-unit) * 6);
-    background: color-mix(in oklch, var(--primary) 92%, black);
-    box-shadow: 0 4px 28px color-mix(in oklch, black 36%, transparent);
+    padding: clamp(1.5rem, 3vw, 2rem);
+    border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
+    border-radius: calc(var(--radius-unit) * 8);
+    background:
+      radial-gradient(
+        circle at top right,
+        color-mix(in oklch, var(--accent) 8%, transparent),
+        transparent 40%
+      ),
+      color-mix(in oklch, var(--primary) 94%, black);
+    box-shadow:
+      0 8px 32px color-mix(in oklch, black 40%, transparent),
+      0 0 0 1px color-mix(in oklch, var(--accent) 8%, transparent) inset;
+    backdrop-filter: blur(10px);
+    transition:
+      border-color 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+
+  .hero__prompt:hover {
+    border-color: color-mix(in oklch, var(--accent) 25%, transparent);
+    box-shadow:
+      0 12px 40px color-mix(in oklch, black 45%, transparent),
+      0 0 0 1px color-mix(in oklch, var(--accent) 15%, transparent) inset;
   }
 
   .hero__chat-log {
@@ -71,8 +178,13 @@
 
   .hero__chat-line--user {
     align-self: flex-end;
-    background-color: color-mix(in oklch, var(--accent) 20%, var(--primary));
+    background: linear-gradient(
+      135deg,
+      color-mix(in oklch, var(--accent) 25%, var(--primary)),
+      color-mix(in oklch, var(--accent) 15%, var(--primary))
+    );
     border-radius: 1.2rem 1.2rem 0.3rem 1.2rem;
+    box-shadow: 0 2px 8px color-mix(in oklch, var(--accent) 15%, transparent);
   }
 
   .hero__chat-line--error {
@@ -116,13 +228,17 @@
     border-radius: calc(var(--radius-unit) * 5);
     background-color: color-mix(in oklch, var(--highlight) 4%, transparent);
     transition:
-      border-color 0.2s ease,
-      box-shadow 0.2s ease;
+      border-color 0.3s ease,
+      box-shadow 0.3s ease,
+      background-color 0.3s ease;
   }
 
   .hero__input-wrap:focus-within {
     border-color: color-mix(in oklch, var(--accent) 50%, transparent);
-    box-shadow: 0 0 0 0.2rem color-mix(in oklch, var(--accent) 12%, transparent);
+    background-color: color-mix(in oklch, var(--highlight) 6%, transparent);
+    box-shadow:
+      0 0 0 0.2rem color-mix(in oklch, var(--accent) 12%, transparent),
+      0 4px 12px color-mix(in oklch, var(--accent) 8%, transparent);
   }
 
   .hero__input-field {
@@ -148,10 +264,14 @@
 
   .hero__send-btn {
     flex-shrink: 0;
-    width: 2.4rem;
-    height: 2.4rem;
+    width: 2.6rem;
+    height: 2.6rem;
     border-radius: 50%;
-    background-color: var(--accent);
+    background: linear-gradient(
+      135deg,
+      var(--accent),
+      color-mix(in oklch, var(--accent) 80%, var(--success))
+    );
     border: none;
     color: white;
     cursor: pointer;
@@ -160,7 +280,10 @@
     justify-content: center;
     transition:
       background-color 0.2s ease,
-      opacity 0.2s ease;
+      opacity 0.2s ease,
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+    box-shadow: 0 2px 8px color-mix(in oklch, var(--accent) 25%, transparent);
   }
 
   .hero__send-btn svg {
@@ -174,7 +297,8 @@
   }
 
   .hero__send-btn:hover:not(:disabled) {
-    background-color: color-mix(in oklch, var(--accent) 80%, black);
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px color-mix(in oklch, var(--accent) 35%, transparent);
   }
 
   .hero__send-spinner {
@@ -205,9 +329,24 @@
       border-color 0.2s ease;
   }
 
+  .hero__suggestion {
+    padding: 0.38rem 0.68rem;
+    border-radius: 999px;
+    border: 1px solid color-mix(in oklch, var(--highlight) 14%, transparent);
+    background-color: color-mix(in oklch, var(--highlight) 4%, transparent);
+    color: color-mix(in oklch, var(--highlight) 78%, var(--primary));
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      transform 0.2s ease;
+  }
+
   .hero__suggestion:hover {
     background-color: color-mix(in oklch, var(--accent) 12%, transparent);
     border-color: color-mix(in oklch, var(--accent) 34%, transparent);
+    transform: translateY(-1px);
   }
 
   .hero__prompt-note {
@@ -272,6 +411,38 @@
 @keyframes heroSpinnerRotate {
   to {
     transform: rotate(360deg);
+  }
+}
+
+@keyframes heroOrbFloat {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  25% {
+    transform: translate(20px, -20px) scale(1.1);
+  }
+
+  50% {
+    transform: translate(-10px, 20px) scale(0.9);
+  }
+
+  75% {
+    transform: translate(-20px, -10px) scale(1.05);
+  }
+}
+
+@keyframes heroPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(1.05);
   }
 }
 

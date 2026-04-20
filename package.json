@@ -27,6 +27,7 @@
     "security:audit": "npm audit --audit-level=high",
     "security:scan": "trivy fs .",
     "monitor:health": "node scripts/health-check.js",
+    "seo:sitemap": "node scripts/generate-sitemap.js",
     "ci:full": "npm run lint && npm run type-check && npm run test:coverage && npm run test:e2e && npm run build"
   },
   "dependencies": {
