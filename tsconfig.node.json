@@ -8,7 +8,9 @@
     "strict": true
   },
   "include": [
-    "./vite.config.js"
+    "./vite.config.js",
+    "./vitest.config.js",
+    "./playwright.config.js"
   ],
   "exclude": [
     "node_modules"
