@@ -15,7 +15,7 @@ Sentry.init({
     tracesSampleRate: process.env.NODE_ENV === 'production' ? 0.1 : 1.0,
     replaysSessionSampleRate: 0.1,
     replaysOnErrorSampleRate: 1.0,
-    beforeSend(event, hint) {
+    beforeSend(event) {
         // Filter out sensitive data
         if (event.request) {
             // Remove sensitive headers
