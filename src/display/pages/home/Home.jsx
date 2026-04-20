@@ -8,14 +8,14 @@ import Powered from './Powered';
 
 const Home = () => {
   return (
-    <>
+    <main role="main">
       <HeroModern />
       <Examples />
       <Steps />
       <Pricing />
       <Faq />
       <Powered />
-    </>
+    </main>
   );
 };
 
