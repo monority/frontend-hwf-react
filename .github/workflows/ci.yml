@@ -44,8 +44,6 @@ jobs:
           echo "npm version: $(npm --version)"
           echo "Checking package-lock.json..."
           ls -la package-lock.json || echo "No package-lock.json in root"
-          echo "Checking backend/package-lock.json..."
-          ls -la backend/package-lock.json || echo "No package-lock.json in backend"
 
       - name: Clean npm cache (optional)
         run: npm cache clean --force
@@ -54,8 +52,6 @@ jobs:
         run: |
           echo "Installing dependencies in root directory..."
           npm install --legacy-peer-deps --no-audit
-          echo "Installing dependencies in backend directory..."
-          cd backend && npm install --legacy-peer-deps --no-audit
 
       - name: Run Trivy vulnerability scanner
         uses: aquasecurity/trivy-action@master
@@ -197,18 +193,6 @@ jobs:
         with:
           name: production-build
           path: dist/
-          retention-days: 7
-
-      - name: Setup backend dependencies
-        run: |
-          cd backend
-          npm install --legacy-peer-deps --no-audit
-
-      - name: Upload backend artifacts
-        uses: actions/upload-artifact@v4
-        with:
-          name: backend
-          path: backend/
           retention-days: 7
 
   e2e-tests:
