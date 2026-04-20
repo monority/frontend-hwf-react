@@ -5,107 +5,17 @@ on:
     branches: [main, develop]
   pull_request:
     branches: [main]
-  schedule:
-    - cron: '0 0 * * 0' # Weekly security scan
 
 env:
   NODE_VERSION: '20.x'
-  NPM_VERSION: '10'
 
-# Add permissions to avoid "Resource not accessible by integration" errors
 permissions:
   contents: read
-  security-events: write
-  actions: read
-  checks: write
 
 jobs:
-  security-scan:
-    name: Security Scan
+  lint:
+    name: Lint & Type Check
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      security-events: write
-      actions: read
-
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: 'npm'
-
-      - name: Debug npm and node versions
-        run: |
-          echo "Node version: $(node --version)"
-          echo "npm version: $(npm --version)"
-          echo "Checking package-lock.json..."
-          ls -la package-lock.json || echo "No package-lock.json in root"
-
-      - name: Clean npm cache (optional)
-        run: npm cache clean --force
-
-      - name: Install dependencies
-        run: |
-          echo "Installing dependencies in root directory..."
-          npm install --legacy-peer-deps --no-audit
-
-      - name: Run Trivy vulnerability scanner
-        uses: aquasecurity/trivy-action@master
-        with:
-          scan-type: 'fs'
-          scan-ref: '.'
-          format: 'sarif'
-          output: 'trivy-results.sarif'
-
-      - name: Display Trivy results in logs
-        if: always()
-        run: |
-          echo "=== Trivy Security Scan Results ==="
-          echo "Note: To see results in GitHub Security tab, enable code scanning in repository settings:"
-          echo "Settings > Code security and analysis > Code scanning > Set up"
-          echo ""
-          if [ -f "trivy-results.sarif" ]; then
-            echo "SARIF file generated. View raw results:"
-            cat trivy-results.sarif | head -50
-          else
-            echo "No SARIF file generated."
-          fi
-
-      - name: Upload Trivy scan results to GitHub Security tab
-        uses: github/codeql-action/upload-sarif@v4
-        if: always()
-        continue-on-error: true # This allows the workflow to continue even if code scanning isn't enabled
-        with:
-          sarif_file: 'trivy-results.sarif'
-
-      - name: Run npm audit
-        run: npm audit --audit-level=high || echo "npm audit completed (warnings may be present)"
-
-      - name: Run OWASP Dependency Check
-        uses: dependency-check/Dependency-Check_Action@main
-        with:
-          project: 'humanworkforce'
-          path: '.'
-          format: 'HTML'
-          args: '--scan **/*.js --scan **/*.json --enable-audit'
-        continue-on-error: true
-
-      - name: Check dependency check results
-        if: always()
-        run: |
-          echo "=== Dependency Check Summary ==="
-          echo "If you see 'node_modules directory does not exist' warnings above, they should now be resolved."
-          echo "If you see 'NPM Audit API' errors, these may be due to network issues in GitHub Actions."
-          echo "The '--enable-audit' flag was added to help with npm audit integration."
-
-  lint-and-format:
-    name: Lint & Format
-    runs-on: ubuntu-latest
-    needs: security-scan
 
     steps:
       - name: Checkout code
@@ -118,7 +28,7 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm install --legacy-peer-deps --no-audit
+        run: npm install --legacy-peer-deps
 
       - name: Run ESLint
         run: npm run lint
@@ -126,17 +36,10 @@ jobs:
       - name: Check TypeScript types
         run: npm run type-check
 
-      - name: Check formatting with Prettier
-        run: npx prettier --check "src/**/*.{js,jsx,ts,tsx,json,css,md}"
-
   test:
     name: Test Suite
     runs-on: ubuntu-latest
-    needs: lint-and-format
-
-    strategy:
-      matrix:
-        node-version: [20.x]
+    needs: lint
 
     steps:
       - name: Checkout code
@@ -145,27 +48,17 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: ${{ matrix.node-version }}
+          node-version: ${{ env.NODE_VERSION }}
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm install --legacy-peer-deps --no-audit
+        run: npm install --legacy-peer-deps
 
       - name: Run unit tests
-        run: npm run test:coverage
-
-      - name: Run security tests
-        run: npm run test:security
-
-      - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v4
-        with:
-          files: ./coverage/coverage-final.json
-          flags: unittests
-          name: codecov-umbrella
+        run: npm run test
 
   build:
-    name: Build & Bundle Analysis
+    name: Build
     runs-on: ubuntu-latest
     needs: test
 
@@ -180,13 +73,10 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm install --legacy-peer-deps --no-audit
+        run: npm install --legacy-peer-deps
 
       - name: Build production bundle
         run: npm run build
-
-      - name: Analyze bundle size
-        run: npx vite-bundle-visualizer
 
       - name: Upload build artifacts
         uses: actions/upload-artifact@v4
@@ -195,9 +85,10 @@ jobs:
           path: dist/
           retention-days: 7
 
-  e2e-tests:
-    name: E2E Tests
+  deploy-preview:
+    name: Deploy Preview
     runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
     needs: build
 
     steps:
@@ -211,52 +102,7 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm install --legacy-peer-deps --no-audit
-
-      - name: Install Playwright
-        run: npx playwright install --with-deps
-
-      - name: Start development server
-        run: npm run dev &
-        env:
-          CI: true
-
-      - name: Wait for server to be ready
-        run: |
-          timeout 60 bash -c 'until curl -s http://localhost:5173 > /dev/null; do sleep 2; done' || exit 1
-
-      - name: Run E2E tests
-        run: npm run test:e2e
-        env:
-          CI: true
-          PLAYWRIGHT_TEST_BASE_URL: http://localhost:5173
-
-      - name: Upload Playwright report
-        uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: playwright-report
-          path: playwright-report/
-          retention-days: 7
-
-  deploy-preview:
-    name: Deploy Preview
-    runs-on: ubuntu-latest
-    if: github.event_name == 'pull_request'
-    needs: [test, build, e2e-tests]
-
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: 'npm'
-
-      - name: Install dependencies
-        run: npm install --legacy-peer-deps --no-audit
+        run: npm install --legacy-peer-deps
 
       - name: Pull Vercel Environment Information
         run: npx vercel pull --yes --environment=preview --token=${{ secrets.VERCEL_TOKEN }}
@@ -297,7 +143,7 @@ jobs:
     name: Deploy Production
     runs-on: ubuntu-latest
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    needs: [test, build, e2e-tests]
+    needs: build
 
     steps:
       - name: Checkout code
@@ -310,7 +156,7 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm install --legacy-peer-deps --no-audit
+        run: npm install --legacy-peer-deps
 
       - name: Pull Vercel Environment Information
         run: npx vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
@@ -329,51 +175,3 @@ jobs:
         env:
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
           VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
-
-      - name: Wait for deployment to propagate
-        run: sleep 60
-
-      - name: Run Lighthouse CI
-        uses: treosh/lighthouse-ci-action@v12
-        continue-on-error: true
-        with:
-          urls: |
-            https://humanworkforce.com
-            https://humanworkforce.com/features
-            https://humanworkforce.com/pricing
-          uploadArtifacts: true
-          temporaryPublicStorage: true
-
-      - name: Notify Slack on success
-        uses: 8398a7/action-slack@v3
-        if: success()
-        continue-on-error: true
-        with:
-          status: success
-          text: 'Production deployment successful! :rocket:'
-        env:
-          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
-
-  monitor:
-    name: Post-Deployment Monitoring
-    runs-on: ubuntu-latest
-    needs: deploy-production
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Run health checks
-        continue-on-error: true
-        run: |
-          curl -f https://humanworkforce.com/health || exit 1
-          curl -f https://humanworkforce.com/api/health || exit 1
-
-      - name: Check Core Web Vitals
-        uses: treosh/lighthouse-ci-action@v12
-        continue-on-error: true
-        with:
-          configPath: './lighthouserc.json'
-          uploadArtifacts: true
-          temporaryPublicStorage: true

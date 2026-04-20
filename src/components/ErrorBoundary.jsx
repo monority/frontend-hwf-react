@@ -1,6 +1,5 @@
 /* eslint-disable */
 import React, { Component } from 'react';
-import { trackError } from '@/utils/monitoring';
 import Alert from '@components/utils/ui/Alert';
 import Button from '@components/utils/ui/Button';
 
@@ -19,13 +18,7 @@ class ErrorBoundary extends Component {
   }
 
   componentDidCatch(error, errorInfo) {
-    // Track error with monitoring
-    trackError(error, {
-      componentStack: errorInfo.componentStack,
-      timestamp: new Date().toISOString(),
-      url: typeof window !== 'undefined' ? window.location.href : 'server-side',
-    });
-
+    console.error('ErrorBoundary caught an error:', error, errorInfo);
     this.setState({ errorInfo });
 
     // Log to console in development
