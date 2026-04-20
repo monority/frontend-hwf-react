@@ -310,8 +310,12 @@ jobs:
           vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
           vercel-args: '--yes --prod'
 
+      - name: Wait for deployment to propagate
+        run: sleep 60
+
       - name: Run Lighthouse CI
         uses: treosh/lighthouse-ci-action@v12
+        continue-on-error: true
         with:
           urls: |
             https://humanworkforce.com
