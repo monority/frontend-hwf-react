@@ -3,6 +3,7 @@ import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Button from '../../components/utils/ui/Button';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const DemoPage = () => {
   const { t } = useTranslation();
@@ -34,7 +35,7 @@ const DemoPage = () => {
             aria-label={t('demoPage.tracksLabel')}
           >
             {demoTracks.map(track => (
-              <article key={track} role="listitem" className="extra-page__card">
+              <Card key={track} className="extra-page__card">
                 <h3 className="extra-page__card-title">{t(`demoPage.tracks.${track}.title`)}</h3>
                 <p className="extra-page__card-text">{t(`demoPage.tracks.${track}.text`)}</p>
                 <Button
@@ -51,7 +52,7 @@ const DemoPage = () => {
                 >
                   {t('demoPage.trackCta')}
                 </Button>
-              </article>
+              </Card>
             ))}
           </div>
         </div>

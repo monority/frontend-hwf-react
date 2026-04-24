@@ -3,6 +3,7 @@ import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Button from '../../components/utils/ui/Button';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const ContactPage = () => {
   const { t } = useTranslation();
@@ -153,7 +154,7 @@ const ContactPage = () => {
             aria-label={t('contactPage.channelsLabel')}
           >
             {channelKeys.map(key => (
-              <article key={key} role="listitem" className="contact-page__channel-card">
+              <Card key={key} className="contact-page__channel-card">
                 <h3 className="contact-page__channel-title">
                   {t(`contactPage.channels.${key}.title`)}
                 </h3>
@@ -163,7 +164,7 @@ const ContactPage = () => {
                 <p className="contact-page__channel-meta">
                   {t(`contactPage.channels.${key}.meta`)}
                 </p>
-              </article>
+              </Card>
             ))}
           </div>
         </div>

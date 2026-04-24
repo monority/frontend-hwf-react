@@ -1,6 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const LegalPage = () => {
   const { t } = useTranslation();
@@ -28,10 +29,10 @@ const LegalPage = () => {
             aria-label={t('legalPage.docsLabel')}
           >
             {['terms', 'privacy', 'cookies'].map(doc => (
-              <article key={doc} role="listitem" className="extra-page__card">
+              <Card key={doc} className="extra-page__card">
                 <h3 className="extra-page__card-title">{t(`legalPage.docs.${doc}.title`)}</h3>
                 <p className="extra-page__card-text">{t(`legalPage.docs.${doc}.text`)}</p>
-              </article>
+              </Card>
             ))}
           </div>
           <p className="extra-page__lead-text">{t('legalPage.updated')}</p>

@@ -1,6 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const SecurityPage = () => {
   const { t } = useTranslation();
@@ -28,12 +29,12 @@ const SecurityPage = () => {
             aria-label={t('securityPage.pillarsLabel')}
           >
             {['encryption', 'access', 'audit'].map(pillar => (
-              <article key={pillar} role="listitem" className="extra-page__card">
+              <Card key={pillar} className="extra-page__card">
                 <h3 className="extra-page__card-title">
                   {t(`securityPage.pillars.${pillar}.title`)}
                 </h3>
                 <p className="extra-page__card-text">{t(`securityPage.pillars.${pillar}.text`)}</p>
-              </article>
+              </Card>
             ))}
           </div>
         </div>

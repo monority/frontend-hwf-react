@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import Card from '../../components/ui/element/Card';
 
 const Faq = () => {
   const { t } = useTranslation();
@@ -40,15 +41,20 @@ const Faq = () => {
 
         <div className="faq__grid" role="list" aria-label={t('faq.listLabel')}>
           {items.map(item => (
-            <article key={item.id} role="listitem" className="faq__card">
-              <div className="faq__card-head">
-                <span className="faq__index" aria-hidden="true">
-                  {item.id}
-                </span>
-                <h3 className="faq__question">{item.question}</h3>
-              </div>
+            <Card
+              key={item.id}
+              className="faq__card"
+              header={
+                <div className="faq__card-head">
+                  <span className="faq__index" aria-hidden="true">
+                    {item.id}
+                  </span>
+                  <h3 className="faq__question">{item.question}</h3>
+                </div>
+              }
+            >
               <p className="faq__answer">{item.answer}</p>
-            </article>
+            </Card>
           ))}
         </div>
       </div>

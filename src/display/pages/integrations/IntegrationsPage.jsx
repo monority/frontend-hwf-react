@@ -1,6 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const IntegrationsPage = () => {
   const { t } = useTranslation();
@@ -29,14 +30,14 @@ const IntegrationsPage = () => {
             aria-label={t('integrationsPage.categoriesLabel')}
           >
             {categories.map(category => (
-              <article key={category} role="listitem" className="extra-page__card">
+              <Card key={category} className="extra-page__card">
                 <h3 className="extra-page__card-title">
                   {t(`integrationsPage.categories.${category}.title`)}
                 </h3>
                 <p className="extra-page__card-text">
                   {t(`integrationsPage.categories.${category}.text`)}
                 </p>
-              </article>
+              </Card>
             ))}
           </div>
         </div>

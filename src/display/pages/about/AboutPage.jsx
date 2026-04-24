@@ -1,6 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const AboutPage = () => {
   const { t } = useTranslation();
@@ -31,10 +32,10 @@ const AboutPage = () => {
             aria-label={t('aboutPage.valuesLabel')}
           >
             {values.map(value => (
-              <article key={value} role="listitem" className="extra-page__card">
+              <Card key={value} className="extra-page__card">
                 <h3 className="extra-page__card-title">{t(`aboutPage.values.${value}.title`)}</h3>
                 <p className="extra-page__card-text">{t(`aboutPage.values.${value}.text`)}</p>
-              </article>
+              </Card>
             ))}
           </div>
         </div>
@@ -67,10 +68,10 @@ const AboutPage = () => {
             aria-label={t('aboutPage.metricsLabel')}
           >
             {['clients', 'tasks', 'countries', 'uptime'].map(metric => (
-              <article key={metric} role="listitem" className="extra-page__metric-card">
+              <Card key={metric} className="extra-page__metric-card">
                 <p className="extra-page__metric-value">{t(`aboutPage.metrics.${metric}.value`)}</p>
                 <p className="extra-page__metric-label">{t(`aboutPage.metrics.${metric}.label`)}</p>
-              </article>
+              </Card>
             ))}
           </div>
         </div>

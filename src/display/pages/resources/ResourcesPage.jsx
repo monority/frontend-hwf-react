@@ -1,6 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const ResourcesPage = () => {
   const { t } = useTranslation();
@@ -28,14 +29,14 @@ const ResourcesPage = () => {
             aria-label={t('resourcesPage.libraryLabel')}
           >
             {['docs', 'playbooks', 'academy'].map(resource => (
-              <article key={resource} role="listitem" className="extra-page__card">
+              <Card key={resource} className="extra-page__card">
                 <h3 className="extra-page__card-title">
                   {t(`resourcesPage.library.${resource}.title`)}
                 </h3>
                 <p className="extra-page__card-text">
                   {t(`resourcesPage.library.${resource}.text`)}
                 </p>
-              </article>
+              </Card>
             ))}
           </div>
         </div>

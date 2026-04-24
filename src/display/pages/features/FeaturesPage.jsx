@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Button from '../../components/utils/ui/Button';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const FeaturesPage = () => {
   const { t } = useTranslation();
@@ -51,12 +52,12 @@ const FeaturesPage = () => {
           </h2>
           <div className="features-page__grid" role="list" aria-label={t('featuresPage.gridLabel')}>
             {featureKeys.map(key => (
-              <article key={key} role="listitem" className="features-page__card">
+              <Card key={key} className="features-page__card">
                 <h3 className="features-page__card-title">
                   {t(`featuresPage.items.${key}.title`)}
                 </h3>
                 <p className="features-page__card-text">{t(`featuresPage.items.${key}.text`)}</p>
-              </article>
+              </Card>
             ))}
           </div>
         </div>

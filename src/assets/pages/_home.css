@@ -1682,3 +1682,32 @@
     transform: scale(1.05);
   }
 }
+
+#hero-modern {
+  .hero-modern__floating {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .hero-modern__floating-element {
+    position: absolute;
+    font-size: 2rem;
+    filter: drop-shadow(0 4px 12px color-mix(in oklch, var(--accent) 30%, transparent));
+    user-select: none;
+  }
+
+  .hero-modern__stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: calc(var(--space-unit) * 1);
+    position: relative;
+  }
+
+  .hero-modern__stat-icon {
+    font-size: 1.5rem;
+    margin-bottom: calc(var(--space-unit) * 0.5);
+  }
+}

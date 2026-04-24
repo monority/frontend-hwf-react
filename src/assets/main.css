@@ -1,6 +1,7 @@
 @import './_reset.css';
 @import './components/_header.css';
 @import './components/_button.css';
+@import './components/_card.css';
 @import './pages/_home.css';
 @import './pages/_routes.css';
 @import './pages/_extra-pages.css';
@@ -48,27 +49,19 @@ body::before {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(
-      900px 500px at 15% 8%,
+    radial-gradient(900px 500px at 15% 8%,
       color-mix(in oklch, var(--accent) 18%, transparent),
-      transparent 62%
-    ),
-    radial-gradient(
-      700px 420px at 85% 0%,
+      transparent 62%),
+    radial-gradient(700px 420px at 85% 0%,
       color-mix(in oklch, var(--success) 14%, transparent),
-      transparent 66%
-    ),
-    radial-gradient(
-      1200px 700px at 50% 120%,
+      transparent 66%),
+    radial-gradient(1200px 700px at 50% 120%,
       color-mix(in oklch, var(--accent) 8%, transparent),
-      transparent 70%
-    ),
-    linear-gradient(
-      180deg,
+      transparent 70%),
+    linear-gradient(180deg,
       color-mix(in oklch, var(--primary) 93%, var(--secondary)) 0%,
       color-mix(in oklch, var(--primary) 97%, var(--secondary)) 45%,
-      var(--primary) 100%
-    );
+      var(--primary) 100%);
   z-index: -3;
   will-change: transform;
   transform: translateZ(0);
@@ -81,16 +74,12 @@ body::after {
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(
-      to right,
+    linear-gradient(to right,
       color-mix(in oklch, var(--accent) 28%, transparent) 1px,
-      transparent 1px
-    ),
-    linear-gradient(
-      to bottom,
+      transparent 1px),
+    linear-gradient(to bottom,
       color-mix(in oklch, var(--accent) 28%, transparent) 1px,
-      transparent 1px
-    );
+      transparent 1px);
   background-size: 44px 44px;
   -webkit-mask-image: radial-gradient(ellipse 120% 90% at 50% 30%, black 40%, transparent 100%);
   mask-image: radial-gradient(ellipse 120% 90% at 50% 30%, black 40%, transparent 100%);

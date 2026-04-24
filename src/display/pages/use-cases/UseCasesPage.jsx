@@ -1,6 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const UseCasesPage = () => {
   const { t } = useTranslation();
@@ -25,7 +26,7 @@ const UseCasesPage = () => {
           </h2>
           <div className="extra-page__stack" role="list" aria-label={t('useCasesPage.listLabel')}>
             {useCases.map(key => (
-              <article key={key} role="listitem" className="extra-page__case-card">
+              <Card key={key} className="extra-page__case-card">
                 <div className="extra-page__case-top">
                   <h3 className="extra-page__card-title">{t(`useCasesPage.items.${key}.title`)}</h3>
                   <span className="extra-page__case-tag">{t(`useCasesPage.items.${key}.tag`)}</span>
@@ -45,7 +46,7 @@ const UseCasesPage = () => {
                   <span>{t(`useCasesPage.items.${key}.metric1`)}</span>
                   <span>{t(`useCasesPage.items.${key}.metric2`)}</span>
                 </div>
-              </article>
+              </Card>
             ))}
           </div>
         </div>

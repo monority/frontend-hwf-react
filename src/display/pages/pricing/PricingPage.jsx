@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Button from '../../components/utils/ui/Button';
 import Footer from '../../components/ui/display/Footer';
+import Card from '../../components/ui/element/Card';
 
 const PricingPage = () => {
   const { t } = useTranslation();
@@ -30,14 +31,12 @@ const PricingPage = () => {
           </h2>
           <div className="pricing-page__plans" role="list" aria-label={t('pricingPage.plansLabel')}>
             {plans.map(plan => (
-              <article
+              <Card
                 key={plan}
-                role="listitem"
+                featured={plan === 'pro'}
+                badge={plan === 'pro' ? t('pricingPage.popular') : undefined}
                 className={`pricing-page__card ${plan === 'pro' ? 'pricing-page__card--featured' : ''}`}
               >
-                {plan === 'pro' && (
-                  <span className="pricing-page__badge">{t('pricingPage.popular')}</span>
-                )}
                 <h3 className="pricing-page__plan-name">{t(`pricingPage.${plan}.name`)}</h3>
                 <p className="pricing-page__plan-text">{t(`pricingPage.${plan}.description`)}</p>
                 <p className="pricing-page__price">
@@ -65,7 +64,7 @@ const PricingPage = () => {
                 >
                   {t(`pricingPage.${plan}.cta`)}
                 </Button>
-              </article>
+              </Card>
             ))}
           </div>
         </div>

@@ -2,6 +2,7 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Button from '../../components/utils/ui/Button';
+import Card from '../../components/ui/element/Card';
 
 const Pricing = () => {
   const { t } = useTranslation();
@@ -38,18 +39,18 @@ const Pricing = () => {
 
         <div className="pricing__grid" role="list" aria-label={t('pricing.listLabel')}>
           {plans.map(plan => (
-            <article
+            <Card
               key={plan.key}
-              role="listitem"
-              className={`pricing__card ${plan.featured ? 'pricing__card--featured' : ''}`}
+              featured={plan.featured}
+              badge={plan.featured ? t('pricing.popular') : undefined}
+              header={
+                <>
+                  <h3 className="pricing__plan-name">{t(`pricing.${plan.key}.name`)}</h3>
+                  <p className="pricing__plan-desc">{t(`pricing.${plan.key}.description`)}</p>
+                </>
+              }
+              className="pricing__card"
             >
-              {plan.featured && <span className="pricing__badge">{t('pricing.popular')}</span>}
-
-              <header className="pricing__card-header">
-                <h3 className="pricing__plan-name">{t(`pricing.${plan.key}.name`)}</h3>
-                <p className="pricing__plan-desc">{t(`pricing.${plan.key}.description`)}</p>
-              </header>
-
               <p className="pricing__price-line">
                 <span className="pricing__price">{t(`pricing.${plan.key}.price`)}</span>
                 <span className="pricing__period">/{t('pricing.perMonth')}</span>
@@ -70,7 +71,7 @@ const Pricing = () => {
                 <li>{t(`pricing.${plan.key}.feature3`)}</li>
                 <li>{t(`pricing.${plan.key}.feature4`)}</li>
               </ul>
-            </article>
+            </Card>
           ))}
         </div>
       </div>
