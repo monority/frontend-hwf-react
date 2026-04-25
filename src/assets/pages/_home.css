@@ -1,22 +1,18 @@
 #hero {
   position: relative;
   overflow: hidden;
-  margin-top: 8rem;
+  margin-block-start: 16rem;
 
   .hero__grid {
     position: absolute;
     inset: 0;
     background-image:
-      linear-gradient(
-        to right,
+      linear-gradient(to right,
         color-mix(in oklch, var(--highlight) 5%, transparent) 1px,
-        transparent 1px
-      ),
-      linear-gradient(
-        to bottom,
+        transparent 1px),
+      linear-gradient(to bottom,
         color-mix(in oklch, var(--highlight) 5%, transparent) 1px,
-        transparent 1px
-      );
+        transparent 1px);
     background-size: 40px 40px;
     mask-image: radial-gradient(circle at center, black 30%, transparent 70%);
     opacity: 0.1;
@@ -32,11 +28,9 @@
   .hero__orb {
     position: absolute;
     border-radius: 50%;
-    background: radial-gradient(
-      circle,
-      color-mix(in oklch, var(--accent) 30%, transparent) 0%,
-      transparent 70%
-    );
+    background: radial-gradient(circle,
+        color-mix(in oklch, var(--accent) 30%, transparent) 0%,
+        transparent 70%);
     animation: heroOrbFloat 20s infinite ease-in-out;
     animation-delay: var(--delay);
     width: var(--size);
@@ -129,11 +123,9 @@
     border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
     border-radius: calc(var(--radius-unit) * 8);
     background:
-      radial-gradient(
-        circle at top right,
+      radial-gradient(circle at top right,
         color-mix(in oklch, var(--accent) 8%, transparent),
-        transparent 40%
-      ),
+        transparent 40%),
       color-mix(in oklch, var(--primary) 94%, black);
     box-shadow:
       0 8px 32px color-mix(in oklch, black 40%, transparent),
@@ -178,11 +170,9 @@
 
   .hero__chat-line--user {
     align-self: flex-end;
-    background: linear-gradient(
-      135deg,
-      color-mix(in oklch, var(--accent) 25%, var(--primary)),
-      color-mix(in oklch, var(--accent) 15%, var(--primary))
-    );
+    background: linear-gradient(135deg,
+        color-mix(in oklch, var(--accent) 25%, var(--primary)),
+        color-mix(in oklch, var(--accent) 15%, var(--primary)));
     border-radius: 1.2rem 1.2rem 0.3rem 1.2rem;
     box-shadow: 0 2px 8px color-mix(in oklch, var(--accent) 15%, transparent);
   }
@@ -267,11 +257,9 @@
     width: 2.6rem;
     height: 2.6rem;
     border-radius: 50%;
-    background: linear-gradient(
-      135deg,
-      var(--accent),
-      color-mix(in oklch, var(--accent) 80%, var(--success))
-    );
+    background: linear-gradient(135deg,
+        var(--accent),
+        color-mix(in oklch, var(--accent) 80%, var(--success)));
     border: none;
     color: white;
     cursor: pointer;
@@ -397,6 +385,7 @@
 }
 
 @keyframes heroCursorBlink {
+
   0%,
   49% {
     opacity: 1;
@@ -415,6 +404,7 @@
 }
 
 @keyframes heroOrbFloat {
+
   0%,
   100% {
     transform: translate(0, 0) scale(1);
@@ -434,6 +424,7 @@
 }
 
 @keyframes heroPulse {
+
   0%,
   100% {
     opacity: 1;
@@ -534,16 +525,12 @@
     border-radius: calc(var(--radius-unit) * 7);
     border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
     background:
-      radial-gradient(
-        circle at top right,
+      radial-gradient(circle at top right,
         color-mix(in oklch, var(--accent) 14%, transparent),
-        transparent 35%
-      ),
-      linear-gradient(
-        180deg,
+        transparent 35%),
+      linear-gradient(180deg,
         color-mix(in oklch, var(--primary) 86%, black),
-        color-mix(in oklch, var(--primary) 95%, black)
-      );
+        color-mix(in oklch, var(--primary) 95%, black));
     box-shadow: 0 22px 54px color-mix(in oklch, black 48%, transparent);
     overflow: hidden;
   }
@@ -717,11 +704,9 @@
     height: 100%;
     padding: calc(var(--space-unit) * 5);
     border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
-    background: linear-gradient(
-      160deg,
-      color-mix(in oklch, var(--accent) 8%, var(--primary)) 0%,
-      color-mix(in oklch, var(--primary) 96%, black) 100%
-    );
+    background: linear-gradient(160deg,
+        color-mix(in oklch, var(--accent) 8%, var(--primary)) 0%,
+        color-mix(in oklch, var(--primary) 96%, black) 100%);
     border-radius: calc(var(--radius-unit) * 6);
     transition:
       border-color 0.2s ease,
@@ -859,16 +844,12 @@
     border-radius: calc(var(--radius-unit) * 6);
     border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
     background:
-      radial-gradient(
-        circle at top right,
+      radial-gradient(circle at top right,
         color-mix(in oklch, var(--accent) 10%, transparent),
-        transparent 45%
-      ),
-      linear-gradient(
-        160deg,
+        transparent 45%),
+      linear-gradient(160deg,
         color-mix(in oklch, var(--primary) 94%, black) 0%,
-        color-mix(in oklch, var(--primary) 98%, black) 100%
-      );
+        color-mix(in oklch, var(--primary) 98%, black) 100%);
     box-shadow: 0 20px 42px color-mix(in oklch, black 36%, transparent);
     transition:
       transform 0.22s ease,
@@ -885,16 +866,12 @@
   .pricing__card--featured {
     border-color: color-mix(in oklch, var(--accent) 55%, transparent);
     background:
-      radial-gradient(
-        circle at top right,
+      radial-gradient(circle at top right,
         color-mix(in oklch, var(--accent) 20%, transparent),
-        transparent 46%
-      ),
-      linear-gradient(
-        160deg,
+        transparent 46%),
+      linear-gradient(160deg,
         color-mix(in oklch, var(--accent) 8%, var(--primary)) 0%,
-        color-mix(in oklch, var(--primary) 96%, black) 100%
-      );
+        color-mix(in oklch, var(--primary) 96%, black) 100%);
   }
 
   .pricing__badge {
@@ -1022,16 +999,12 @@
     border-radius: calc(var(--radius-unit) * 6);
     border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
     background:
-      radial-gradient(
-        circle at top right,
+      radial-gradient(circle at top right,
         color-mix(in oklch, var(--accent) 12%, transparent),
-        transparent 45%
-      ),
-      linear-gradient(
-        165deg,
+        transparent 45%),
+      linear-gradient(165deg,
         color-mix(in oklch, var(--primary) 95%, black) 0%,
-        color-mix(in oklch, var(--primary) 98%, black) 100%
-      );
+        color-mix(in oklch, var(--primary) 98%, black) 100%);
     transition:
       transform 0.2s ease,
       border-color 0.2s ease;
@@ -1090,16 +1063,12 @@
     border: 1px solid color-mix(in oklch, var(--highlight) 12%, transparent);
     border-radius: calc(var(--radius-unit) * 7);
     background:
-      radial-gradient(
-        circle at top right,
+      radial-gradient(circle at top right,
         color-mix(in oklch, var(--accent) 12%, transparent),
-        transparent 42%
-      ),
-      linear-gradient(
-        175deg,
+        transparent 42%),
+      linear-gradient(175deg,
         color-mix(in oklch, var(--primary) 92%, black) 0%,
-        color-mix(in oklch, var(--primary) 97%, black) 100%
-      );
+        color-mix(in oklch, var(--primary) 97%, black) 100%);
     box-shadow: 0 20px 56px color-mix(in oklch, black 38%, transparent);
     overflow: hidden;
   }
@@ -1109,12 +1078,10 @@
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background: linear-gradient(
-      90deg,
-      transparent,
-      color-mix(in oklch, var(--accent) 9%, transparent),
-      transparent
-    );
+    background: linear-gradient(90deg,
+        transparent,
+        color-mix(in oklch, var(--accent) 9%, transparent),
+        transparent);
     opacity: 0.45;
   }
 
@@ -1226,16 +1193,12 @@
     position: absolute;
     inset: 0;
     background-image:
-      linear-gradient(
-        to right,
+      linear-gradient(to right,
         color-mix(in oklch, var(--highlight) 5%, transparent) 1px,
-        transparent 1px
-      ),
-      linear-gradient(
-        to bottom,
+        transparent 1px),
+      linear-gradient(to bottom,
         color-mix(in oklch, var(--highlight) 5%, transparent) 1px,
-        transparent 1px
-      );
+        transparent 1px);
     background-size: 40px 40px;
     mask-image: radial-gradient(circle at center, black 30%, transparent 70%);
     opacity: 0.1;
@@ -1249,11 +1212,9 @@
   .hero-modern__orb {
     position: absolute;
     border-radius: 50%;
-    background: radial-gradient(
-      circle,
-      color-mix(in oklch, var(--accent) 30%, transparent) 0%,
-      transparent 70%
-    );
+    background: radial-gradient(circle,
+        color-mix(in oklch, var(--accent) 30%, transparent) 0%,
+        transparent 70%);
     animation: heroModernOrbFloat 20s infinite ease-in-out;
     animation-delay: var(--delay);
     width: var(--size);
@@ -1347,11 +1308,9 @@
     }
 
     .hero-modern__title-highlight {
-      background: linear-gradient(
-        90deg,
-        var(--accent),
-        color-mix(in oklch, var(--accent) 70%, var(--success))
-      );
+      background: linear-gradient(90deg,
+          var(--accent),
+          color-mix(in oklch, var(--accent) 70%, var(--success)));
       background-clip: text;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -1364,11 +1323,9 @@
         left: 0;
         width: 100%;
         height: 2px;
-        background: linear-gradient(
-          90deg,
-          var(--accent),
-          color-mix(in oklch, var(--accent) 70%, var(--success))
-        );
+        background: linear-gradient(90deg,
+            var(--accent),
+            color-mix(in oklch, var(--accent) 70%, var(--success)));
         opacity: 0.5;
       }
     }
@@ -1392,11 +1349,9 @@
       overflow: hidden;
       padding: calc(var(--space-unit) * 4) calc(var(--space-unit) * 8);
       border-radius: calc(var(--radius-unit) * 8);
-      background: linear-gradient(
-        135deg,
-        var(--accent),
-        color-mix(in oklch, var(--accent) 80%, var(--success))
-      );
+      background: linear-gradient(135deg,
+          var(--accent),
+          color-mix(in oklch, var(--accent) 80%, var(--success)));
       box-shadow:
         0 4px 20px color-mix(in oklch, var(--accent) 30%, transparent),
         0 0 0 1px color-mix(in oklch, var(--accent) 20%, transparent) inset;
@@ -1656,6 +1611,7 @@
 }
 
 @keyframes heroModernOrbFloat {
+
   0%,
   100% {
     transform: translateY(0) translateX(0);
@@ -1671,6 +1627,7 @@
 }
 
 @keyframes heroModernPulse {
+
   0%,
   100% {
     opacity: 0.5;
