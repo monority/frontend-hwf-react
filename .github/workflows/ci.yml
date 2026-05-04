@@ -30,6 +30,8 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
+      - name: Remove old Vercel CLI
+        run: npm uninstall -g vercel || true
       - name: Install Vercel CLI
         run: npm install -g vercel@53.1.0
 
