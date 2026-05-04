@@ -1,11 +1,13 @@
-<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" width="5rem">
-    <path d="M130 304c-34 0-62-27-62-60 0-31 24-56 54-60 10-52 55-90 109-90 46 0 87 27 105 69 8-3 17-5 26-5 45 0 82 35 82 78s-37 78-82 78H130z" fill="none" stroke="currentColor" strokeWidth="18" strokeLinecap="round" strokeLinejoin="round"/>
-    <circle cx="256" cy="214" r="28" fill="currentColor"/>
-    <path d="M212 286c0-27 20-46 44-46s44 19 44 46v8h-88z" fill="currentColor"/>
-    <path d="M190 318v40" stroke="currentColor" strokeWidth="18" strokeLinecap="round"/>
-    <path d="M256 318v58" stroke="currentColor" strokeWidth="18" strokeLinecap="round"/>
-    <path d="M322 318v40" stroke="currentColor" strokeWidth="18" strokeLinecap="round"/>
-    <circle cx="190" cy="394" r="12" fill="currentColor"/>
-    <circle cx="256" cy="412" r="12" fill="currentColor"/>
-    <circle cx="322" cy="394" r="12" fill="currentColor"/>
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" width="100em" height="100em">
+    <path
+        d="M130 304c-34 0-62-27-62-60 0-31 24-56 54-60 10-52 55-90 109-90 46 0 87 27 105 69 8-3 17-5 26-5 45 0 82 35 82 78s-37 78-82 78H130z"
+        fill="none" stroke="#fff" strokeWidth="18" strokeLinecap="round" strokeLinejoin="round" />
+    <circle cx="256" cy="214" r="28" fill="#fff" />
+    <path d="M212 286c0-27 20-46 44-46s44 19 44 46v8h-88z" fill="#fff" />
+    <path d="M190 318v40" stroke="#fff" strokeWidth="18" strokeLinecap="round" />
+    <path d="M256 318v58" stroke="#fff" strokeWidth="18" strokeLinecap="round" />
+    <path d="M322 318v40" stroke="#fff" strokeWidth="18" strokeLinecap="round" />
+    <circle cx="190" cy="394" r="12" fill="#fff" />
+    <circle cx="256" cy="412" r="12" fill="#fff" />
+    <circle cx="322" cy="394" r="12" fill="#fff" />
 </svg>
