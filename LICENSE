@@ -2,28 +2,22 @@
 
 This project is private and proprietary.
 
-Copyright © 2025 HumanWorkForce. All rights reserved.
+Copyright (c) 2026 Ronan Chenu. All rights reserved.
 
 ## Usage
 
-This software is the confidential and proprietary information of HumanWorkForce. 
-It may not be copied, reproduced, modified, distributed, or otherwise used without 
-the express written permission of HumanWorkForce.
+This software is the confidential and proprietary information of the copyright holder.
+It may not be copied, reproduced, modified, distributed, or otherwise used without
+express written permission from the copyright holder.
 
 ## Restrictions
 
 - No redistribution or sharing of the source code
 - No modification of the code without authorization
-- No use for commercial purposes without licensing agreement
+- No use for commercial purposes without a licensing agreement
 - No reverse engineering or decompilation
-
-## Contact
-
-For licensing inquiries, please contact: 
-- Email: licensing@humanworkforce.com
-- Website: https://humanworkforce.com
 
 ## Third-Party Licenses
 
 This project uses third-party open-source libraries with their respective licenses.
-See the package.json file for a complete list of dependencies and their licenses.
+See package.json for the list of dependencies and their licenses.

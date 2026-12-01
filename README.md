@@ -17,4 +17,4 @@ Satirical demo, not a real recruitment service. No candidate data is processed b
 
 ## License
 
-Private and proprietary. See LICENSE.
+Private and proprietary. Copyright (c) 2026 Ronan Chenu. See LICENSE.
